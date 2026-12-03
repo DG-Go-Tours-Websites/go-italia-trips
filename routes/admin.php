@@ -29,6 +29,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
 
         Route::resource('tour-types', Admin\TourTypeController::class)->except('show')->parameters(['tour-types' => 'tour_type']);
         Route::resource('destinations', Admin\DestinationController::class)->except('show');
+        Route::get('subscribers/export', [\App\Http\Controllers\NewsletterController::class, 'export'])->name('subscribers.export');
         Route::resource('travel-styles', Admin\TravelStyleController::class)->except('show')->parameters(['travel-styles' => 'travel_style']);
 
         // Quiz

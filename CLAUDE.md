@@ -7,6 +7,8 @@
 > All public pages copy the source site's layouts (2026-12-03): header mega menus; `partials/it-hero` (centred photo hero + quiz;
 > `variant` green/tour); shared bands in `partials/it/*` (intro, reviews, payments, guide, cta, custom-box), `partials/sections/{why,how,banner,partners}`;
 > `components/package-card` (source card; `compact` on tour type pages); tour page = stats bar, tabbed day-photo timeline, Enquire Now.
+> Source artwork is in `public/images/it/` (hero, category/side photos, icons, bands). Newsletter band: `POST /subscribe` ->
+> `newsletter_subscribers` (honeypot, throttle), CSV in Admin dashboard. Sticky call bar `partials/it/sticky-bar`.
 > Itinerary days are `{title, body, image}` (the admin keeps `image` in a hidden field).
 > Reviews are imported hidden. Not launch-ready: see `docs/reference/CONTENT_TO_CONFIRM.md`. The text below describes the
 > shared platform; ignore Germany-specific details.

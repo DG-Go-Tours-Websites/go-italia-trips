@@ -45,3 +45,4 @@ require __DIR__.'/admin.php';
 
 // Unknown URLs run through the web middleware (session, CSRF) so the custom 404 page can show the enquiry modal.
 Route::fallback(fn () => abort(404));
+Route::post('/subscribe', [\App\Http\Controllers\NewsletterController::class, 'store'])->middleware('throttle:3,1')->name('subscribe');

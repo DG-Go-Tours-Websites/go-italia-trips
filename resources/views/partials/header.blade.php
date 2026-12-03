@@ -32,12 +32,12 @@
                 <img src="{{ $logo->url(min(480, max($logo->widths))) }}" alt="{{ $site['brand_name'] }}" width="{{ $logo->width }}" height="{{ $logo->height }}" class="h-10 w-auto">
             @else
                 {{-- white logo over the hero, colour logo once the header turns white --}}
-                <x-logo-mark class="h-12 w-auto" x-show="!(scrolled || mobile || menu)"/>
-                <x-logo-mark :light="false" class="h-12 w-auto" x-show="scrolled || mobile || menu" x-cloak/>
+                <x-logo-mark class="h-12 w-auto lg:h-[4.75rem]" x-show="!(scrolled || mobile || menu)"/>
+                <x-logo-mark :light="false" class="h-12 w-auto lg:h-[4.75rem]" x-show="scrolled || mobile || menu" x-cloak/>
             @endif
         </a>
 
-        <nav class="font-nav hidden lg:flex items-center gap-0.5 whitespace-nowrap font-medium text-[0.78rem] uppercase tracking-wide xl:gap-1 xl:text-sm xl:tracking-wider" aria-label="Main">
+        <nav class="font-nav hidden lg:flex items-center gap-0.5 whitespace-nowrap font-medium text-[0.78rem] uppercase xl:gap-3 xl:text-base [&_[aria-current=page]]:text-brand-gold" aria-label="Main">
             <a href="{{ route('home') }}" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
 
             @php
@@ -53,7 +53,7 @@
             <div @mouseenter="hover('tours')" @mouseleave="menu === 'tours' && (menu = null)">
                 <span class="inline-flex items-center uppercase">
                     <a href="{{ route('packages.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
-                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the services menu" @click="menu = menu === 'tours' ? null : 'tours'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the services menu" @click="menu = menu === 'tours' ? null : 'tours'"><x-icon name="chevron-down" class="w-3 h-3 opacity-0"/></button>
                 </span>
                 <div id="mega-tours" x-show="menu === 'tours'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
                     <div class="{{ $box }}">
@@ -89,7 +89,7 @@
             <div @mouseenter="hover('destinations')" @mouseleave="menu === 'destinations' && (menu = null)">
                 <span class="inline-flex items-center uppercase">
                     <a href="{{ route('destinations.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('destinations.*')) aria-current="page" @endif>By Cities</a>
-                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'destinations'" aria-controls="mega-destinations" aria-label="Show the cities menu" @click="menu = menu === 'destinations' ? null : 'destinations'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'destinations'" aria-controls="mega-destinations" aria-label="Show the cities menu" @click="menu = menu === 'destinations' ? null : 'destinations'"><x-icon name="chevron-down" class="w-3 h-3 opacity-0"/></button>
                 </span>
                 <div id="mega-destinations" x-show="menu === 'destinations'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
                     <div class="{{ $box }}">
@@ -119,7 +119,7 @@
             <div @mouseenter="hover('styles')" @mouseleave="menu === 'styles' && (menu = null)">
                 <span class="inline-flex items-center uppercase">
                     <a href="{{ route('travel-styles.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('travel-styles.*')) aria-current="page" @endif>Traveler Types</a>
-                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'styles'" aria-controls="mega-styles" aria-label="Show the traveler types menu" @click="menu = menu === 'styles' ? null : 'styles'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'styles'" aria-controls="mega-styles" aria-label="Show the traveler types menu" @click="menu = menu === 'styles' ? null : 'styles'"><x-icon name="chevron-down" class="w-3 h-3 opacity-0"/></button>
                 </span>
                 <div id="mega-styles" x-show="menu === 'styles'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
                     <div class="{{ $box }}">
@@ -149,7 +149,7 @@
 
             {{-- ABOUT US --}}
             <div @mouseenter="hover('about')" @mouseleave="menu === 'about' && (menu = null)">
-                <button type="button" class="inline-flex items-center gap-1 px-2 py-2 uppercase xl:px-3" :aria-expanded="menu === 'about'" aria-controls="mega-about" @click="menu = menu === 'about' ? null : 'about'">About Us <x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                <button type="button" class="inline-flex items-center gap-1 px-2 py-2 uppercase xl:px-3" :aria-expanded="menu === 'about'" aria-controls="mega-about" @click="menu = menu === 'about' ? null : 'about'">About Us <x-icon name="chevron-down" class="w-3 h-3 opacity-0"/></button>
                 <div id="mega-about" x-show="menu === 'about'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
                     <div class="mx-auto grid max-w-[1390px] grid-cols-4 gap-5 bg-brand-cream p-6 text-[#222] shadow-[0_30px_60px_-20px_rgb(0_0_0/0.45)]">
                         @foreach([['about', 'About Us', 'Choosing the right travel company makes all the difference between an ordinary trip and a lifetime experience.', 'it-site-story'],

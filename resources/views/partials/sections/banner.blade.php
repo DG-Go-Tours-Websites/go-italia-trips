@@ -1,15 +1,15 @@
-{{-- 8. COUNTERS (figures as published on the source site: confirm) --}}
-<section class="relative isolate overflow-hidden py-20 text-center text-white" aria-labelledby="adv-title">
-    @if($img = \App\Models\Media::byStem('it-site-como'))<x-picture :path="$img->path" sizes="100vw" class="absolute inset-0 -z-20 h-full w-full object-cover"/>@endif
-    <div class="absolute inset-0 -z-10 bg-brand-navy-dark/60" aria-hidden="true"></div>
+{{-- Counters band (figures as published on the source site: confirm) --}}
+<section class="relative isolate overflow-hidden bg-brand-navy-dark py-20 text-center text-white lg:pb-32 lg:pt-32" aria-labelledby="adv-title">
+    <img src="{{ asset('images/it/counters.webp') }}" alt="" loading="lazy" class="absolute inset-0 -z-20 h-full w-full object-cover">
+    <div class="absolute inset-0 -z-10 bg-[#183448]/60" aria-hidden="true"></div>
     <div class="container-x">
-        <h2 id="adv-title" class="mx-auto max-w-2xl !font-sans !text-3xl !font-normal text-white">Embark on Your Next Adventure – Book Your Dream Tour Today!</h2>
-        <dl class="mx-auto mt-10 grid max-w-2xl grid-cols-2 gap-4 sm:grid-cols-4">
+        <svg viewBox="0 0 100 100" class="mx-auto size-28" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" aria-hidden="true"><circle cx="50" cy="50" r="23"/><path d="M50 6v10M50 84v10M6 50h10M84 50h10M19 19l7 7M74 74l7 7M19 81l7-7M74 26l7-7"/></svg>
+        <h2 id="adv-title" class="mx-auto mt-12 max-w-2xl !font-sans !text-3xl !font-normal leading-tight text-white lg:!text-[2.5rem]">Embark on Your Next Adventure – Book Your Dream Tour Today!</h2>
+        <dl class="mx-auto mt-12 grid max-w-[815px] grid-cols-2 gap-5 sm:grid-cols-4">
             @foreach([[214, 'Italy Locations'], [149, 'Private Tours'], [12, 'Personal Advisors'], [7, 'Days Support']] as [$n, $l])
-                <div class="flex flex-col-reverse rounded-lg border border-white px-2 py-5"><dt class="mt-2 text-xs uppercase">{{ $l }}</dt><dd class="text-4xl font-bold" data-count-to="{{ $n }}">{{ $n }}</dd></div>
+                <div class="flex min-h-44 flex-col-reverse justify-center rounded-2xl border-2 border-white px-3 py-5"><dt class="mx-auto mt-5 max-w-28 text-lg leading-tight {{ $n === 7 ? '' : 'uppercase' }}">{{ $l }}</dt><dd class="text-5xl font-bold" data-count-to="{{ $n }}">{{ $n }}</dd></div>
             @endforeach
         </dl>
-        <x-button class="mt-8 min-w-60" @click="$store.modal.show()">Get Quote Now!</x-button>
+        <button type="button" class="btn btn-primary mt-10 min-w-80 !min-h-16 !text-xl !font-bold" @click="$store.modal.show()">Get Quote Now!</button>
     </div>
 </section>
-

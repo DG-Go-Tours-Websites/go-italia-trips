@@ -13,3 +13,8 @@ Copied from goitaliatrips.com on 2026-12-03:
 
 Deliberately NOT copied: "Only X hours left" and "N people booked today" labels, tour star ratings/review counts,
 "182+ Google reviews", "Trusted by 10,000+", "Rated 4.9/5", the newsletter sign-up (no backend).
+
+Added 2026-12-03 (exact-copy pass):
+- Newsletter sign-up now collects emails (Admin dashboard > Subscribers CSV): needs a sending tool, unsubscribe handling and privacy wording.
+- Artwork in public/images/it/ copied from the source site: confirm rights.
+- Switch on only when real: reviews (Admin > Testimonials), Google rating badge (Admin > Site settings), tour star ratings (Admin > Packages).

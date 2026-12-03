@@ -24,10 +24,11 @@
  | > 9:1. Tangerine is for borders and fills behind NAVY text only.
  */
 @theme {
-    --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-sans: Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif;
+    --font-text: 'Inter Variable', Arial, sans-serif;
     --font-display: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
-    --font-nav: 'Montserrat Variable', 'Inter Variable', sans-serif;
-    --font-ui: 'Poppins', 'Inter Variable', sans-serif;
+    --font-nav: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    --font-ui: Arial, 'Helvetica Neue', Helvetica, sans-serif;
 
     --color-brand-custard: #ede3cf;
     --color-brand-gold: #efc16d;
@@ -200,3 +201,23 @@
 /* goitaliatrips.com has no flag rule under headings and no ruled eyebrow labels */
 .flag-rule { display: none; }
 .eyebrow::before, .eyebrow.centered::after { display: none; }
+/* goitaliatrips.com exact measurements (unlayered so they beat the shared component styles) */
+.container-x { max-width: calc(1390px + 3rem); }
+p, .it-text { font-family: var(--font-text); }
+p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
+.btn { font-family: var(--font-ui); font-weight: 400; letter-spacing: 0; border-radius: 4px; font-size: 1.0625rem; min-height: 3.375rem; padding: .75rem 1.75rem; }
+.btn-sm { font-size: .875rem; min-height: 2.5rem; padding: .5rem 1rem; }
+.it-h2 { font-family: var(--font-sans) !important; font-size: 1.75rem !important; font-weight: 700 !important; line-height: 1.2; }
+@media (min-width: 64rem) { .it-h2 { font-size: 2.5rem !important; } }
+
+/* Quiz box: white with a thick red frame, question centred, square tiles, no progress bar */
+.quiz-light #quote { border: 7px solid var(--color-brand-red); border-radius: 0; box-shadow: none; min-height: 0 !important; }
+.quiz-light #quote > div { padding: 1rem 1.5rem 2.25rem; }
+.quiz-light #quote [role='progressbar'], .quiz-light #quote p[class*='tracking'] { display: none; }
+.quiz-light #quote .mt-6 { margin-top: .25rem; }
+.quiz-light #quote p.font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
+.quiz-light #quote .rounded-2xl { border-radius: 0; }
+.quiz-light #quote .grid > * { min-height: 7.6rem; border: 1px solid #ccc; font-weight: 400; }
+.quiz-light #quote .grid > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
+.quiz-light #quote .font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
+header.bg-brand-cream nav [aria-current='page'] { color: var(--color-brand-red) !important; }

@@ -158,6 +158,7 @@
             <a href="{{ route('admin.packages.create') }}" class="btn btn-outline btn-sm rounded-full">New package</a>
             <a href="{{ route('admin.posts.create') }}" class="btn btn-outline btn-sm rounded-full">New travel guide</a>
             <a href="{{ url('/') }}" target="_blank" rel="noopener" class="btn btn-outline btn-sm rounded-full">View site</a>
+            <a href="{{ route('admin.subscribers.export') }}" class="btn btn-outline btn-sm rounded-full">Subscribers CSV</a>
         </div>
     </section>
 </div>

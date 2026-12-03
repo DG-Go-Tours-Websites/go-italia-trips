@@ -69,6 +69,7 @@
 </main>
 
 @include('partials.footer')
+    @include('partials.it.sticky-bar')
 @include('partials.modal')
 
 @stack('scripts')
