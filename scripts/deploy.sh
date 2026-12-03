@@ -1,22 +1,21 @@
 #!/usr/bin/env bash
-# Deploy to the live Hostinger site. Usage: GGT_SSH_PASSWORD='...' bash scripts/deploy.sh
-# Server details come from .deploy.env (git-ignored). The password is never stored.
+# Upload Go Italia Trips to its Hostinger site. Usage: GIT_SSH_PASSWORD='...' bash scripts/deploy.sh
+# Files are copied straight to the server over SSH (nothing is pushed to GitHub). Server details come from
+# .deploy.env (git-ignored); the password is never stored. Commit your work first: only committed files are sent.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-source .deploy.env   # GGT_SSH_HOST, GGT_SSH_PORT, GGT_SSH_USER, GGT_REMOTE_APP, GGT_URL
-: "${GGT_SSH_PASSWORD:?Set GGT_SSH_PASSWORD}"
+source .deploy.env   # GIT_SSH_HOST, GIT_SSH_PORT, GIT_SSH_USER, GIT_REMOTE_APP, GIT_URL
+: "${GIT_SSH_PASSWORD:?Set GIT_SSH_PASSWORD}"
 
 ASK="$(mktemp)"; trap 'rm -f "$ASK"' EXIT
-printf '#!/bin/sh\necho "$GGT_SSH_PASSWORD"\n' > "$ASK"; chmod +x "$ASK"
-export SSH_ASKPASS="$ASK" SSH_ASKPASS_REQUIRE=force DISPLAY=x GGT_SSH_PASSWORD
-SSH=(ssh -p "$GGT_SSH_PORT" -o PubkeyAuthentication=no "$GGT_SSH_USER@$GGT_SSH_HOST")
+printf '#!/bin/sh\necho "$GIT_SSH_PASSWORD"\n' > "$ASK"; chmod +x "$ASK"
+export SSH_ASKPASS="$ASK" SSH_ASKPASS_REQUIRE=force DISPLAY=x GIT_SSH_PASSWORD
+SSH=(ssh -p "$GIT_SSH_PORT" -o PubkeyAuthentication=no "$GIT_SSH_USER@$GIT_SSH_HOST")
 PHP=/opt/alt/php84/usr/bin/php
 
 echo "== build assets"; npm run build >/dev/null
-if [ -n "$(git status --porcelain)" ]; then git add -A && git commit -q -m "${1:-Update site}
-
-Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"; fi
-echo "== push"; git push -q origin main
-echo "== upload build + pull + migrate"
-tar czf - public/build | "${SSH[@]}" "set -e; cd $GGT_REMOTE_APP && git pull -q && tar xzf - && $PHP \$(which composer) install --no-dev -o -n -q && $PHP artisan migrate --force && $PHP artisan images:import-seed && $PHP artisan optimize >/dev/null"
-echo "== live check"; curl -s -o /dev/null -w "%{http_code}\n" "$GGT_URL"
+echo "== upload"
+# tracked files except tests, videos, old German logos; public/.htaccess is kept as it is on the server (it selects PHP 8.4)
+{ git ls-files | grep -vE '^(tests/|public/videos/.*\.mp4|public/images/logo/go-germany|public/\.htaccess)'; find public/build -type f; } \
+  | tar czf - -T - | "${SSH[@]}" "set -e; cd $GIT_REMOTE_APP && tar xzf - && $PHP \$(which composer) install --no-dev -o -n -q && $PHP artisan migrate --force && $PHP artisan optimize >/dev/null"
+echo "== live check (503 = maintenance mode is on)"; curl -s -o /dev/null -w "%{http_code}\n" "$GIT_URL"
