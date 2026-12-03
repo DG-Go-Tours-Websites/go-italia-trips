@@ -196,7 +196,6 @@
 .quiz-light #quote, .quiz-light #quote [x-ref], .quiz-light #quote > div { min-height: 0 !important; }
 .quiz-light #quote [role='progressbar'] { background: #eee; }
 .quiz-light #quote .bg-white\/10 { background: #fff; border-color: #d8d8d8; }
-@media (min-width: 40rem) { .quiz-light #quote .grid-cols-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* goitaliatrips.com has no flag rule under headings and no ruled eyebrow labels */
 .flag-rule { display: none; }
@@ -217,11 +216,11 @@ p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
 .quiz-light #quote .mt-6 { margin-top: .25rem; }
 .quiz-light #quote p.font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
 .quiz-light #quote .rounded-2xl { border-radius: 0; }
-.quiz-light #quote .grid > * { min-height: 7.6rem; border: 1px solid #ccc; font-weight: 400; }
-.quiz-light #quote .grid > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
+.quiz-light #quote .quiz-tiles > * { min-height: 7.6rem; border: 1px solid #ccc; font-weight: 400; }
+.quiz-light #quote .quiz-tiles > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
 .quiz-light #quote .font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
 header.bg-brand-cream nav [aria-current='page'] { color: var(--color-brand-red) !important; }
-/* Quiz tiles are centred, also when a question has fewer than four options */
-.quiz-light #quote .grid.grid-cols-2 { display: flex; flex-wrap: wrap; justify-content: center; }
-.quiz-light #quote .grid.grid-cols-2 > * { width: calc((100% - 0.75rem) / 2); }
-@media (min-width: 40rem) { .quiz-light #quote .grid.grid-cols-2 > * { width: calc((100% - 2.25rem) / 4); } }
+/* Quiz answer tiles only (not the form fields): centred, also when a question has fewer than four options */
+.quiz-light #quote .quiz-tiles { display: flex; flex-wrap: wrap; justify-content: center; }
+.quiz-light #quote .quiz-tiles > * { width: calc((100% - 0.75rem) / 2); }
+@media (min-width: 40rem) { .quiz-light #quote .quiz-tiles > * { width: calc((100% - 2.25rem) / 4); } }

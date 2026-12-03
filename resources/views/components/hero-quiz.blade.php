@@ -27,7 +27,7 @@
             <p class="text-[0.7rem] font-extrabold uppercase tracking-[0.16em] text-brand-gold">Question 1 of {{ count($steps) }}</p>
             <p class="mt-1 font-display text-2xl font-bold leading-snug text-white">{{ $first['question'] }}</p>
             @if($first['type'] === 'tiles')
-                <div class="mt-4 grid grid-cols-2 gap-3">
+                <div class="quiz-tiles mt-4 grid grid-cols-2 gap-3">
                     @foreach($first['options'] as $o)
                         <span class="flex min-h-28 flex-col items-center justify-center gap-2 rounded-2xl border border-white/25 bg-white/10 p-3 text-center font-bold text-white">
                             @if($o['svg'])<span class="text-brand-gold leading-none">{!! $o['svg'] !!}</span>@else<span class="text-4xl leading-none [filter:grayscale(1)_sepia(1)_saturate(4)_brightness(1.15)]">{{ $o['icon'] }}</span>@endif
@@ -48,7 +48,7 @@
                 <p class="text-[0.7rem] font-extrabold uppercase tracking-[0.16em] text-brand-gold" x-text="'Question ' + (i + 1) + ' of ' + total"></p>
                 <legend class="mt-1 font-display text-2xl font-bold leading-snug text-white" x-text="step.question"></legend>
 
-                <div x-show="step.type === 'tiles'" class="mt-4 grid grid-cols-2 gap-3">
+                <div x-show="step.type === 'tiles'" class="quiz-tiles mt-4 grid grid-cols-2 gap-3">
                     <template x-for="(o, idx) in step.options" :key="o.label">
                         <button type="button" @click="pick(o.label)" :data-autofocus="idx === 0 ? '' : null"
                                 class="group flex flex-col items-center justify-center gap-2 text-center rounded-2xl border bg-white/10 p-3 min-h-28 font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:border-brand-gold hover:bg-white/20 focus-visible:border-brand-gold"
