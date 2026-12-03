@@ -23,7 +23,7 @@
                   hover(name) { if (window.matchMedia('(hover: hover)').matches) this.menu = name } }"
         @keydown.escape="mobile = false; menu = null" @click.outside="menu = null"
         @if(! $solid) x-init="scrolled = window.scrollY > 24" @scroll.window.passive="scrolled = window.scrollY > 24" @endif
-        :class="scrolled || mobile || menu ? 'bg-white/95 backdrop-blur border-brand-custard text-brand-navy shadow-sm' : 'bg-transparent border-transparent text-white'">
+        :class="scrolled || mobile || menu ? 'bg-brand-cream border-brand-custard text-brand-navy shadow-sm' : 'bg-transparent border-transparent text-white'">
     <div class="container-x flex items-center justify-between gap-4 transition-[padding] duration-300 {{ $solid ? 'py-4' : '' }}"
          @if(! $solid) :class="scrolled ? 'py-3' : 'py-5 lg:py-7'" @endif>
         <a href="{{ route('home') }}" class="flex items-center gap-2.5 font-display font-extrabold text-xl leading-none" aria-label="{{ $site['brand_name'] }}">
@@ -39,118 +39,104 @@
         <nav class="font-nav hidden lg:flex items-center gap-0.5 whitespace-nowrap font-medium text-[0.78rem] uppercase tracking-wide xl:gap-1 xl:text-sm xl:tracking-wider" aria-label="Main">
             <a href="{{ route('home') }}" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
 
-            {{-- TOURS: full-width mega menu, one column per tour type --}}
+            @php
+                $stem = fn (string $s) => \App\Models\Media::byStem($s)?->path;
+                $mt = $navTypes->keyBy('slug');
+                $services = [['self-drive', 'Self-Drive Tours', 'Freedom to follow your own road', 'Choose the freedom of the open road, the ease of a coach tour, or the comfort of a professional driver.', 'Explore Self-Drive'],
+                    ['coach-tours', 'Coach Tours', 'Italy made easy, together', 'See Italy’s iconic cities and scenic landscapes by coach, with expert guides and every detail arranged.', 'Explore Coach Tours'],
+                    ['chauffeur-driven', 'Chauffeur-Driven Tours', 'Sit back and enjoy the journey', 'Travel in comfort with a professional driver, thoughtfully planned routes, and local support along the way.', 'Explore Chauffeur Tours']];
+                $panel = 'absolute inset-x-0 top-full whitespace-normal px-4 text-sm normal-case tracking-normal before:absolute before:inset-x-0 before:-top-4 before:h-4';
+                $box = 'mx-auto grid max-w-[1390px] bg-brand-cream text-[#222] shadow-[0_30px_60px_-20px_rgb(0_0_0/0.45)] lg:grid-cols-[20rem_1fr]';
+            @endphp
+            {{-- SERVICES --}}
             <div @mouseenter="hover('tours')" @mouseleave="menu === 'tours' && (menu = null)">
-                {{-- "Tours" is a link to the Packages page; hovering (or the arrow button, for keyboard and touch) opens the mega menu --}}
-                <span class="inline-flex items-center rounded-lg uppercase hover:bg-current/10">
-                    <a href="{{ route('packages.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3 xl:pr-1" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
-                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pl-1 xl:pr-3" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the tours menu"
-                            @click="menu = menu === 'tours' ? null : 'tours'">
-                        <span class="inline-flex transition" :class="menu === 'tours' && 'rotate-180'"><x-icon name="chevron-down" class="w-4 h-4"/></span>
-                    </button>
+                <span class="inline-flex items-center uppercase">
+                    <a href="{{ route('packages.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the services menu" @click="menu = menu === 'tours' ? null : 'tours'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
                 </span>
-                <div id="mega-tours" x-show="menu === 'tours'" x-cloak x-transition.opacity.duration.200ms
-                     class="absolute inset-x-0 top-full whitespace-normal text-sm normal-case tracking-normal before:absolute before:inset-x-0 before:-top-4 before:h-4">
-                    <div class="border-t-4 border-brand-gold bg-white text-brand-navy shadow-[0_30px_60px_-20px_rgb(0_48_73/0.45)]">
-                        <div class="container-x grid gap-8 py-8 lg:grid-cols-3">
-                            @foreach($navTypes as $t)
-                                @php $pk = ($navPackages[$t->id] ?? collect())->take(4); @endphp
-                                <div class="min-w-0">
-                                    <a href="{{ route('tours.show', $t->slug) }}" class="group block" @click="menu = null">
-                                        @if($t->image)
-                                            <span class="block aspect-[16/7] overflow-hidden rounded-lg bg-brand-custard">
-                                                <x-picture :path="$t->image" sizes="26rem" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"/>
-                                            </span>
-                                        @endif
-                                        <span class="mt-3 block font-display text-2xl font-semibold group-hover:text-brand-red">{{ $t->name }}</span>
-                                    </a>
-                                    @if($t->summary)<p class="mt-1 text-sm font-normal text-ink-soft">{{ $t->summary }}</p>@endif
-                                    @if($pk->isNotEmpty())
-                                        <ul class="mt-3 space-y-0.5 border-t border-brand-custard pt-3">
-                                            @foreach($pk as $p)
-                                                <li><a href="{{ $p->url() }}" class="flex items-baseline justify-between gap-3 rounded-md px-2 py-1.5 text-sm font-semibold hover:bg-brand-custard-light hover:text-brand-red" @click="menu = null">
-                                                    <span class="truncate">{{ $p->title }}</span><span class="shrink-0 text-xs font-normal text-ink-soft">{{ $p->nights }} nights</span></a></li>
-                                            @endforeach
-                                        </ul>
-                                    @endif
-                                    <a href="{{ route('tours.show', $t->slug) }}" class="mt-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-red-dark hover:text-brand-navy" @click="menu = null">View all {{ strtolower($t->name) }} <x-icon name="arrow-right" class="h-4 w-4"/></a>
-                                </div>
-                            @endforeach
+                <div id="mega-tours" x-show="menu === 'tours'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
+                    <div class="{{ $box }}">
+                        <div class="relative isolate overflow-hidden bg-brand-navy p-8 text-white">
+                            <p class="eyebrow text-brand-gold">Discover Italy</p>
+                            <p class="mt-4 font-display text-3xl leading-tight">Travel Italy Your Way</p>
+                            <p class="mt-4">Three ways to make the journey yours.</p>
+                            <p class="mt-4 text-xs text-white/85">Choose the freedom of the open road, the ease of a coach tour, or the comfort of a professional driver. Every journey is thoughtfully planned by people who know Italy.</p>
+                            <a href="{{ route('packages.index') }}" class="mt-5 inline-block text-xs font-bold uppercase text-white underline">All packages</a>
                         </div>
-                        <div class="border-t border-brand-custard bg-brand-custard-light">
-                            <div class="container-x flex flex-wrap items-center justify-between gap-3 py-3 text-sm">
-                                <span class="font-semibold">Not sure which suits you? We will plan it around you.</span>
-                                <span class="flex gap-2"><a href="{{ route('packages.index') }}" class="btn btn-outline btn-sm" @click="menu = null">All packages</a><button type="button" class="btn btn-primary btn-sm" @click="menu = null; $store.modal.show()">Get a free quote</button></span>
+                        <div class="p-5">
+                            <p class="text-sm text-black/60">Choose the travel style that feels right for you.</p>
+                            <div class="mt-3 grid grid-cols-3 gap-4">
+                                @foreach($services as [$slug, $title, $sub, $text, $cta])
+                                    @continue(! isset($mt[$slug]))
+                                    <div class="flex flex-col border border-black/5 bg-white/40">
+                                        @if($mt[$slug]->image)<x-picture :path="$mt[$slug]->image" sizes="20rem" class="aspect-[12/7] w-full object-cover"/>@endif
+                                        <div class="flex flex-1 flex-col p-3">
+                                            <p class="font-display text-lg text-brand-red-dark">{{ $title }}</p>
+                                            <p class="mt-2 text-xs font-normal">{{ $sub }}</p>
+                                            <p class="mt-3 flex-1 text-xs font-normal">{{ $text }}</p>
+                                            <a href="{{ route('tours.show', $slug) }}" class="btn btn-primary btn-sm mt-4 w-full" @click="menu = null">{{ $cta }} <x-icon name="arrow-right" class="h-3.5 w-3.5"/></a>
+                                        </div>
+                                    </div>
+                                @endforeach
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            {{-- DESTINATIONS and TRAVEL STYLES: full-width mega menus with an image card per item (like goeurotours.com) --}}
-            @foreach([['destinations', 'By Cities', route('destinations.index'), 'destinations.*', $navDestinations, 'destinations.show', 'View More Cities', 'Not sure where to start? Tell us what you love and we will suggest a city.'],
-                      ['styles', 'Traveler Types', route('travel-styles.index'), 'travel-styles.*', $navStyles, 'travel-styles.show', 'Explore Traveler Types', 'Every style works with self drive, a private driver or a small-group coach.']]
-                     as [$key, $label, $allUrl, $routePattern, $items, $itemRoute, $allLabel, $promo])
-                @continue($items->isEmpty())
-                <div @mouseenter="hover('{{ $key }}')" @mouseleave="menu === '{{ $key }}' && (menu = null)">
-                    <span class="inline-flex items-center rounded-lg uppercase hover:bg-current/10">
-                        <a href="{{ $allUrl }}" class="py-2 pl-2 pr-0.5 xl:pl-3 xl:pr-1" @if(request()->routeIs($routePattern)) aria-current="page" @endif>{{ $label }}</a>
-                        <button type="button" class="py-2 pl-0.5 pr-2 xl:pl-1 xl:pr-3" :aria-expanded="menu === '{{ $key }}'" aria-controls="mega-{{ $key }}" aria-label="Show the {{ strtolower($label) }} menu"
-                                @click="menu = menu === '{{ $key }}' ? null : '{{ $key }}'">
-                            <span class="inline-flex transition" :class="menu === '{{ $key }}' && 'rotate-180'"><x-icon name="chevron-down" class="w-4 h-4"/></span>
-                        </button>
-                    </span>
-                    <div id="mega-{{ $key }}" x-show="menu === '{{ $key }}'" x-cloak x-transition.opacity.duration.200ms
-                         class="absolute inset-x-0 top-full whitespace-normal text-sm normal-case tracking-normal before:absolute before:inset-x-0 before:-top-4 before:h-4">
-                        <div class="border-t-4 border-brand-gold bg-white text-brand-navy shadow-[0_30px_60px_-20px_rgb(0_48_73/0.45)]">
-                            <div class="container-x grid gap-5 py-8" style="grid-template-columns: repeat({{ min(6, $items->count()) }}, minmax(0, 1fr))">
-                                @foreach($items->take(6) as $it)
-                                    <a href="{{ route($itemRoute, $it->slug) }}" class="group block min-w-0" @click="menu = null">
-                                        <span class="block aspect-[4/3] overflow-hidden rounded-xl bg-brand-custard">
-                                            @if($it->image)<x-picture :path="$it->image" sizes="16rem" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"/>@endif
-                                        </span>
-                                        <span class="mt-3 flex items-center justify-between gap-2 font-display text-xl font-semibold group-hover:text-brand-red">{{ $it->name }}<x-icon name="arrow-right" class="h-4 w-4 shrink-0 -translate-x-1 opacity-0 transition group-hover:translate-x-0 group-hover:opacity-100"/></span>
-                                        @if($it->tagline)<span class="mt-0.5 block text-sm font-normal text-ink-soft">{{ $it->tagline }}</span>@endif
+            {{-- BY CITIES --}}
+            <div @mouseenter="hover('destinations')" @mouseleave="menu === 'destinations' && (menu = null)">
+                <span class="inline-flex items-center uppercase">
+                    <a href="{{ route('destinations.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('destinations.*')) aria-current="page" @endif>By Cities</a>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'destinations'" aria-controls="mega-destinations" aria-label="Show the cities menu" @click="menu = menu === 'destinations' ? null : 'destinations'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                </span>
+                <div id="mega-destinations" x-show="menu === 'destinations'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
+                    <div class="{{ $box }}">
+                        <div class="bg-brand-navy p-8 text-white">
+                            <p class="eyebrow text-brand-gold">Explore</p>
+                            <p class="mt-4 font-display text-3xl leading-tight">Find Your Italian Escape</p>
+                            <p class="mt-4">Iconic cities. Unforgettable journeys.</p>
+                            <p class="mt-4 text-xs text-white/85">Explore Italy’s iconic cities and countryside with thoughtfully planned tours and local expertise.</p>
+                            <a href="{{ route('destinations.index') }}" class="btn btn-primary btn-sm mt-4">View More Cities <x-icon name="arrow-right" class="h-3.5 w-3.5"/></a>
+                        </div>
+                        <div class="p-5">
+                            <div class="grid grid-flow-col grid-cols-2 grid-rows-3 gap-3">
+                                @foreach($navDestinations->take(6) as $d)
+                                    <a href="{{ route('destinations.show', $d->slug) }}" class="flex items-center gap-3 border border-black/5 bg-white" @click="menu = null">
+                                        @if($d->image)<x-picture :path="$d->image" sizes="8rem" class="h-16 w-28 shrink-0 object-cover"/>@endif
+                                        <span><span class="block font-display text-lg text-brand-red-dark">{{ $d->name }}</span><span class="block text-xs font-normal">{{ $d->tagline }}</span></span>
                                     </a>
                                 @endforeach
                             </div>
-                            <div class="border-t border-brand-custard bg-brand-custard-light">
-                                <div class="container-x flex flex-wrap items-center justify-between gap-3 py-3 text-sm">
-                                    <span class="font-semibold">{{ $promo }}</span>
-                                    <span class="flex gap-2"><a href="{{ $allUrl }}" class="btn btn-outline btn-sm" @click="menu = null">{{ $allLabel }}</a><button type="button" class="btn btn-primary btn-sm" @click="menu = null; $store.modal.show()">Get a free quote</button></span>
-                                </div>
-                            </div>
+                            <div class="mt-4 text-right"><a href="{{ route('destinations.index') }}" class="btn btn-primary btn-sm" @click="menu = null">View More Cities <x-icon name="arrow-right" class="h-3.5 w-3.5"/></a></div>
                         </div>
                     </div>
                 </div>
-            @endforeach
+            </div>
 
-            {{-- ABOUT US: full-width mega menu, an image card for each company page plus a quote promo --}}
-            <div @mouseenter="hover('about')" @mouseleave="menu === 'about' && (menu = null)">
-                <button type="button" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10 inline-flex items-center gap-1 uppercase" :aria-expanded="menu === 'about'" aria-controls="mega-about"
-                        @click="menu = menu === 'about' ? null : 'about'">
-                    About Us <span class="inline-flex transition" :class="menu === 'about' && 'rotate-180'"><x-icon name="chevron-down" class="w-4 h-4"/></span>
-                </button>
-                <div id="mega-about" x-show="menu === 'about'" x-cloak x-transition.opacity.duration.200ms
-                     class="absolute inset-x-0 top-full whitespace-normal text-sm normal-case tracking-normal before:absolute before:inset-x-0 before:-top-4 before:h-4">
-                    <div class="border-t-4 border-brand-gold bg-white text-brand-navy shadow-[0_30px_60px_-20px_rgb(0_48_73/0.45)]">
-                        <div class="container-x grid gap-6 py-8 lg:grid-cols-[1fr_repeat(4,minmax(0,1fr))]">
-                            <div class="flex flex-col justify-between gap-6 rounded-xl bg-brand-navy p-6 text-white">
-                                <div>
-                                    <p class="eyebrow text-brand-gold">{{ $site['brand_name'] }}</p>
-                                    <p class="mt-3 font-display text-2xl font-semibold leading-tight">Journeys planned around you.</p>
-                                    <p class="mt-2 text-sm font-normal text-white/80">Tell us how you like to travel and we will shape the trip.</p>
-                                </div>
-                                <button type="button" class="btn btn-primary btn-sm self-start" @click="menu = null; $store.modal.show()">Get a free quote</button>
-                            </div>
-                            @foreach($aboutLinks as [$r, $label, $desc, $stem])
-                                @php $img = $aboutMedia->first(fn ($m) => str_starts_with($m->path, 'media/'.$stem.'-')); @endphp
-                                <a href="{{ route($r) }}" class="group block min-w-0" @click="menu = null">
-                                    <span class="block aspect-[4/3] overflow-hidden rounded-xl bg-brand-custard">
-                                        @if($img)<x-picture :path="$img->path" sizes="20rem" class="h-full w-full object-cover transition duration-700 group-hover:scale-105"/>@endif
-                                    </span>
-                                    <span class="mt-3 flex items-center justify-between gap-2 font-display text-xl font-semibold group-hover:text-brand-red">{{ $label }}<x-icon name="arrow-right" class="h-4 w-4 shrink-0 -translate-x-1 opacity-0 transition group-hover:translate-x-0 group-hover:opacity-100"/></span>
-                                    <span class="mt-0.5 block text-sm font-normal text-ink-soft">{{ $desc }}</span>
+            {{-- TRAVELER TYPES --}}
+            <div @mouseenter="hover('styles')" @mouseleave="menu === 'styles' && (menu = null)">
+                <span class="inline-flex items-center uppercase">
+                    <a href="{{ route('travel-styles.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3" @if(request()->routeIs('travel-styles.*')) aria-current="page" @endif>Traveler Types</a>
+                    <button type="button" class="py-2 pl-0.5 pr-2 xl:pr-3" :aria-expanded="menu === 'styles'" aria-controls="mega-styles" aria-label="Show the traveler types menu" @click="menu = menu === 'styles' ? null : 'styles'"><x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                </span>
+                <div id="mega-styles" x-show="menu === 'styles'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
+                    <div class="{{ $box }}">
+                        <div class="bg-brand-navy p-8 text-white">
+                            <p class="eyebrow text-brand-gold">Find your travel style</p>
+                            <p class="mt-4 font-display text-3xl leading-tight">Italy, Made For You</p>
+                            <p class="mt-3">Find the trip that fits you.</p>
+                            <p class="mt-4 text-xs text-white/85">Planning a romantic escape, family adventure, first visit, or food-filled getaway? Discover an Italian journey shaped around your travel style.</p>
+                            <a href="{{ route('travel-styles.index') }}" class="mt-5 inline-block text-xs font-bold uppercase text-white" @click="menu = null">Explore traveler types &rarr;</a>
+                        </div>
+                        <div class="grid grid-cols-3">
+                            @foreach($navStyles->take(6) as $st)
+                                <a href="{{ route('travel-styles.show', $st->slug) }}" class="border-b border-r border-black/10 p-4 hover:bg-white" @click="menu = null">
+                                    <span class="grid size-9 place-items-center rounded-full border border-brand-navy text-brand-navy" aria-hidden="true"><x-icon :name="['couples' => 'heart', 'families' => 'users', 'first-time-italy-visitors' => 'pin', 'food-and-wine-lovers' => 'glass', 'honeymooners' => 'heart', 'solo-travelers' => 'pin'][$st->slug] ?? 'star'" class="h-4 w-4"/></span>
+                                    <span class="mt-3 block font-display text-base text-brand-navy-soft">{{ $st->name }}</span>
+                                    <span class="mt-2 block text-[0.65rem] font-normal uppercase tracking-wider text-black/60">{{ $st->tagline }}</span>
+                                    <span class="mt-3 block text-xs font-normal">{{ $st->summary }}</span>
+                                    <span class="mt-3 block text-xs font-medium uppercase text-brand-red">Explore &rarr;</span>
                                 </a>
                             @endforeach
                         </div>
@@ -158,8 +144,28 @@
                 </div>
             </div>
 
-            <a href="{{ route('contact') }}" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10">Contact Us</a>
-            <button type="button" class="btn btn-primary btn-sm ml-1 xl:ml-2" @click="$store.modal.show()">Free Quote</button>
+            <a href="{{ route('faqs') }}" class="px-2 py-2 xl:px-3">FAQ</a>
+
+            {{-- ABOUT US --}}
+            <div @mouseenter="hover('about')" @mouseleave="menu === 'about' && (menu = null)">
+                <button type="button" class="inline-flex items-center gap-1 px-2 py-2 uppercase xl:px-3" :aria-expanded="menu === 'about'" aria-controls="mega-about" @click="menu = menu === 'about' ? null : 'about'">About Us <x-icon name="chevron-down" class="w-3.5 h-3.5"/></button>
+                <div id="mega-about" x-show="menu === 'about'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
+                    <div class="mx-auto grid max-w-[1390px] grid-cols-4 gap-5 bg-brand-cream p-6 text-[#222] shadow-[0_30px_60px_-20px_rgb(0_0_0/0.45)]">
+                        @foreach([['about', 'About Us', 'Choosing the right travel company makes all the difference between an ordinary trip and a lifetime experience.', 'it-site-story'],
+                            ['team', 'Meet The Team', 'Behind every unforgettable journey is a passionate team. Get to know the travel experts who turn your trip into a once-in-a-lifetime experience.', 'it-site-florence'],
+                            ['testimonials', 'Testimonials', 'Hear from travelers whose ordinary trips became extraordinary experiences, all thanks to choosing the right travel company.', 'it-site-venice'],
+                            ['blog.index', 'Blogs', 'From insider tips to inspiring stories, our blog is your gateway to unforgettable travel. Discover how the right planning makes all the difference.', 'it-site-como']] as [$r, $label, $desc, $img])
+                            <a href="{{ route($r) }}" class="group block" @click="menu = null">
+                                @if($stem($img))<x-picture :path="$stem($img)" sizes="20rem" class="aspect-[2/1] w-full object-cover"/>@endif
+                                <span class="mt-3 block text-base font-semibold uppercase text-brand-red group-hover:underline">{{ $label }}</span>
+                                <span class="mt-2 block text-xs font-normal">{{ $desc }}</span>
+                            </a>
+                        @endforeach
+                    </div>
+                </div>
+            </div>
+
+            <a href="{{ route('contact') }}" class="px-2 py-2 xl:px-3">Contact Us</a>
         </nav>
 
         <button type="button" class="lg:hidden flex shrink-0 items-center gap-2 rounded-full border-2 border-current py-1.5 pl-4 pr-3 text-xs font-extrabold uppercase tracking-[0.14em]" :aria-expanded="mobile" aria-controls="mobile-menu" @click="mobile = !mobile">

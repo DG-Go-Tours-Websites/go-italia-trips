@@ -171,6 +171,7 @@ class PackageController extends AdminController
             'itinerary' => ['nullable', 'array', 'max:60'],
             'itinerary.*.title' => ['nullable', 'string', 'max:150'],
             'itinerary.*.body' => ['nullable', 'string', 'max:3000'],
+            'itinerary.*.image' => ['nullable', 'string', 'max:255', 'exists:media,path'],
             'faqs' => ['nullable', 'array', 'max:30'],
             'faqs.*.question' => ['nullable', 'string', 'max:250'],
             'faqs.*.answer' => ['nullable', 'string', 'max:3000'],
@@ -196,7 +197,7 @@ class PackageController extends AdminController
             'inclusions' => $this->lines($data['inclusions'] ?? ''),
             'exclusions' => $this->lines($data['exclusions'] ?? ''),
             'itinerary' => collect($data['itinerary'] ?? [])->filter(fn ($d) => filled($d['title'] ?? null))
-                ->map(fn ($d) => ['title' => $d['title'], 'body' => $d['body'] ?? ''])->values()->all(),
+                ->map(fn ($d) => array_filter(['title' => $d['title'], 'body' => $d['body'] ?? '', 'image' => $d['image'] ?? null], fn ($v) => $v !== null && $v !== ''))->map(fn ($d) => $d + ['body' => ''])->values()->all(),
             'is_published' => $request->boolean('is_published'), 'is_featured' => $request->boolean('is_featured'),
             'is_sample' => $request->boolean('is_sample'), 'noindex' => $request->boolean('noindex'),
             'sort' => $data['sort'] ?? 0,

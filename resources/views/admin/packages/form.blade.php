@@ -120,6 +120,7 @@
                     <button type="button" class="btn btn-outline btn-sm" @click="down(i)" aria-label="Move down">&darr;</button>
                     <button type="button" class="btn btn-outline btn-sm" @click="remove(i)">Remove</button>
                 </div>
+                <input type="hidden" :name="'itinerary[' + i + '][image]'" :value="d.image || ''">
                 <div><label class="field-label" :for="'it-b-' + i">Description</label><textarea :id="'it-b-' + i" rows="3" class="field-input" :name="'itinerary[' + i + '][body]'" x-model="d.body" maxlength="3000"></textarea></div>
             </div>
         </template>

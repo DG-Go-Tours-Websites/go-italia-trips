@@ -77,7 +77,7 @@ class ItalySeeder extends Seeder
             $first = collect($this->d['packages'])->first(fn ($p) => in_array($s['slug'], $p['styles'], true) && $p['images']);
             $styles[$s['slug']] = $this->row('travel_styles', [
                 'name' => $s['name'], 'slug' => $s['slug'], 'tagline' => $s['tagline'], 'summary' => $s['summary'],
-                'image' => $this->path($s['image']) ?: $this->path($first['images'][0] ?? null), 'sort' => $i + 1, 'is_active' => true,
+                'image' => $this->path('it-card-'.$s['slug']) ?: $this->path($s['image']) ?: $this->path($first['images'][0] ?? null), 'sort' => $i + 1, 'is_active' => true,
                 'seo_title' => "Italy Tours for {$s['name']}",
             ]);
         }
@@ -88,7 +88,7 @@ class ItalySeeder extends Seeder
             $id = $this->row('packages', [
                 'tour_type_id' => $types[$p['type']], 'destination_id' => $cities[$main], 'title' => $p['title'], 'slug' => $p['slug'], 'nights' => $p['nights'],
                 'price_from' => $p['price'], 'price_was' => $p['was'], 'currency' => 'USD', 'summary' => \Illuminate\Support\Str::limit($p['intro'], 180, '...', true), 'description' => '<p>'.e($p['intro']).'</p>',
-                'highlights' => json_encode($p['highlights']), 'itinerary' => json_encode($p['days']),
+                'highlights' => json_encode($p['highlights']), 'itinerary' => json_encode(array_map(fn ($d) => ['title' => $d['title'], 'body' => $d['body'], 'image' => $this->path($d['image'] ?? null)], $p['days'])),
                 'inclusions' => json_encode($p['inclusions']), 'exclusions' => json_encode([]),
                 'is_published' => true, 'is_featured' => $i < 6, 'is_sample' => false, 'sort' => $i + 1,
                 'meta_description' => mb_substr("{$p['nights']}-night {$type['name']} tour of Italy. {$p['intro']}", 0, 300),
@@ -120,10 +120,13 @@ class ItalySeeder extends Seeder
         }
         foreach ([['John Carter', 'GoItaliaTrips planned the perfect getaway for us. The itinerary was seamless, and every stop felt magical. Highly recommended!'],
             ['Emma Taylor', 'Our honeymoon was unforgettable thanks to GoItaliaTrips. Stunning destinations, amazing food, and flawless planning. Couldn’t have asked for more!'],
-            ['Noah Smith', 'The self-drive tour exceeded our expectations. Every detail was handled beautifully, making it stress-free and so enjoyable. Thank you!']] as $i => [$name, $quote]) {
+            ['Noah Smith', 'The self-drive tour exceeded our expectations. Every detail was handled beautifully, making it stress-free and so enjoyable. Thank you!'],
+            ['Sophia Martinez', 'Our guided tour through Italy was outstanding from start to finish. Beautiful hotels, knowledgeable guides, and a perfectly paced itinerary made the entire experience relaxing and memorable. We felt supported every step of the way and can’t wait to travel again.'],
+            ['Daniel Roberts', 'From planning to arrival home, GoItaliaTrips made everything effortless. The chauffeur-driven experience was comfortable, flexible, and incredibly well organized. We discovered incredible places we would have never found on our own. Truly a first-class Italian journey.'],
+            ['Olivia Bennett', 'Our Italy vacation was perfectly tailored to our interests. The balance of iconic sights and local experiences was spot on, and the support throughout the trip gave us total peace of mind. An amazing way to explore Italy without any stress.']] as $i => [$name, $quote]) {
             $this->row('testimonials', ['name' => $name, 'quote' => $quote, 'source' => 'Google (to confirm)', 'is_placeholder' => false, 'is_active' => false, 'sort' => $i + 1]);
         }
-        foreach (['10 Must-See Destinations on Your Italian Road Trip' => 'site-amalfi', 'A Taste of Italy: Must-Try Dishes and Regional Food Experiences' => 'site-tuscany', 'How to Plan the Perfect Italian Honeymoon: Tips and Top Destinations' => 'site-como'] as $title => $image) {
+        foreach (['10 Must-See Destinations on Your Italian Road Trip' => 'it-site-amalfi', 'A Taste of Italy: Must-Try Dishes and Regional Food Experiences' => 'it-site-tuscany', 'How to Plan the Perfect Italian Honeymoon: Tips and Top Destinations' => 'it-site-como'] as $title => $image) {
             $this->row('posts', ['title' => $title, 'slug' => \Illuminate\Support\Str::slug($title), 'excerpt' => $title, 'category' => 'Blog',
                 'body' => '<p>[CONFIRM: article text. The source site lists this title without a published article.]</p>', 'image' => $this->path($image),
                 'is_published' => true, 'published_at' => '2024-11-05 00:00:00', 'noindex' => true]);

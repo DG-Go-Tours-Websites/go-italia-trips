@@ -36,7 +36,7 @@ class PackageContentTest extends TestCase
         $this->assertContains('International flights', $p->exclusions);
 
         $this->get($p->url())->assertOk()->assertSee('Highlights')->assertSee('Quedlinburg&#039;s UNESCO old town', false)
-            ->assertSee('Day 2: Quedlinburg old town')->assertSee('Not included');
+            ->assertSee('Quedlinburg old town')->assertSee('Not included');
 
         // edited packages are left alone on a second run
         $p->update(['summary' => 'Edited']);

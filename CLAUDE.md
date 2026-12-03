@@ -4,7 +4,10 @@
 > (Destinations), 6 traveler types (Travel styles), 23 tours, FAQs, team, contact details and pages from
 > `database/seeders/data/italy.json` + `database/seed-images/it-*.jpg` (importer used: `scripts/import-from-goitaliatrips.py.txt`).
 > `DatabaseSeeder` runs only Pages, Quiz and Italy seeders; the German seeders/images remain because tests use them.
-> Home = `resources/views/home.blade.php` (section-by-section copy). Inner pages still use the shared platform layouts.
+> All public pages copy the source site's layouts (2026-12-03): header mega menus; `partials/it-hero` (centred photo hero + quiz;
+> `variant` green/tour); shared bands in `partials/it/*` (intro, reviews, payments, guide, cta, custom-box), `partials/sections/{why,how,banner,partners}`;
+> `components/package-card` (source card; `compact` on tour type pages); tour page = stats bar, tabbed day-photo timeline, Enquire Now.
+> Itinerary days are `{title, body, image}` (the admin keeps `image` in a hidden field).
 > Reviews are imported hidden. Not launch-ready: see `docs/reference/CONTENT_TO_CONFIRM.md`. The text below describes the
 > shared platform; ignore Germany-specific details.
 

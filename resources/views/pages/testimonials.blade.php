@@ -1,7 +1,8 @@
 @extends('layouts.app')
+@section('flush_footer', '1')
 
 @section('content')
-@include('partials.page-header', ['title' => 'What our travelers say', 'lead' => 'Real words from the people we plan trips for.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['Testimonials', null]]])
+@include('partials.page-header', ['quiz' => true, 'title' => 'What our travelers say', 'lead' => 'Real words from the people we plan trips for.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['Testimonials', null]]])
 
 <section class="bg-brand-cream py-14 sm:py-20" aria-label="Testimonials">
     <div class="container-x">
@@ -34,4 +35,8 @@
         </div>
     </div>
 </section>
+@include('partials.sections.banner')
+@include('partials.it.payments')
+@include('partials.sections.partners')
+@include('partials.it.cta')
 @endsection

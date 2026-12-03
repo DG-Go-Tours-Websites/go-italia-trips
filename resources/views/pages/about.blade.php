@@ -1,42 +1,44 @@
 @extends('layouts.app')
+@section('flush_footer', '1')
 
 @section('content')
-@include('partials.page-header', ['quiz' => true, 'title' => $page->title, 'crumbs' => [['Home', route('home')], [$page->title, null]]])
+@php $hero = fn (string $stem) => \App\Models\Media::byStem($stem)?->path; @endphp
+@include('partials.page-header', ['quiz' => true, 'title' => request()->routeIs('team') ? 'Enjoy a Secured Vacation' : $page->title, 'heroImage' => $hero(request()->routeIs('team') ? 'it-hero-contact' : 'it-hero-about'),
+    'highlight' => request()->routeIs('team') ? 'Trip to Italy' : null, 'lead' => request()->routeIs('team') ? null : 'We’re here to make your Italy journey smooth, inspiring, and truly unforgettable.', 'crumbs' => [['Home', route('home')], [$page->title, null]]])
 @if(request()->routeIs('about'))
-    @php $aboutImg = \App\Models\Destination::active()->get()->first(fn ($d) => $d->image)?->image ?? \App\Models\TourType::active()->get()->first(fn ($t) => $t->image)?->image; @endphp
+    @include('partials.sections.how')
     <section class="py-14 sm:py-20" aria-labelledby="about-title">
-        <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-            @if($aboutImg)
-                <div class="overflow-hidden rounded-2xl shadow-card"><x-picture :path="$aboutImg" sizes="(min-width: 1024px) 46rem, 100vw" class="aspect-[4/3] w-full object-cover"/></div>
-            @endif
-            <div class="{{ $aboutImg ? '' : 'lg:col-span-2 max-w-3xl' }}">
-                <p class="eyebrow text-brand-red-dark">About {{ $site['brand_name'] }}</p>
-                <h2 id="about-title" class="mt-4">Italy vacations planned around you</h2>
-                <span class="flag-rule" aria-hidden="true"></span>
-                <div class="prose-ggt mt-5 text-base sm:text-lg">{!! $content !!}</div>
-                <p class="mt-8"><x-button @click="$store.modal.show()">Get a Free Quote</x-button></p>
+        <div class="container-x grid items-center gap-10 lg:grid-cols-2">
+            <div class="grid grid-cols-2 gap-1">
+                @foreach([1, 2, 3, 4] as $n)@if($hero('it-about-'.$n))<x-picture :path="$hero('it-about-'.$n)" sizes="20rem" class="aspect-[4/5] w-full object-cover even:mb-8"/>@endif @endforeach
+            </div>
+            <div>
+                <h2 id="about-title" class="!font-sans !font-bold text-brand-navy">Our Story,<br>Your Adventure</h2>
+                <div class="prose-ggt mt-5 text-sm">{!! \Illuminate\Support\Str::before($page->content, '<h2>') !!}</div>
             </div>
         </div>
+        <div class="container-x mt-16 grid items-center gap-10 lg:grid-cols-2">
+            <div>
+                <h2 class="!font-sans !text-2xl !font-bold text-brand-navy">Our Story</h2>
+                <div class="prose-ggt mt-4 text-sm">{!! \Illuminate\Support\Str::after($page->content, '</h2>') !!}</div>
+                <x-button class="mt-6" @click="$store.modal.show()">Get a Free Quote</x-button>
+            </div>
+            @if($hero('it-about-story') ?: $hero('it-site-story'))<x-picture :path="$hero('it-about-story') ?: $hero('it-site-story')" sizes="(min-width: 1024px) 40rem, 100vw" class="aspect-[16/9] w-full object-cover shadow-[12px_12px_0_var(--color-brand-navy)]"/>@endif
+        </div>
     </section>
-    {{-- the team page shares this view --}}
     @include('partials.sections.why')
+    @include('partials.it.reviews')
     @include('partials.sections.banner')
-    @include('partials.sections.partners', ['light' => true])
+    @include('partials.it.payments')
+    @include('partials.sections.partners')
+    @include('partials.it.guide')
+    @include('partials.it.cta')
 @elseif(request()->routeIs('team'))
-    <section class="py-14 sm:py-20" aria-labelledby="team-title">
-        <div class="container-x">
-            <div class="mx-auto max-w-3xl text-center">
-                <p class="eyebrow centered text-brand-red-dark">Our team</p>
-                <h2 id="team-title" class="mt-4">The people behind your trip</h2>
-                <span class="flag-rule centered" aria-hidden="true"></span>
-                <div class="prose-ggt mx-auto mt-5 text-base sm:text-lg">{!! $content !!}</div>
-            </div>
-        </div>
-    </section>
+    <h2 class="sr-only">The people behind your trip</h2>
     @if($members->isNotEmpty())
-    <section class="bg-brand-cream pb-16 pt-20 sm:pb-24" aria-label="Team members" x-data="{ open: null }" @keydown.escape.window="open = null" x-effect="document.body.classList.toggle('overflow-hidden', open !== null)">
+    <section class="py-14 sm:py-20" aria-label="Team members" x-data="{ open: null }" @keydown.escape.window="open = null" x-effect="document.body.classList.toggle('overflow-hidden', open !== null)">
         <div class="container-x">
-            <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+            <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                 @foreach($members as $m)
                     <li class="group card flex flex-col overflow-hidden text-center transition duration-500 hover:-translate-y-1.5 hover:shadow-xl">
                         <button type="button" class="flex h-full w-full flex-col text-center" @click="open = {{ $m->id }}" aria-haspopup="dialog" aria-label="View profile: {{ $m->name }}">
@@ -47,11 +49,14 @@
                                 <span class="grid h-full w-full place-items-center text-brand-gold/70" aria-hidden="true"><x-icon name="users" class="h-20 w-20"/></span>
                             @endif
                         </div>
-                        <div class="flex flex-1 flex-col p-6">
-                            <h3 class="text-xl">{{ $m->name }}</h3>
-                            @if($m->role)<p class="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-red-dark">{{ $m->role }}</p>@endif
-                            @if($m->bio)<p class="mt-3 line-clamp-3 text-ink-soft">{{ $m->bio }}</p>@endif
-                            <span class="mt-4 inline-flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-red-dark">View profile <x-icon name="arrow-right" class="h-4 w-4 transition group-hover:translate-x-1"/></span>
+                        <div class="flex flex-1 flex-col p-4 text-left">
+                            <h3 class="!font-sans !text-base !font-bold uppercase text-brand-navy">{{ $m->name }}</h3>
+                            <span class="sr-only">{{ $m->role }}</span>
+                            @if($m->bio)<p class="mt-2 line-clamp-3 flex-1 text-xs">{{ $m->bio }}</p>@endif
+                            <span class="mt-4 flex items-center justify-between">
+                                <span class="grid size-7 place-items-center rounded-full bg-brand-navy text-sm font-bold text-white" aria-hidden="true">f</span>
+                                <span class="btn btn-primary btn-sm">See More</span>
+                            </span>
                         </div>
                         </button>
                     </li>
@@ -93,5 +98,7 @@
     <div class="container-x py-12"><div class="prose-ggt text-lg">{!! $content !!}</div>
         <p class="mt-8"><x-button @click="$store.modal.show()">Get a Free Quote</x-button></p>
     </div>
+    @include('partials.it.reviews')
+    @include('partials.it.cta')
 @endif
 @endsection

@@ -1,62 +1,20 @@
 @extends('layouts.app')
 
-{{-- One travel style, laid out like gobelgiumtrips.com/travel-styles/{style}: quiz hero, "Italy for X" text + what to expect,
-     the trips in this style, other styles, and a "Ready for X?" closing band. --}}
+{{-- Traveler type page, laid out like goitaliatrips.com/traveler-types/{type}/ --}}
+@section('flush_footer', '1')
 @section('content')
-@include('partials.collection-hero', [
-    'heroImage' => $style->image, 'eyebrow' => $style->tagline ?: $style->name.' travel',
-    'title' => $style->name.' Tours of Italy', 'lead' => $style->summary,
-    'crumbs' => [['Home', route('home')], ['Travel styles', route('travel-styles.index')], [$style->name, null]],
-])
-@php $points = $style->points(); @endphp
-
-{{-- ABOUT --}}
-<section class="bg-white py-16 sm:py-24" aria-labelledby="about-style">
-    <div class="container-x max-w-3xl text-center">
-        <p class="eyebrow centered text-brand-red-dark">{{ $style->name }} travel</p>
-        <h2 id="about-style" class="mt-4">Italy for <em class="font-medium italic text-brand-red">{{ strtolower($style->name) }}</em> travelers</h2>
-        <span class="flag-rule centered" aria-hidden="true"></span>
-        @if($style->description)<div class="prose-ggt mx-auto mt-6 text-left sm:text-center">{!! $style->description !!}</div>
-        @elseif($style->summary)<p class="mt-6 text-lg text-ink-soft">{{ $style->summary }}</p>@endif
-        @if($points)
-            <ul class="mt-8 flex flex-wrap justify-center gap-2" aria-label="What to expect">
-                @foreach($points as $pt)
-                    <li class="inline-flex items-center gap-1.5 rounded-full border border-brand-custard bg-brand-custard-light px-3.5 py-1.5 text-sm font-semibold text-brand-navy">
-                        <x-icon name="check" class="size-4 text-brand-red"/>{{ $pt }}</li>
-                @endforeach
-            </ul>
-        @endif
-        <x-button class="mt-8" data-title="Get a quote: {{ $style->name }} trip" data-prefill="Interested in: a {{ strtolower($style->name) }} trip."
-                  @click="$store.modal.show({form:'package_quote', ...$el.dataset})">Get a free quote <x-icon name="arrow-right" class="w-5 h-5"/></x-button>
-    </div>
-</section>
-
-{{-- TRIPS --}}
-<section class="bg-brand-cream py-16 sm:py-24" aria-labelledby="style-pkgs">
+@include('partials.collection-hero', ['heroImage' => $style->image, 'title' => 'Discover Italy With '.$style->name, 'lead' => null, 'crumbs' => [['Home', route('home')], ['Traveler Types', route('travel-styles.index')], [$style->name, null]]])
+<section class="py-14 sm:py-20" aria-labelledby="style-title">
     <div class="container-x">
-        <div class="mb-10 flex flex-wrap items-end justify-between gap-6">
-            <div class="max-w-2xl">
-                <h2 id="style-pkgs">{{ $style->name }} <em class="font-medium italic text-brand-red">trips</em></h2>
-                <span class="flag-rule" aria-hidden="true"></span>
-                <p class="mt-5 text-base text-ink-soft sm:text-lg">{{ $packages->count() }} {{ Str::plural('trip', $packages->count()) }} to start from. Every one can be changed to fit your dates, pace and budget.</p>
-            </div>
-            <x-button :href="route('packages.index')" variant="outline" size="sm">All packages <x-icon name="arrow-right" class="h-4 w-4"/></x-button>
-        </div>
-        @if($packages->isEmpty())<p class="text-ink-soft">No packages listed for this style yet. Ask us for a tailored trip.</p>
-        @else<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">@foreach($packages as $p)<x-package-card :package="$p"/>@endforeach</div>@endif
+        <h2 id="style-title" class="text-center !font-sans !text-3xl !font-bold text-brand-navy-dark">Find Your Perfect Italy Trip</h2>
+        <p class="mt-3 text-center text-sm italic text-black/60">Explore handpicked Italian tours for {{ $style->name }}, tailored to your interests and travel style.</p>
+        @if($packages->isEmpty())<p class="mt-10 text-center">No tours listed for this style yet. Ask us for a tailored trip.</p>
+        @else<div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">@foreach($packages as $p)<x-package-card :package="$p"/>@endforeach</div>@endif
+        @include('partials.it.custom-box', ['title' => 'Didn’t Find the Right Italy Trip for Your Travel Style?', 'text' => 'Tell us how you love to travel, whether as a couple, family, solo traveler, or food and wine lover. Our Italy specialists will tailor an itinerary to your interests and pace.', 'button' => 'Plan My Custom Italy Trip'])
     </div>
 </section>
-
-{{-- OTHER STYLES --}}
-@if($others->isNotEmpty())
-<section class="bg-white py-16 sm:py-24" aria-labelledby="style-more">
-    <div class="container-x">
-        <h2 id="style-more">Other ways to see <em class="font-medium italic text-brand-red">Italy</em></h2>
-        <span class="flag-rule" aria-hidden="true"></span>
-        <div class="mt-10">@include('partials.collection-tiles', ['items' => $others, 'itemRoute' => 'travel-styles.show'])</div>
-    </div>
-</section>
-@endif
-
-@include('partials.ready-band', ['eyebrow' => $style->name, 'before' => 'Ready for a', 'emphasis' => strtolower($style->name).' trip?', 'subject' => 'a '.strtolower($style->name).' trip'])
+@include('partials.it.reviews')
+@include('partials.sections.why')
+@include('partials.it.payments')
+@include('partials.it.cta')
 @endsection

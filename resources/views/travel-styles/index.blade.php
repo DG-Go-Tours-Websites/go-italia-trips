@@ -1,24 +1,25 @@
 @extends('layouts.app')
 
-{{-- Travel styles overview, laid out like gobelgiumtrips.com/travel-styles: quiz hero, photo tile per style (name, tour count, Explore), closing band. --}}
+@section('flush_footer', '1')
 @section('content')
-@include('partials.collection-hero', [
-    'heroImage' => $styles->first()?->image, 'eyebrow' => 'Travel your way',
-    'title' => 'Travel styles for Italy',
-    'lead' => 'Romantic, family, foodie or solo: choose the trip that fits you. Pick a style to see the trips that fit it.',
-    'crumbs' => [['Home', route('home')], ['Travel styles', null]],
-])
-
-<section class="bg-white py-16 sm:py-24" aria-labelledby="styles-title">
+@include('partials.collection-hero', ['heroImage' => $styles->first()?->image, 'title' => 'Find Your Way To Italy', 'lead' => null, 'crumbs' => [['Home', route('home')], ['Traveler Types', null]]])
+<section class="py-14 sm:py-20" aria-labelledby="list-title">
     <div class="container-x">
-        <div class="mb-10 max-w-2xl">
-            <h2 id="styles-title">All our <em class="font-medium italic text-brand-red">travel styles</em></h2>
-            <span class="flag-rule" aria-hidden="true"></span>
-            <p class="mt-5 text-base text-ink-soft sm:text-lg">Pick a style to see the trips that fit it. Every style works with self drive, a private driver or a small-group coach.</p>
-        </div>
-        @include('partials.collection-tiles', ['items' => $styles, 'itemRoute' => 'travel-styles.show'])
+        <h2 id="list-title" class="text-center !font-sans !text-3xl !font-bold text-brand-navy-dark">Choose Your Travel Style</h2>
+        <ul class="mx-auto mt-12 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            @foreach($styles as $o)
+                <li><a href="{{ route('travel-styles.show', $o->slug) }}" class="group relative isolate grid aspect-[7/5] place-items-center overflow-hidden text-center text-white">
+                    @if($o->image)<x-picture :path="$o->image" sizes="(min-width: 1024px) 20rem, (min-width: 640px) 45vw, 100vw" class="absolute inset-0 -z-20 h-full w-full object-cover transition duration-500 group-hover:scale-105"/>@endif
+                    <span class="absolute inset-0 -z-10 bg-black/40 transition group-hover:bg-black/25" aria-hidden="true"></span>
+                    <span class="px-3 text-lg font-bold">{{ $o->name }}</span>
+                </a></li>
+            @endforeach
+        </ul>
+        @include('partials.it.custom-box', ['title' => 'Didn’t Find the Right Italy Trip for Your Travel Style?', 'text' => 'Tell us how you love to travel, whether as a couple, family, solo traveler, or food and wine lover. Our Italy specialists will tailor an itinerary to your interests and pace.', 'button' => 'Plan My Custom Italy Trip'])
     </div>
 </section>
-
-@include('partials.ready-band', ['eyebrow' => 'Your Italy trip', 'before' => 'Not sure which', 'emphasis' => 'style suits you?', 'subject' => 'a Italy trip'])
+@include('partials.it.reviews')
+@include('partials.it.intro')
+@include('partials.sections.partners')
+@include('partials.it.cta')
 @endsection

@@ -3,10 +3,11 @@
 @php
     $heroImage = ($heroImage ?? null) ?: \App\Models\Media::byStem('it-site-venice')?->path;
     $quiz = $quiz ?? true;
+    $green = ($variant ?? null) === 'green';
 @endphp
 <section class="relative isolate overflow-hidden bg-brand-navy-dark text-center text-white">
     @if($heroImage)<x-picture :path="$heroImage" priority sizes="100vw" class="absolute inset-0 -z-20 h-full w-full object-cover"/>@endif
-    <div class="absolute inset-0 -z-10 bg-black/50" aria-hidden="true"></div>
+    <div class="absolute inset-0 -z-10 {{ $green ? 'bg-brand-navy/80' : 'bg-black/45' }}" aria-hidden="true"></div>
     <div class="container-x pt-28 pb-12 sm:pt-36 sm:pb-16">
         @if(!empty($crumbs))
             <nav aria-label="Breadcrumb" class="mb-4 text-xs text-white/85">
@@ -17,9 +18,9 @@
                 </ol>
             </nav>
         @endif
-        <h1 class="mx-auto max-w-4xl !font-sans text-3xl !font-black uppercase sm:text-[2.5rem]">{{ $title }}
+        <h1 class="mx-auto max-w-4xl {{ $green ? 'text-4xl sm:text-5xl' : (($variant ?? null) === 'tour' ? '!font-sans !text-3xl !font-bold' : '!font-sans text-3xl !font-black uppercase sm:text-[2.5rem]') }}">{{ $title }}
             @if(!empty($highlight))<span class="mx-auto mt-3 block w-fit rounded-md bg-brand-red px-4 py-1.5 text-2xl sm:text-3xl">{{ $highlight }}</span>@endif</h1>
-        @if(!empty($lead))<p class="mx-auto mt-4 max-w-2xl text-lg font-semibold">{{ $lead }}</p>@endif
+        @if(!empty($lead))<p class="mx-auto mt-4 max-w-2xl font-semibold {{ ($variant ?? null) === 'tour' ? 'text-sm' : 'text-lg' }}">{{ $lead }}</p>@endif
         @if($quiz)
             <p class="mx-auto mt-5 max-w-xl font-bold leading-snug">Complete The Survey Below For<br>Exclusive Access To Our Top Package Deals</p>
             <div class="quiz-light mx-auto mt-4 max-w-2xl text-left"><x-hero-quiz/></div>

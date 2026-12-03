@@ -8,117 +8,115 @@
     @endpush
 @endif
 
+@section('flush_footer', '1')
 @section('content')
-@include('partials.page-header', [
-    'title' => $package->title,
-    'lead' => $package->summary,
-    'crumbs' => [['Home', route('home')], ['Packages', route('packages.index')], [$package->title, null]],
-])
+{{-- Tour page, laid out like goitaliatrips.com/package/{tour}/ --}}
+@include('partials.it-hero', ['heroImage' => $package->coverPath(), 'title' => $package->title, 'lead' => $package->summary, 'highlight' => null, 'variant' => 'tour',
+    'crumbs' => [['Home', route('home')], ['Packages', route('packages.index')], [$package->title, null]]])
 
-<div class="container-x py-10 grid gap-10 lg:grid-cols-[1fr_22rem]">
-    <div class="min-w-0 space-y-10">
-        {{-- Gallery --}}
-        @if($package->images->isNotEmpty())
-            <div class="grid gap-3 {{ $package->images->count() > 1 ? 'sm:grid-cols-3' : '' }}">
-                @foreach($package->images as $img)
-                    <div class="rounded-2xl overflow-hidden bg-brand-custard {{ $loop->first && $package->images->count() > 1 ? 'sm:col-span-3' : '' }}">
-                        <x-picture :path="$img->path" :alt="$img->alt" :priority="$loop->first"
-                            :sizes="$loop->first ? '(min-width: 1024px) 46rem, 100vw' : '(min-width: 640px) 15rem, 100vw'" class="w-full h-full object-cover {{ $loop->first ? 'max-h-[28rem]' : 'aspect-[3/2]' }}"/>
-                    </div>
-                @endforeach
-            </div>
-        @endif
+<dl class="grid gap-6 bg-brand-navy-dark py-6 text-center text-white sm:grid-cols-3">
+    @foreach([['clock', 'Duration', ($package->nights + 1).' Days / '.$package->nights.' Nights Tour'], ['document', 'Price', $package->priceLabel()], ['pin', 'Tour style', $package->tourType->name]] as [$ic, $label, $value])
+        <div class="{{ $loop->first ? '' : 'sm:border-l sm:border-white/20' }}">
+            <x-icon :name="$ic" class="mx-auto h-8 w-8"/>
+            <dt class="mt-2 font-bold uppercase">{{ $label }}</dt>
+            <dd class="mt-2 text-brand-gold">{{ $value }}@if($label === 'Price' && $package->hasSale()) <s class="ml-2 text-xs text-white/60">{{ $package->wasLabel() }}</s>@endif</dd>
+        </div>
+    @endforeach
+</dl>
 
-        <dl class="grid grid-cols-3 gap-3 text-center">
-            <div class="bg-brand-custard-light rounded-xl p-3"><dt class="text-xs font-bold uppercase tracking-wider text-ink-soft">Style</dt><dd class="font-bold">{{ $package->tourType->name }}</dd></div>
-            <div class="bg-brand-custard-light rounded-xl p-3"><dt class="text-xs font-bold uppercase tracking-wider text-ink-soft">Duration</dt><dd class="font-bold">{{ $package->nights }} nights</dd></div>
-            <div class="bg-brand-custard-light rounded-xl p-3"><dt class="text-xs font-bold uppercase tracking-wider text-ink-soft">Destination</dt><dd class="font-bold"><a class="underline" href="{{ route('destinations.show', $package->destination->slug) }}">{{ $package->destination->name }}</a></dd></div>
-        </dl>
+@php
+    $days = collect($package->itinerary ?? []);
+    $highlights = $package->highlightItems();
+    $overnights = $days->map(fn ($d, $i) => preg_match('/Overnight:\s*(.+)$/m', $d['body'] ?? '', $m) ? ['Day '.($i + 1), trim($m[1])] : null)->filter()->values();
+    $map = $package->images->first(fn ($i) => str_starts_with((string) $i->alt, 'Route map')) ?? $package->images->skip(1)->first();
+    $tabs = array_filter(['details' => $days->isNotEmpty() ? 'Itinerary Details' : null, 'highlights' => $highlights ? 'Tour Highlights' : null, 'overnights' => $overnights->isNotEmpty() ? 'Overnights' : null,
+        'includes' => $package->inclusions || $package->exclusions ? 'Package Includes' : null, 'map' => $map ? 'Map' : null]);
+@endphp
+<section class="py-12 sm:py-16" aria-labelledby="itinerary-title" x-data="{ tab: '{{ array_key_first($tabs) }}' }">
+    <div class="container-x max-w-6xl">
+        <h2 id="itinerary-title" class="text-center !font-sans !font-bold uppercase text-black"><span class="block text-lg font-normal">Package</span>Itinerary</h2>
+        <div class="mt-10 flex flex-wrap gap-1" role="tablist">
+            @foreach($tabs as $key => $label)
+                <button type="button" role="tab" class="flex-1 whitespace-nowrap px-4 py-3 text-xs font-medium uppercase transition" :aria-selected="tab === '{{ $key }}'"
+                        :class="tab === '{{ $key }}' ? 'bg-brand-gold text-brand-navy-dark' : 'bg-brand-red text-white'" @click="tab = '{{ $key }}'">{{ $label }}</button>
+            @endforeach
+        </div>
 
-        @if($package->is_sample)
-            <p class="rounded-xl border-2 border-brand-gold bg-brand-custard-light p-4 font-bold">SAMPLE package: itinerary, inclusions and pricing are placeholders and will be replaced.</p>
-        @endif
-
-        <section aria-labelledby="overview">
-            <h2 id="overview" class="text-2xl sm:text-3xl">Overview</h2>
-            <div class="prose-ggt mt-4">{!! $package->description !!}</div>
-        </section>
-
-        @php $highlights = $package->highlightItems(); @endphp
-        @if($highlights)
-            <section aria-labelledby="highlights">
-                <h2 id="highlights" class="text-2xl sm:text-3xl">Highlights</h2>
-                <ul class="mt-5 grid gap-5 sm:grid-cols-2">
-                    @foreach($highlights as $h)
-                        @if($h['image'])
-                            <li class="overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-brand-custard">
-                                <x-picture :path="$h['image']" sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 100vw" class="aspect-[3/2] w-full object-cover"/>
-                                <div class="p-4">
-                                    <h3 class="text-xl">{{ $h['title'] }}</h3>
-                                    @if($h['text'])<p class="mt-1 text-sm text-ink-soft">{{ $h['text'] }}</p>@endif
-                                </div>
-                            </li>
-                        @else
-                            <li class="flex gap-3"><span class="mt-1 grid place-items-center w-6 h-6 shrink-0 rounded-full bg-brand-gold text-brand-navy"><x-icon name="check" class="w-4 h-4"/></span>
-                                <span><span class="font-semibold">{{ $h['title'] }}</span>@if($h['text'])<span class="block text-sm text-ink-soft">{{ $h['text'] }}</span>@endif</span></li>
-                        @endif
-                    @endforeach
-                </ul>
-            </section>
-        @endif
-
-        @if($package->itinerary)
-            <section aria-labelledby="itinerary">
-                <h2 id="itinerary" class="text-2xl sm:text-3xl">Day-by-day itinerary</h2>
-                <div class="mt-4 space-y-3">
-                    @foreach($package->itinerary as $day)
-                        <x-faq-item :question="$day['title'] ?? 'Day '.$loop->iteration" :open="$loop->first">{{ $day['body'] ?? '' }}</x-faq-item>
-                    @endforeach
-                </div>
-            </section>
-        @endif
-
-        @if($package->inclusions || $package->exclusions)
-            <section class="grid gap-6 sm:grid-cols-2" aria-label="Inclusions and exclusions">
-                @foreach([['Included', $package->inclusions, 'check'], ['Not included', $package->exclusions, 'x']] as [$label, $items, $ic])
-                    @if($items)
-                        <div class="card p-5">
-                            <h2 class="text-2xl">{{ $label }}</h2>
-                            <ul class="mt-3 space-y-2">@foreach($items as $i)<li class="flex gap-2"><x-icon :name="$ic" class="w-5 h-5 mt-0.5 shrink-0 {{ $ic === 'check' ? 'text-green-700' : 'text-brand-red-dark' }}"/>{{ $i }}</li>@endforeach</ul>
+        <div x-show="tab === 'details'" class="mt-10">
+            <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Itinerary Details</h3>
+            <ol class="mt-6">
+                @foreach($days as $day)
+                    @php [$prefix, $name] = array_pad(explode(': ', $day['title'] ?? '', 2), 2, null); $body = trim(preg_replace('/Overnight:.*$/m', '', $day['body'] ?? '')); $night = preg_match('/Overnight:\s*(.+)$/m', $day['body'] ?? '', $m) ? trim($m[1]) : null; @endphp
+                    <li class="grid gap-4 pb-6 sm:grid-cols-[5rem_1fr]">
+                        <p class="text-sm sm:pt-5">Day {{ $loop->iteration }}</p>
+                        <div class="grid gap-6 border-brand-navy-dark sm:border-l-2 sm:pl-8 {{ ! empty($day['image']) ? 'lg:grid-cols-[24rem_1fr]' : '' }}">
+                            @if(! empty($day['image']))<x-picture :path="$day['image']" sizes="(min-width: 1024px) 24rem, 100vw" class="aspect-[8/5] w-full self-start object-cover"/>@endif
+                            <div>
+                                <h4 class="!font-sans text-lg font-normal uppercase">{{ $name ?? $prefix }}</h4>
+                                <p class="mt-3 max-w-xl text-sm">{{ $body }}</p>
+                                @if($night)<p class="mt-3 text-sm">Overnight: {{ $night }}</p>@endif
+                            </div>
                         </div>
-                    @endif
+                    </li>
                 @endforeach
-            </section>
+            </ol>
+        </div>
+
+        <div x-show="tab === 'highlights'" x-cloak class="mt-10">
+            <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Tour Highlights</h3>
+            <ul class="mt-6 grid gap-6 md:grid-cols-2">
+                @foreach($highlights as $h)
+                    <li class="flex gap-4">
+                        @if($h['image'])<x-picture :path="$h['image']" sizes="8rem" class="h-24 w-32 shrink-0 object-cover"/>@endif
+                        <div><h4 class="!font-sans font-bold text-brand-navy">{{ $h['title'] }}</h4>@if($h['text'])<p class="mt-1 text-sm">{{ $h['text'] }}</p>@endif</div>
+                    </li>
+                @endforeach
+            </ul>
+        </div>
+
+        <div x-show="tab === 'overnights'" x-cloak class="mt-10">
+            <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Overnights</h3>
+            <ul class="mt-6 divide-y divide-black/10">@foreach($overnights as [$d, $place])<li class="flex gap-6 py-3 text-sm"><span class="w-16 font-bold">{{ $d }}</span><span>{{ $place }}</span></li>@endforeach</ul>
+        </div>
+
+        <div x-show="tab === 'includes'" x-cloak class="mt-10 grid gap-8 md:grid-cols-2">
+            @foreach([['Package Includes', $package->inclusions, 'check'], ['Not included', $package->exclusions, 'x']] as [$label, $items, $ic])
+                @if($items)<div><h3 class="!font-sans !text-2xl !font-normal text-brand-navy">{{ $label }}</h3><ul class="mt-4 space-y-2 text-sm">@foreach($items as $i)<li class="flex gap-2"><x-icon :name="$ic" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"/>{{ $i }}</li>@endforeach</ul></div>@endif
+            @endforeach
+        </div>
+
+        @if($map)
+            <div x-show="tab === 'map'" x-cloak class="mt-10"><x-picture :path="$map->path" :alt="$map->alt" sizes="(min-width: 1024px) 40rem, 100vw" class="mx-auto w-full max-w-2xl"/></div>
         @endif
 
-        @if($package->faqs->isNotEmpty())
-            <section aria-labelledby="pfaq">
-                <h2 id="pfaq" class="text-2xl sm:text-3xl">Questions about this trip</h2>
-                <div class="mt-4 space-y-3">@foreach($package->faqs as $f)<x-faq-item :question="$f->question">{{ $f->answer }}</x-faq-item>@endforeach</div>
-            </section>
-        @endif
+        @if($package->is_sample)<p class="mt-8 border-2 border-brand-gold bg-brand-cream p-4 font-bold">SAMPLE package: itinerary, inclusions and pricing are placeholders and will be replaced.</p>@endif
     </div>
+</section>
 
-    {{-- Quote sidebar --}}
-    <aside class="lg:sticky lg:top-24 self-start" aria-labelledby="quote-title" id="quote">
-        <div class="bg-white rounded-2xl border-4 border-brand-tangerine shadow-card p-5">
-            @if($package->rating)<x-stars :rating="$package->rating" :count="$package->review_count" :sample="$package->is_sample" class="mb-2"/>@endif
-            <p class="font-sans font-extrabold text-2xl sm:text-3xl leading-tight tracking-tight text-brand-navy">@if($package->hasSale())<s class="block text-base font-sans font-semibold text-ink-soft decoration-brand-red">{{ $package->wasLabel() }}</s>@endif{{ $package->priceLabel() }}</p>
-            @if($package->is_sample)<p class="text-xs text-ink-soft">Sample price: placeholder only</p>@endif
-            <h2 id="quote-title" class="text-xl mt-2">Get a quote for this trip</h2>
-            <div class="mt-4"><x-enquiry-form form-id="package-quote" form-name="package_quote" :package="$package" :extras="true"/></div>
-            <button type="button" class="btn btn-outline w-full mt-4"
-                @click="$store.modal.show({form:'package_question', packageId: {{ $package->id }}, title:'Ask us a question', subtitle: @js($package->title)})">Ask Us a Question</button>
-        </div>
-    </aside>
-</div>
-
-@if($related->isNotEmpty())
-    <section class="bg-brand-custard py-14" aria-labelledby="related">
-        <div class="container-x">
-            <h2 id="related" class="text-2xl sm:text-3xl mb-6">More in {{ $package->destination->name }}</h2>
-            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">@foreach($related as $p)<x-package-card :package="$p"/>@endforeach</div>
-        </div>
-    </section>
+@if($package->faqs->isNotEmpty())
+    <section class="pb-16" aria-labelledby="pfaq"><div class="container-x max-w-3xl">
+        <h2 id="pfaq" class="!font-sans text-2xl">Questions about this trip</h2>
+        <div class="mt-4 space-y-3">@foreach($package->faqs as $f)<x-faq-item :question="$f->question">{{ $f->answer }}</x-faq-item>@endforeach</div>
+    </div></section>
 @endif
+
+<section class="bg-brand-navy-dark py-12 sm:py-16" aria-labelledby="enquire-title" id="enquire">
+    <div class="container-x">
+        <div class="bg-brand-cream px-4 py-10 sm:px-8">
+            <div class="mx-auto max-w-xl">
+                <h2 id="enquire-title" class="text-center !font-sans !text-3xl !font-normal uppercase text-brand-navy-dark">Enquire Now</h2>
+                <p class="mt-2 text-center text-sm">Check availability and start your booking…</p>
+                <div class="mt-6"><x-enquiry-form form-id="package-quote" form-name="package_quote" :package="$package" :extras="true"/></div>
+                <button type="button" class="btn btn-outline mt-4 w-full"
+                    @click="$store.modal.show({form:'package_question', packageId: {{ $package->id }}, title:'Ask us a question', subtitle: @js($package->title)})">Ask Us a Question</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+@include('partials.it.reviews')
+@include('partials.sections.partners')
+@include('partials.it.payments')
+@include('partials.it.guide')
+@include('partials.it.cta')
 @endsection

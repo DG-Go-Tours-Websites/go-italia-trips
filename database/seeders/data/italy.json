@@ -343,35 +343,43 @@
    "days": [
     {
      "title": "Day 1: Arrival in Rome",
-     "body": "Welcome to Italy! Arrive at Rome Airport and meet your private chauffeur. Transfer to your hotel and spend the remainder of the day at leisure, beginning to discover Rome at your own pace.\nOvernight: Overnight in Rome."
+     "body": "Welcome to Italy! Arrive at Rome Airport and meet your private chauffeur. Transfer to your hotel and spend the remainder of the day at leisure, beginning to discover Rome at your own pace.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-1"
     },
     {
      "title": "Day 2: Rome Highlights",
-     "body": "After breakfast at the hotel, enjoy a full day exploring Rome. Discover iconic landmarks, historic squares, fountains, and ancient sites throughout the city. Enjoy the evening at leisure.\nOvernight: Overnight in Rome."
+     "body": "After breakfast at the hotel, enjoy a full day exploring Rome. Discover iconic landmarks, historic squares, fountains, and ancient sites throughout the city. Enjoy the evening at leisure.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-2"
     },
     {
      "title": "Day 3: Tivoli & Eataly",
-     "body": "After breakfast, travel to Tivoli to visit Villa d’Este and its renowned gardens. Return to Rome later in the day and enjoy time at leisure, with the option to explore local food halls or shopping areas.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, travel to Tivoli to visit Villa d’Este and its renowned gardens. Return to Rome later in the day and enjoy time at leisure, with the option to explore local food halls or shopping areas.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-3"
     },
     {
      "title": "Day 4: Vatican Museums & Drive to Sorrento",
-     "body": "After breakfast, explore Rome further before visiting the Vatican Museums and Sistine Chapel. In the afternoon, depart Rome and travel south toward the Sorrento area. Settle in for the evening.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, explore Rome further before visiting the Vatican Museums and Sistine Chapel. In the afternoon, depart Rome and travel south toward the Sorrento area. Settle in for the evening.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-4"
     },
     {
      "title": "Day 5: Amalfi Coast: Positano, Amalfi & Ravello",
-     "body": "After breakfast, enjoy a full day along the Amalfi Coast. Visit picturesque towns including Positano, Amalfi, and Ravello, enjoying coastal views and historic centres. Return to the Sorrento area in the evening.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, enjoy a full day along the Amalfi Coast. Visit picturesque towns including Positano, Amalfi, and Ravello, enjoying coastal views and historic centres. Return to the Sorrento area in the evening.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-5"
     },
     {
      "title": "Day 6: Capri",
-     "body": "After breakfast, travel by boat to the island of Capri. Enjoy time to explore the island, its coastline, and village areas before returning to the mainland. Spend the evening at leisure.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, travel by boat to the island of Capri. Enjoy time to explore the island, its coastline, and village areas before returning to the mainland. Spend the evening at leisure.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-6"
     },
     {
      "title": "Day 7: Pompeii & Caserta, Return to Rome",
-     "body": "After breakfast, travel north to visit Pompeii and explore its ancient ruins. Continue to Caserta to visit the Royal Palace before returning to Rome. Arrive in Rome for your final night.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, travel north to visit Pompeii and explore its ancient ruins. Continue to Caserta to visit the Royal Palace before returning to Rome. Arrive in Rome for your final night.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, check out of your hotel. Transfer to Rome Airport for departure."
+     "body": "After breakfast, check out of your hotel. Transfer to Rome Airport for departure.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-8"
     }
    ],
    "highlights": [
@@ -451,43 +459,53 @@
    "days": [
     {
      "title": "Day 1: Welcome to Rome",
-     "body": "Welcome to Italy! Upon arrival at Rome Airport, your private chauffeur will meet you and transfer you to your hotel. Spend the remainder of the day at leisure, enjoying a relaxed introduction to Rome’s historic streets.\nOvernight: Overnight in Rome."
+     "body": "Welcome to Italy! Upon arrival at Rome Airport, your private chauffeur will meet you and transfer you to your hotel. Spend the remainder of the day at leisure, enjoying a relaxed introduction to Rome’s historic streets.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-1"
     },
     {
      "title": "Day 2: Rome At Leisure",
-     "body": "After breakfast at the hotel, explore Rome with the comfort of your private chauffeur. Visit key landmarks such as Vatican City, the Colosseum, and historic squares throughout the city. Enjoy the evening at leisure.\nOvernight: Overnight in Rome."
+     "body": "After breakfast at the hotel, explore Rome with the comfort of your private chauffeur. Visit key landmarks such as Vatican City, the Colosseum, and historic squares throughout the city. Enjoy the evening at leisure.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-2"
     },
     {
      "title": "Day 3: Florence",
-     "body": "After breakfast, your chauffeur will transfer you to the railway station for a high-speed train to Florence. Upon arrival, meet your chauffeur and continue to your hotel in the Tuscan countryside. Settle in and enjoy the evening at leisure.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, your chauffeur will transfer you to the railway station for a high-speed train to Florence. Upon arrival, meet your chauffeur and continue to your hotel in the Tuscan countryside. Settle in and enjoy the evening at leisure.\nOvernight: Overnight in Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-3"
     },
     {
      "title": "Day 4: Florence",
-     "body": "After breakfast, transfer into Florence for a guided exploration of the historic centre. Discover iconic landmarks before enjoying free time to explore the city at your own pace. Return to your hotel in the afternoon.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, transfer into Florence for a guided exploration of the historic centre. Discover iconic landmarks before enjoying free time to explore the city at your own pace. Return to your hotel in the afternoon.\nOvernight: Overnight in Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-4"
     },
     {
      "title": "Day 5: Visit Siena and San Gimignano",
-     "body": "After breakfast, travel with your chauffeur to Siena to explore its medieval centre. Continue to San Gimignano to stroll through historic streets and admire its iconic towers. Return to your hotel in the evening.\nOvernight: Overnight in San Gimignano."
+     "body": "After breakfast, travel with your chauffeur to Siena to explore its medieval centre. Continue to San Gimignano to stroll through historic streets and admire its iconic towers. Return to your hotel in the evening.\nOvernight: Overnight in San Gimignano.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-5"
     },
     {
      "title": "Day 6: Chianti Wine Villages: Radda & Greve",
-     "body": "After breakfast, drive with your chauffeur into the Chianti countryside. Visit local wine villages such as Radda and Greve, with time to explore vineyards and town centres. Return to your hotel in the afternoon.\nOvernight: Overnight in Chianti."
+     "body": "After breakfast, drive with your chauffeur into the Chianti countryside. Visit local wine villages such as Radda and Greve, with time to explore vineyards and town centres. Return to your hotel in the afternoon.\nOvernight: Overnight in Chianti.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-6"
     },
     {
      "title": "Day 7: Val D’Orcia Hill Towns: Montepulciano, Pienza & Montalcino",
-     "body": "After breakfast, explore the Val d’Orcia region with visits to Montepulciano, Pienza, and Montalcino. Enjoy scenic landscapes, historic centres, and local traditions. Return to your hotel in the evening.\nOvernight: Overnight in Montalcino or nearby Val d’Orcia."
+     "body": "After breakfast, explore the Val d’Orcia region with visits to Montepulciano, Pienza, and Montalcino. Enjoy scenic landscapes, historic centres, and local traditions. Return to your hotel in the evening.\nOvernight: Overnight in Montalcino or nearby Val d’Orcia.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-7"
     },
     {
      "title": "Day 8: Tuscan Cooking Experience",
-     "body": "After breakfast, enjoy a relaxed morning at leisure. Later, travel to Florence to take part in a traditional Tuscan cooking experience. Return to your hotel in the evening.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, enjoy a relaxed morning at leisure. Later, travel to Florence to take part in a traditional Tuscan cooking experience. Return to your hotel in the evening.\nOvernight: Overnight in Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-8"
     },
     {
      "title": "Day 9: Return to Rome",
-     "body": "After breakfast, transfer to the railway station for the high-speed train to Rome. Upon arrival, enjoy free time to explore the city at your own pace.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, transfer to the railway station for the high-speed train to Rome. Upon arrival, enjoy free time to explore the city at your own pace.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-9"
     },
     {
      "title": "Day 10: Departure From Rome",
-     "body": "After breakfast, your private chauffeur will transfer you to the airport for departure."
+     "body": "After breakfast, your private chauffeur will transfer you to the airport for departure.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-10"
     }
    ],
    "highlights": [
@@ -577,35 +595,43 @@
    "days": [
     {
      "title": "Day 1: Tempio Di Pausania",
-     "body": "Welcome to Sardinia! Upon arrival at Olbia Airport, collect your rental car and drive inland to Tempio di Pausania. Spend the remainder of the day at leisure, settling in and exploring the town at your own pace.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "Welcome to Sardinia! Upon arrival at Olbia Airport, collect your rental car and drive inland to Tempio di Pausania. Spend the remainder of the day at leisure, settling in and exploring the town at your own pace.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-1"
     },
     {
      "title": "Day 2: Alghero – Capo Caccia – Porto Conte",
-     "body": "After breakfast at the hotel, drive to the northwest coast of Sardinia. Explore Alghero’s historic centre before continuing to the dramatic cliffs of Capo Caccia and the scenic bay of Porto Conte. Return to Tempio di Pausania later in the day.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "After breakfast at the hotel, drive to the northwest coast of Sardinia. Explore Alghero’s historic centre before continuing to the dramatic cliffs of Capo Caccia and the scenic bay of Porto Conte. Return to Tempio di Pausania later in the day.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-2"
     },
     {
      "title": "Day 3: The Glamour of Costa Smeralda",
-     "body": "Head east today to explore the world-renowned Costa Smeralda. Drive along the spectacular emerald coastline, stopping to admire the luxurious marina of Porto Cervo and the area’s pristine, hidden beach coves. Enjoy a leisurely afternoon swimming or exploring the glamorous coastal villages.\nOvernight: Tempio di Pausania"
+     "body": "Head east today to explore the world-renowned Costa Smeralda. Drive along the spectacular emerald coastline, stopping to admire the luxurious marina of Porto Cervo and the area’s pristine, hidden beach coves. Enjoy a leisurely afternoon swimming or exploring the glamorous coastal villages.\nOvernight: Tempio di Pausania",
+     "image": "it-day-discover-sardinias-finest-3"
     },
     {
      "title": "Day 4: Corsica – Bonifacio Excursion",
-     "body": "After breakfast, drive to Santa Teresa di Gallura and board the ferry to Bonifacio in Corsica. Explore the historic harbour and cliff-top town before returning by ferry to Sardinia. Drive back to your hotel in the evening.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "After breakfast, drive to Santa Teresa di Gallura and board the ferry to Bonifacio in Corsica. Explore the historic harbour and cliff-top town before returning by ferry to Sardinia. Drive back to your hotel in the evening.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-4"
     },
     {
      "title": "Day 5: Barumini – Cagliari",
-     "body": "After breakfast, depart south through Sardinia’s interior. Stop to visit historic sites such as Barumini before continuing to Cagliari, the island’s capital. Arrive and settle in for the evening.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, depart south through Sardinia’s interior. Stop to visit historic sites such as Barumini before continuing to Cagliari, the island’s capital. Arrive and settle in for the evening.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-5"
     },
     {
      "title": "Day 6: Cagliari – Santa Margherita Di Pula",
-     "body": "After breakfast, explore Cagliari’s historic centre and coastal viewpoints. In the afternoon, drive to Santa Margherita di Pula for time by the sea before returning to the city. Enjoy the evening at leisure.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, explore Cagliari’s historic centre and coastal viewpoints. In the afternoon, drive to Santa Margherita di Pula for time by the sea before returning to the city. Enjoy the evening at leisure.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-6"
     },
     {
      "title": "Day 7: Villasimius – Costa Rei",
-     "body": "After breakfast, travel along the southeastern coast toward Villasimius and Costa Rei. Enjoy time to relax, swim, or explore the unspoiled coastline. Return to Cagliari later in the day.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, travel along the southeastern coast toward Villasimius and Costa Rei. Enjoy time to relax, swim, or explore the unspoiled coastline. Return to Cagliari later in the day.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-7"
     },
     {
      "title": "Day 8: Barbagia – Departure",
-     "body": "After breakfast, drive toward Olbia or Cagliari Airport. Enjoy a scenic route through Sardinia’s interior or coastline before returning your rental car."
+     "body": "After breakfast, drive toward Olbia or Cagliari Airport. Enjoy a scenic route through Sardinia’s interior or coastline before returning your rental car.",
+     "image": "it-day-discover-sardinias-finest-8"
     }
    ],
    "highlights": [
@@ -684,31 +710,38 @@
    "days": [
     {
      "title": "Day 1: Arrival in Rome",
-     "body": "Arrive in Rome and transfer by coach to your accommodation. Unwind after your journey or take an initial stroll through the vibrant streets and historic surroundings of the capital. In the evening, join your tour guides and fellow travelers for a welcome dinner and an overview of the days ahead.\nOvernight: Rome"
+     "body": "Arrive in Rome and transfer by coach to your accommodation. Unwind after your journey or take an initial stroll through the vibrant streets and historic surroundings of the capital. In the evening, join your tour guides and fellow travelers for a welcome dinner and an overview of the days ahead.\nOvernight: Rome",
+     "image": "it-day-go-italias-signature-coach-j-1"
     },
     {
      "title": "Day 2: Vatican Art and Ancient Rome",
-     "body": "Begin the morning with a guided visit to the Vatican Museums and view the artwork of the Sistine Chapel, followed by a visit to St. Peter’s Basilica (subject to confirmation). Continue into ancient Rome to see the Colosseum and surrounding archaeological sites. Enjoy the afternoon at your leisure to explore independently or relax.\nOvernight: Rome"
+     "body": "Begin the morning with a guided visit to the Vatican Museums and view the artwork of the Sistine Chapel, followed by a visit to St. Peter’s Basilica (subject to confirmation). Continue into ancient Rome to see the Colosseum and surrounding archaeological sites. Enjoy the afternoon at your leisure to explore independently or relax.\nOvernight: Rome",
+     "image": "it-day-go-italias-signature-coach-j-2"
     },
     {
      "title": "Day 3: Rome to Venice",
-     "body": "Depart Rome in the morning and travel northward by coach through central Italy’s changing landscapes. Arrive in Venice by evening to check in to your hotel, then spend free time exploring the canals, bridges, and pedestrian walkways.\nOvernight: Venice"
+     "body": "Depart Rome in the morning and travel northward by coach through central Italy’s changing landscapes. Arrive in Venice by evening to check in to your hotel, then spend free time exploring the canals, bridges, and pedestrian walkways.\nOvernight: Venice",
+     "image": "it-day-go-italias-signature-coach-j-3"
     },
     {
      "title": "Day 4: Venice and Historic Verona",
-     "body": "Tour Venice on a guided walking and boat excursion featuring key landmarks such as St. Mark’s Square and the Bridge of Sighs, complemented by a traditional Venetian glassmaking demonstration. Afterward, travel by coach to Verona to explore its Roman monuments and historic old town.\nOvernight: Verona"
+     "body": "Tour Venice on a guided walking and boat excursion featuring key landmarks such as St. Mark’s Square and the Bridge of Sighs, complemented by a traditional Venetian glassmaking demonstration. Afterward, travel by coach to Verona to explore its Roman monuments and historic old town.\nOvernight: Verona",
+     "image": "it-day-go-italias-signature-coach-j-4"
     },
     {
      "title": "Day 5: Pisa and Florence",
-     "body": "Journey toward Tuscany with a stop in Pisa to visit the Piazza del Duomo and view the Leaning Tower. Continue to Florence, settle into your accommodation, and enjoy a hosted dinner featuring traditional Tuscan specialties (subject to package arrangements).\nOvernight: Florence"
+     "body": "Journey toward Tuscany with a stop in Pisa to visit the Piazza del Duomo and view the Leaning Tower. Continue to Florence, settle into your accommodation, and enjoy a hosted dinner featuring traditional Tuscan specialties (subject to package arrangements).\nOvernight: Florence",
+     "image": "it-day-go-italias-signature-coach-j-5"
     },
     {
      "title": "Day 6: Florence's Art and Architecture",
-     "body": "Explore Florence during a guided morning walking tour through the historic center, highlighting notable architecture, public squares, and Renaissance heritage. In the afternoon, journey south by coach through central Italy’s scenic countryside back to Rome for a farewell dinner with your travel group.\nOvernight: Rome"
+     "body": "Explore Florence during a guided morning walking tour through the historic center, highlighting notable architecture, public squares, and Renaissance heritage. In the afternoon, journey south by coach through central Italy’s scenic countryside back to Rome for a farewell dinner with your travel group.\nOvernight: Rome",
+     "image": "it-day-go-italias-signature-coach-j-6"
     },
     {
      "title": "Day 7: Departure From Rome",
-     "body": "Enjoy breakfast at your hotel before check-out and transfer to Rome’s international airport for your return flight home."
+     "body": "Enjoy breakfast at your hotel before check-out and transfer to Rome’s international airport for your return flight home.",
+     "image": "it-day-go-italias-signature-coach-j-7"
     }
    ],
    "highlights": [
@@ -790,35 +823,43 @@
    "days": [
     {
      "title": "Day 1: Welcome to Palermo",
-     "body": "Welcome to Sicily! Upon arrival at Palermo Airport, collect your rental car and drive into the city. Spend time exploring Palermo at your own pace, with highlights such as local street markets, historic quarters, and coastal Mondello nearby.\nOvernight: Overnight in Palermo."
+     "body": "Welcome to Sicily! Upon arrival at Palermo Airport, collect your rental car and drive into the city. Spend time exploring Palermo at your own pace, with highlights such as local street markets, historic quarters, and coastal Mondello nearby.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-1"
     },
     {
      "title": "Day 2: Monreale & Corleone Or Mondello Beach",
-     "body": "After breakfast at the hotel, choose between a relaxing beach day in Mondello or an inland visit to Monreale and Corleone. Visit Monreale Cathedral or explore Corleone’s historic centre before returning to Palermo. Spend the evening at leisure.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast at the hotel, choose between a relaxing beach day in Mondello or an inland visit to Monreale and Corleone. Visit Monreale Cathedral or explore Corleone’s historic centre before returning to Palermo. Spend the evening at leisure.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-2"
     },
     {
      "title": "Day 3: Erice – Segesta – Coastal Swim",
-     "body": "After breakfast, drive to the hilltop town of Erice to explore its medieval streets and coastal views. Continue to the coast for time to swim and relax before stopping at Segesta to view the ancient temple. Return to Palermo later in the day.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast, drive to the hilltop town of Erice to explore its medieval streets and coastal views. Continue to the coast for time to swim and relax before stopping at Segesta to view the ancient temple. Return to Palermo later in the day.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-3"
     },
     {
      "title": "Day 4: Palermo – Agrigento – Ragusa",
-     "body": "After breakfast, drive south toward Agrigento to explore the Valley of the Temples. Continue to the white limestone cliffs of Scala dei Turchi for time by the sea. Drive onward to Ragusa in the evening.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, drive south toward Agrigento to explore the Valley of the Temples. Continue to the white limestone cliffs of Scala dei Turchi for time by the sea. Drive onward to Ragusa in the evening.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-grand-sicily-4"
     },
     {
      "title": "Day 5: Chiaramonte Gulfi – Vittoria – Montalbano Coast",
-     "body": "After breakfast, explore the hill town of Chiaramonte Gulfi before continuing to Vittoria. Later, follow the Montalbano coastal route with stops such as Punta Secca and Marina di Ragusa. Return to your hotel in the evening.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, explore the hill town of Chiaramonte Gulfi before continuing to Vittoria. Later, follow the Montalbano coastal route with stops such as Punta Secca and Marina di Ragusa. Return to your hotel in the evening.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-grand-sicily-5"
     },
     {
      "title": "Day 6: Modica & Ragusa Ibla Or Coast",
-     "body": "After breakfast, choose between a relaxed beach day or sightseeing in Modica and Ragusa Ibla. Explore Baroque architecture, historic streets, and local food traditions. Travel onward to the Acireale or Mascali area.\nOvernight: Overnight in Acireale/Mascali."
+     "body": "After breakfast, choose between a relaxed beach day or sightseeing in Modica and Ragusa Ibla. Explore Baroque architecture, historic streets, and local food traditions. Travel onward to the Acireale or Mascali area.\nOvernight: Overnight in Acireale/Mascali.",
+     "image": "it-day-grand-sicily-6"
     },
     {
      "title": "Day 7: Marzamemi – Syracuse Or Beach Day",
-     "body": "After breakfast, choose between coastal relaxation or visiting Marzamemi and Syracuse. Explore Ortigia’s historic streets or enjoy beaches along the southeast coast. Continue to your hotel in the evening.\nOvernight: Overnight in Acireale/Mascali."
+     "body": "After breakfast, choose between coastal relaxation or visiting Marzamemi and Syracuse. Explore Ortigia’s historic streets or enjoy beaches along the southeast coast. Continue to your hotel in the evening.\nOvernight: Overnight in Acireale/Mascali.",
+     "image": "it-day-grand-sicily-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, drive to the airport to return your rental car and prepare for departure."
+     "body": "After breakfast, drive to the airport to return your rental car and prepare for departure.",
+     "image": "it-day-grand-sicily-8"
     }
    ],
    "highlights": [
@@ -898,35 +939,43 @@
    "days": [
     {
      "title": "Day 1: Welcome to Palermo",
-     "body": "Welcome to Italy! Upon arrival at Palermo Airport, meet your private chauffeur and transfer to your hotel. Spend the remainder of the day at leisure, exploring Palermo’s historic streets and vibrant atmosphere.\nOvernight: Overnight in Palermo."
+     "body": "Welcome to Italy! Upon arrival at Palermo Airport, meet your private chauffeur and transfer to your hotel. Spend the remainder of the day at leisure, exploring Palermo’s historic streets and vibrant atmosphere.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-1"
     },
     {
      "title": "Day 2: Monreale & Corleone Or Mondello Beach",
-     "body": "After breakfast at the hotel, choose between a relaxing visit to Mondello Beach or a cultural excursion inland. Visit Monreale Cathedral or explore Corleone before returning to Palermo. Enjoy the evening at leisure.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast at the hotel, choose between a relaxing visit to Mondello Beach or a cultural excursion inland. Visit Monreale Cathedral or explore Corleone before returning to Palermo. Enjoy the evening at leisure.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-2"
     },
     {
      "title": "Day 3: Erice, Segesta & Coastal Swim",
-     "body": "After breakfast, travel with your chauffeur to the hilltop village of Erice. Continue to the coast for time by the sea before stopping at Segesta to view the ancient temple. Return to Palermo later in the day.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast, travel with your chauffeur to the hilltop village of Erice. Continue to the coast for time by the sea before stopping at Segesta to view the ancient temple. Return to Palermo later in the day.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-grand-sicily-3"
     },
     {
      "title": "Day 4: Agrigento & Scala Dei Turchi",
-     "body": "After breakfast, depart Palermo with your chauffeur and drive south to Agrigento. Explore the Valley of the Temples before continuing to the white cliffs of Scala dei Turchi. Drive onward to Ragusa in the evening.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, depart Palermo with your chauffeur and drive south to Agrigento. Explore the Valley of the Temples before continuing to the white cliffs of Scala dei Turchi. Drive onward to Ragusa in the evening.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-grand-sicily-4"
     },
     {
      "title": "Day 5: Chiaramonte Gulfi, Vittoria & Montalbano Coast",
-     "body": "After breakfast, explore Chiaramonte Gulfi and continue to Vittoria. Later, follow the coastal route made famous by the Montalbano series, with time to explore seaside towns. Return to your hotel in the evening.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, explore Chiaramonte Gulfi and continue to Vittoria. Later, follow the coastal route made famous by the Montalbano series, with time to explore seaside towns. Return to your hotel in the evening.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-grand-sicily-5"
     },
     {
      "title": "Day 6: Modica & Ragusa Ibla Or Coastal Relaxation",
-     "body": "After breakfast, choose between a beach day or sightseeing with your chauffeur. Visit Modica and Ragusa Ibla to explore historic centres and Baroque architecture. Return to your hotel later in the day.\nOvernight: Overnight in Acireale/Mascali."
+     "body": "After breakfast, choose between a beach day or sightseeing with your chauffeur. Visit Modica and Ragusa Ibla to explore historic centres and Baroque architecture. Return to your hotel later in the day.\nOvernight: Overnight in Acireale/Mascali.",
+     "image": "it-day-grand-sicily-6"
     },
     {
      "title": "Day 7: Marzamemi & Syracuse Or Beach Escape Along the Southeast Coast",
-     "body": "After breakfast, choose between coastal relaxation or sightseeing with your chauffeur. Visit Marzamemi and continue to Syracuse to explore Ortigia and key historic sites. Drive to the Taormina area in the evening.\nOvernight: Overnight in Acireale/Mascali."
+     "body": "After breakfast, choose between coastal relaxation or sightseeing with your chauffeur. Visit Marzamemi and continue to Syracuse to explore Ortigia and key historic sites. Drive to the Taormina area in the evening.\nOvernight: Overnight in Acireale/Mascali.",
+     "image": "it-day-grand-sicily-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, check out of your hotel. Your private chauffeur will transfer you to the airport for departure."
+     "body": "After breakfast, check out of your hotel. Your private chauffeur will transfer you to the airport for departure.",
+     "image": "it-day-grand-sicily-8"
     }
    ],
    "highlights": [
@@ -1005,47 +1054,58 @@
    "days": [
     {
      "title": "Day 1: Arrival in Rome",
-     "body": "Arrive in Italy’s historic capital and meet your private chauffeur for a comfortable transfer to your hotel. Unwind after your flight and spend the afternoon exploring the vibrant streets at your leisure before joining your guides and fellow travelers for a welcome dinner and evening drive.\nOvernight: Rome"
+     "body": "Arrive in Italy’s historic capital and meet your private chauffeur for a comfortable transfer to your hotel. Unwind after your flight and spend the afternoon exploring the vibrant streets at your leisure before joining your guides and fellow travelers for a welcome dinner and evening drive.\nOvernight: Rome",
+     "image": "it-day-italy-in-focus-1"
     },
     {
      "title": "Day 2: Vatican Art and Ancient Rome",
-     "body": "Begin your morning with a guided tour of the Vatican Museums and the Sistine Chapel accompanied by a knowledgeable guide. Continue across the city in the afternoon to discover the monumental ruins of ancient Rome, leaving you the rest of the day free to relax.\nOvernight: Rome"
+     "body": "Begin your morning with a guided tour of the Vatican Museums and the Sistine Chapel accompanied by a knowledgeable guide. Continue across the city in the afternoon to discover the monumental ruins of ancient Rome, leaving you the rest of the day free to relax.\nOvernight: Rome",
+     "image": "it-day-italy-in-focus-2"
     },
     {
      "title": "Day 3: Pompeii and the Island of Capri",
-     "body": "Head south by coach toward Campania to explore the excavated ruins of Pompeii with a local guide. Afterward, board a boat for a scenic crossing of the Bay of Naples to the island of Capri, where you will settle in for a two-night stay.\nOvernight: Capri"
+     "body": "Head south by coach toward Campania to explore the excavated ruins of Pompeii with a local guide. Afterward, board a boat for a scenic crossing of the Bay of Naples to the island of Capri, where you will settle in for a two-night stay.\nOvernight: Capri",
+     "image": "it-day-italy-in-focus-3"
     },
     {
      "title": "Day 4: Discover Capri and Its Coastline",
-     "body": "Spend your morning discovering Capri’s lively squares and scenic viewpoints on a guided walking tour. Use your afternoon independently to ride the funicular, visit local boutiques, or take an optional boat tour around the island’s coastal caves before returning to your hotel.\nOvernight: Capri"
+     "body": "Spend your morning discovering Capri’s lively squares and scenic viewpoints on a guided walking tour. Use your afternoon independently to ride the funicular, visit local boutiques, or take an optional boat tour around the island’s coastal caves before returning to your hotel.\nOvernight: Capri",
+     "image": "it-day-italy-in-focus-4"
     },
     {
      "title": "Day 5: Through Umbria to Assisi",
-     "body": "Take the morning ferry back to the mainland and travel north through the rolling hills of Umbria. Stop to visit a traditional regional artisan workshop before arriving in the historic hilltop town of Assisi for an evening at your own pace.\nOvernight: Assisi"
+     "body": "Take the morning ferry back to the mainland and travel north through the rolling hills of Umbria. Stop to visit a traditional regional artisan workshop before arriving in the historic hilltop town of Assisi for an evening at your own pace.\nOvernight: Assisi",
+     "image": "it-day-italy-in-focus-5"
     },
     {
      "title": "Day 6: Assisi’s Basilica and the Journey to Venice",
-     "body": "Start your day with a morning visit to the renowned Basilica of St. Francis in Assisi. Afterward, board your coach and travel north through picturesque landscapes and historic regions until you reach Venice by evening.\nOvernight: Venice"
+     "body": "Start your day with a morning visit to the renowned Basilica of St. Francis in Assisi. Afterward, board your coach and travel north through picturesque landscapes and historic regions until you reach Venice by evening.\nOvernight: Venice",
+     "image": "it-day-italy-in-focus-6"
     },
     {
      "title": "Day 7: Venice’s Canals and Traditional Crafts",
-     "body": "Experience Venice from the water with a scenic canal cruise and watch skilled artisans during a traditional glassblowing demonstration. Spend your afternoon exploring St. Mark’s Square and crossing the city’s charming footbridges independently.\nOvernight: Venice"
+     "body": "Experience Venice from the water with a scenic canal cruise and watch skilled artisans during a traditional glassblowing demonstration. Spend your afternoon exploring St. Mark’s Square and crossing the city’s charming footbridges independently.\nOvernight: Venice",
+     "image": "it-day-italy-in-focus-7"
     },
     {
      "title": "Day 8: Pisa’s Landmarks and the Tuscan Countryside",
-     "body": "Depart Venice and travel toward Tuscany to admire the celebrated Leaning Tower and Field of Miracles in Pisa. Afterward, continue inland into the Tuscan countryside and settle into your hotel for a two-night stay.\nOvernight: Montecatini Terme"
+     "body": "Depart Venice and travel toward Tuscany to admire the celebrated Leaning Tower and Field of Miracles in Pisa. Afterward, continue inland into the Tuscan countryside and settle into your hotel for a two-night stay.\nOvernight: Montecatini Terme",
+     "image": "it-day-italy-in-focus-8"
     },
     {
      "title": "Day 9: Florence’s Art and Architectural Heritage",
-     "body": "Journey to Florence for a guided morning walking tour through the city’s historic centre, discovering its remarkable Renaissance architecture and cultural landmarks with a local guide. Conclude your day with a hosted group dinner in the countryside featuring traditional Tuscan cuisine.\nOvernight: Montecatini Terme"
+     "body": "Journey to Florence for a guided morning walking tour through the city’s historic centre, discovering its remarkable Renaissance architecture and cultural landmarks with a local guide. Conclude your day with a hosted group dinner in the countryside featuring traditional Tuscan cuisine.\nOvernight: Montecatini Terme",
+     "image": "it-day-italy-in-focus-9"
     },
     {
      "title": "Day 10: San Gimignano and Return to Rome",
-     "body": "Leave Tuscany after breakfast, stopping to explore the medieval towers, historic streets and panoramic views of San Gimignano. Continue south to Rome for your final evening with the group.\nOvernight: Rome"
+     "body": "Leave Tuscany after breakfast, stopping to explore the medieval towers, historic streets and panoramic views of San Gimignano. Continue south to Rome for your final evening with the group.\nOvernight: Rome",
+     "image": "it-day-italy-in-focus-10"
     },
     {
      "title": "Day 11: Departure From Rome",
-     "body": "Enjoy breakfast at the hotel before your private chauffeur transfers you to the airport for your return flight home."
+     "body": "Enjoy breakfast at the hotel before your private chauffeur transfers you to the airport for your return flight home.",
+     "image": "it-day-italy-in-focus-11"
     }
    ],
    "highlights": [
@@ -1151,43 +1211,53 @@
    "days": [
     {
      "title": "Day 1: Arrival in Milan",
-     "body": "Activities: Welcome to Italy! Upon arrival at Milan Airport, you will be warmly greeted by your private chauffeur. Relax in your premium vehicle during the comfortable transfer to your hotel. Spend the remainder of your day at leisure, soaking in the sophisticated atmosphere of Italy’s fashion capital.\nOvernight: Milan"
+     "body": "Activities: Welcome to Italy! Upon arrival at Milan Airport, you will be warmly greeted by your private chauffeur. Relax in your premium vehicle during the comfortable transfer to your hotel. Spend the remainder of your day at leisure, soaking in the sophisticated atmosphere of Italy’s fashion capital.\nOvernight: Milan",
+     "image": "it-day-italy-in-style-milan-to-veni-1"
     },
     {
      "title": "Day 2: Milanese Culture & Lake Como",
-     "body": "Activities: Following breakfast, spend your morning discovering Milan’s historic center and iconic architectural landmarks. In the afternoon, your chauffeur will drive you north to the breathtaking shores of Lake Como. Enjoy the elegant lakeside towns and stunning alpine scenery before your private transfer back to the city.\nOvernight: Milan"
+     "body": "Activities: Following breakfast, spend your morning discovering Milan’s historic center and iconic architectural landmarks. In the afternoon, your chauffeur will drive you north to the breathtaking shores of Lake Como. Enjoy the elegant lakeside towns and stunning alpine scenery before your private transfer back to the city.\nOvernight: Milan",
+     "image": "it-day-italy-in-style-milan-to-veni-2"
     },
     {
      "title": "Day 3: Sirmione, Verona & Onward to Venice",
-     "body": "Activities: Depart Milan with your chauffeur and travel east toward Venice. Stop along the way to admire the picturesque peninsula of Sirmione on Lake Garda, followed by a visit to the romantic, historic streets of Verona. Continue your journey in the late afternoon, arriving in Venice to settle in for the evening.\nOvernight: Venice"
+     "body": "Activities: Depart Milan with your chauffeur and travel east toward Venice. Stop along the way to admire the picturesque peninsula of Sirmione on Lake Garda, followed by a visit to the romantic, historic streets of Verona. Continue your journey in the late afternoon, arriving in Venice to settle in for the evening.\nOvernight: Venice",
+     "image": "it-day-italy-in-style-milan-to-veni-3"
     },
     {
      "title": "Day 4: The Magic of Venice & Its Islands",
-     "body": "Activities: After breakfast, dedicate your day to exploring the enchanting canals and historic squares of Venice. Venture out across the lagoon to the renowned islands of Murano and Burano, famous for their glassblowing and colorful lacemaking traditions, before enjoying a leisurely evening back in the city.\nOvernight: Venice"
+     "body": "Activities: After breakfast, dedicate your day to exploring the enchanting canals and historic squares of Venice. Venture out across the lagoon to the renowned islands of Murano and Burano, famous for their glassblowing and colorful lacemaking traditions, before enjoying a leisurely evening back in the city.\nOvernight: Venice",
+     "image": "it-day-italy-in-style-milan-to-veni-4"
     },
     {
      "title": "Day 5: Padova, Ferrara & the Road to Florence",
-     "body": "Activities: Meet your chauffeur after breakfast to travel south toward Tuscany. Break up the journey with stops in the culturally rich cities of Padova and Ferrara, exploring their beautifully preserved historic centers. Arrive in the Renaissance capital of Florence in the late afternoon to check into your hotel.\nOvernight: Florence"
+     "body": "Activities: Meet your chauffeur after breakfast to travel south toward Tuscany. Break up the journey with stops in the culturally rich cities of Padova and Ferrara, exploring their beautifully preserved historic centers. Arrive in the Renaissance capital of Florence in the late afternoon to check into your hotel.\nOvernight: Florence",
+     "image": "it-day-italy-in-style-milan-to-veni-5"
     },
     {
      "title": "Day 6: Renaissance Florence & the Leaning Tower of Pisa",
-     "body": "Activities: Spend your morning immersed in the art and architecture of Florence’s historic core. In the afternoon, your driver will take you on a scenic trip to Pisa to view the legendary Leaning Tower and the magnificent Square of Miracles, returning you to Florence for a relaxing evening.\nOvernight: Florence"
+     "body": "Activities: Spend your morning immersed in the art and architecture of Florence’s historic core. In the afternoon, your driver will take you on a scenic trip to Pisa to view the legendary Leaning Tower and the magnificent Square of Miracles, returning you to Florence for a relaxing evening.\nOvernight: Florence",
+     "image": "it-day-italy-in-style-milan-to-veni-6"
     },
     {
      "title": "Day 7: Umbrian Charm: Perugia, Assisi & Rome",
-     "body": "Activities: Depart Florence and enjoy a picturesque drive through the rolling landscapes of Umbria. Your chauffeur will guide you to the medieval hilltop towns of Perugia and Assisi, allowing you ample time to explore their historic centers before continuing south to your hotel in Rome.\nOvernight: Rome"
+     "body": "Activities: Depart Florence and enjoy a picturesque drive through the rolling landscapes of Umbria. Your chauffeur will guide you to the medieval hilltop towns of Perugia and Assisi, allowing you ample time to explore their historic centers before continuing south to your hotel in Rome.\nOvernight: Rome",
+     "image": "it-day-italy-in-style-milan-to-veni-7"
     },
     {
      "title": "Day 8: Panoramic Rome & the Vatican",
-     "body": "Activities: After breakfast, embark on a panoramic driving tour of Rome’s most spectacular highlights with your chauffeur. Dedicate your afternoon to exploring the incredible art and history of the Vatican area at your own pace before returning to your hotel for the evening.\nOvernight: Rome"
+     "body": "Activities: After breakfast, embark on a panoramic driving tour of Rome’s most spectacular highlights with your chauffeur. Dedicate your afternoon to exploring the incredible art and history of the Vatican area at your own pace before returning to your hotel for the evening.\nOvernight: Rome",
+     "image": "it-day-italy-in-style-milan-to-veni-8"
     },
     {
      "title": "Day 9: Southern Excursion: Naples & Pompeii",
-     "body": "Activities: Leave Rome for a full-day southern excursion. Travel to the vibrant coastal city of Naples to view its historic waterfront, followed by a visit to the remarkably preserved ancient ruins of Pompeii. Your chauffeur will safely return you to Rome in the evening for your final night in Italy.\nOvernight: Rome"
+     "body": "Activities: Leave Rome for a full-day southern excursion. Travel to the vibrant coastal city of Naples to view its historic waterfront, followed by a visit to the remarkably preserved ancient ruins of Pompeii. Your chauffeur will safely return you to Rome in the evening for your final night in Italy.\nOvernight: Rome",
+     "image": "it-day-italy-in-style-milan-to-veni-9"
     },
     {
      "title": "Day 10: Departure From Rome",
-     "body": "Activities: Enjoy a final Italian breakfast before your chauffeur provides a seamless, private transfer to the airport for your onward journey."
+     "body": "Activities: Enjoy a final Italian breakfast before your chauffeur provides a seamless, private transfer to the airport for your onward journey.",
+     "image": "it-day-italy-in-style-milan-to-veni-10"
     }
    ],
    "highlights": [
@@ -1285,59 +1355,73 @@
    "days": [
     {
      "title": "Day 1: Arrival in Genoa",
-     "body": "Welcome to Italy! Arrive in Genoa and meet your private chauffeur. Transfer to your hotel and spend the remainder of the day exploring the historic streets and lively atmosphere of this port city.\nOvernight: Overnight in Genoa."
+     "body": "Welcome to Italy! Arrive in Genoa and meet your private chauffeur. Transfer to your hotel and spend the remainder of the day exploring the historic streets and lively atmosphere of this port city.\nOvernight: Overnight in Genoa.",
+     "image": "it-day-italys-historic-cities-lakes-1"
     },
     {
      "title": "Day 2: Portofino & Cinque Terre",
-     "body": "After breakfast at the hotel, travel to Portofino to admire its harbour and colourful buildings. Continue to the Cinque Terre to explore coastal villages, enjoy time by the sea, and soak in the scenery. Travel onward to La Spezia in the evening.\nOvernight: Overnight in La Spezia."
+     "body": "After breakfast at the hotel, travel to Portofino to admire its harbour and colourful buildings. Continue to the Cinque Terre to explore coastal villages, enjoy time by the sea, and soak in the scenery. Travel onward to La Spezia in the evening.\nOvernight: Overnight in La Spezia.",
+     "image": "it-day-italys-historic-cities-lakes-2"
     },
     {
      "title": "Day 3: Lucca & Florence",
-     "body": "After breakfast, travel to Lucca to explore its historic centre and Renaissance landmarks. Continue on to Florence to discover iconic sights and enjoy time at leisure. Settle in for the evening.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, travel to Lucca to explore its historic centre and Renaissance landmarks. Continue on to Florence to discover iconic sights and enjoy time at leisure. Settle in for the evening.\nOvernight: Overnight in Florence.",
+     "image": "it-day-italys-historic-cities-lakes-3"
     },
     {
      "title": "Day 4: Rome",
-     "body": "After breakfast, travel to Rome and begin exploring the historic centre. Visit famous squares, fountains, and ancient sites before enjoying the evening at leisure.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, travel to Rome and begin exploring the historic centre. Visit famous squares, fountains, and ancient sites before enjoying the evening at leisure.\nOvernight: Overnight in Rome.",
+     "image": "it-day-italys-historic-cities-lakes-4"
     },
     {
      "title": "Day 5: Amalfi Coast",
-     "body": "After breakfast, travel along the Amalfi Coast, stopping in picturesque coastal towns. Enjoy dramatic cliffside views and time to explore at your own pace. Settle in for the evening along the coast.\nOvernight: Overnight on the Amalfi Coast."
+     "body": "After breakfast, travel along the Amalfi Coast, stopping in picturesque coastal towns. Enjoy dramatic cliffside views and time to explore at your own pace. Settle in for the evening along the coast.\nOvernight: Overnight on the Amalfi Coast.",
+     "image": "it-day-italys-historic-cities-lakes-5"
     },
     {
      "title": "Day 6: Scalea & Calabria",
-     "body": "After breakfast, explore Scalea and surrounding areas of Calabria. Enjoy coastal scenery, natural landmarks, and relaxed time by the sea. Spend the evening at leisure.\nOvernight: Overnight in Calabria."
+     "body": "After breakfast, explore Scalea and surrounding areas of Calabria. Enjoy coastal scenery, natural landmarks, and relaxed time by the sea. Spend the evening at leisure.\nOvernight: Overnight in Calabria.",
+     "image": "it-day-italys-historic-cities-lakes-6"
     },
     {
      "title": "Day 7: Sicily (Ragusa & South)",
-     "body": "After breakfast, travel by ferry to Sicily and continue to the Ragusa area. Settle into the countryside and enjoy a relaxed afternoon in rural surroundings.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, travel by ferry to Sicily and continue to the Ragusa area. Settle into the countryside and enjoy a relaxed afternoon in rural surroundings.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-italys-historic-cities-lakes-7"
     },
     {
      "title": "Day 8: Valley of the Temples & Stair of the Turks",
-     "body": "After breakfast, visit the Valley of the Temples in Agrigento. Continue to the Stair of the Turks to admire the coastline and enjoy time by the sea. Return to your accommodation in the evening.\nOvernight: Overnight in southern Sicily."
+     "body": "After breakfast, visit the Valley of the Temples in Agrigento. Continue to the Stair of the Turks to admire the coastline and enjoy time by the sea. Return to your accommodation in the evening.\nOvernight: Overnight in southern Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-8"
     },
     {
      "title": "Day 9: Erice",
-     "body": "After breakfast, explore the medieval hilltop town of Erice. Wander historic streets, visit key landmarks, and enjoy panoramic views over the surrounding landscape. Return to your accommodation later in the day.\nOvernight: Overnight in Erice."
+     "body": "After breakfast, explore the medieval hilltop town of Erice. Wander historic streets, visit key landmarks, and enjoy panoramic views over the surrounding landscape. Return to your accommodation later in the day.\nOvernight: Overnight in Erice.",
+     "image": "it-day-italys-historic-cities-lakes-9"
     },
     {
      "title": "Day 10: Palermo",
-     "body": "After breakfast, travel to Palermo and explore its historic landmarks and vibrant streets. Enjoy free time to sample local cuisine and discover the city at your own pace.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast, travel to Palermo and explore its historic landmarks and vibrant streets. Enjoy free time to sample local cuisine and discover the city at your own pace.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-italys-historic-cities-lakes-10"
     },
     {
      "title": "Day 11: Taormina",
-     "body": "After breakfast, travel to Taormina and explore its historic centre. Visit scenic viewpoints, gardens, and the ancient theatre overlooking the coastline. Enjoy the evening at leisure.\nOvernight: Overnight in Taormina."
+     "body": "After breakfast, travel to Taormina and explore its historic centre. Visit scenic viewpoints, gardens, and the ancient theatre overlooking the coastline. Enjoy the evening at leisure.\nOvernight: Overnight in Taormina.",
+     "image": "it-day-italys-historic-cities-lakes-11"
     },
     {
      "title": "Day 12: Sicily Leisure Day",
-     "body": "After breakfast, enjoy a full day at leisure in Sicily. Relax at the beach, explore nearby towns, or enjoy optional activities at your own pace.\nOvernight: Overnight in Sicily."
+     "body": "After breakfast, enjoy a full day at leisure in Sicily. Relax at the beach, explore nearby towns, or enjoy optional activities at your own pace.\nOvernight: Overnight in Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-12"
     },
     {
      "title": "Day 13: Sicily North Coast",
-     "body": "After breakfast, explore the northern coast of Sicily. Enjoy scenic coastal routes, seaside towns, and local cuisine throughout the day. Return to your accommodation in the evening.\nOvernight: Overnight in Sicily."
+     "body": "After breakfast, explore the northern coast of Sicily. Enjoy scenic coastal routes, seaside towns, and local cuisine throughout the day. Return to your accommodation in the evening.\nOvernight: Overnight in Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-13"
     },
     {
      "title": "Day 14: Departure",
-     "body": "After breakfast, check out of your hotel. Transfer to the airport with your chauffeur for departure."
+     "body": "After breakfast, check out of your hotel. Transfer to the airport with your chauffeur for departure.",
+     "image": "it-day-italys-historic-cities-lakes-14"
     }
    ],
    "highlights": [
@@ -1445,35 +1529,43 @@
    "days": [
     {
      "title": "Day 1: Arrival in Rome",
-     "body": "Welcome to Italy! Upon arrival at Rome Airport, collect your rental car and drive into the city. Check in to your hotel and spend the remainder of the day at leisure, exploring nearby streets or enjoying your first evening in Rome.\nOvernight: Overnight in Rome."
+     "body": "Welcome to Italy! Upon arrival at Rome Airport, collect your rental car and drive into the city. Check in to your hotel and spend the remainder of the day at leisure, exploring nearby streets or enjoying your first evening in Rome.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-1"
     },
     {
      "title": "Day 2: Rome Highlights",
-     "body": "After breakfast at the hotel, spend the day exploring Rome at your own pace. Visit famous landmarks such as the Colosseum, Roman Forum, and historic squares and fountains. Enjoy the evening at leisure in the city.\nOvernight: Overnight in Rome."
+     "body": "After breakfast at the hotel, spend the day exploring Rome at your own pace. Visit famous landmarks such as the Colosseum, Roman Forum, and historic squares and fountains. Enjoy the evening at leisure in the city.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-2"
     },
     {
      "title": "Day 3: Tivoli & Rome",
-     "body": "After breakfast, drive to Tivoli to visit Villa d’Este and its renowned gardens. Return to Rome later in the day and enjoy time at leisure, with the option to visit a local food market or shopping area.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, drive to Tivoli to visit Villa d’Este and its renowned gardens. Return to Rome later in the day and enjoy time at leisure, with the option to visit a local food market or shopping area.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-3"
     },
     {
      "title": "Day 4: Rome – Vatican – Sorrento Area",
-     "body": "After breakfast, spend the morning exploring Rome further. Visit the Vatican Museums before departing Rome and driving south toward the Sorrento area. Arrive and settle in for the evening.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, spend the morning exploring Rome further. Visit the Vatican Museums before departing Rome and driving south toward the Sorrento area. Arrive and settle in for the evening.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-4"
     },
     {
      "title": "Day 5: Amalfi Coast",
-     "body": "After breakfast, enjoy a full day exploring the Amalfi Coast. Drive along the scenic coastline with stops in Positano, Amalfi, and Ravello. Return to the Sorrento area in the evening.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, enjoy a full day exploring the Amalfi Coast. Drive along the scenic coastline with stops in Positano, Amalfi, and Ravello. Return to the Sorrento area in the evening.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-5"
     },
     {
      "title": "Day 6: Capri",
-     "body": "After breakfast, travel by boat to the island of Capri. Enjoy time to explore the island, its coastline, and village areas before returning to the mainland. Spend the evening at leisure.\nOvernight: Overnight in the Sorrento Area."
+     "body": "After breakfast, travel by boat to the island of Capri. Enjoy time to explore the island, its coastline, and village areas before returning to the mainland. Spend the evening at leisure.\nOvernight: Overnight in the Sorrento Area.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-6"
     },
     {
      "title": "Day 7: Pompeii – Caserta – Rome",
-     "body": "After breakfast, drive north with stops at Pompeii and Caserta. Explore the ancient ruins and the Royal Palace before continuing on to Rome. Arrive in Rome for your final night.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, drive north with stops at Pompeii and Caserta. Explore the ancient ruins and the Royal Palace before continuing on to Rome. Arrive in Rome for your final night.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, drive to Rome Airport. Return your rental car and prepare for departure."
+     "body": "After breakfast, drive to Rome Airport. Return your rental car and prepare for departure.",
+     "image": "it-day-chauffeured-rome-amalfi-coas-8"
     }
    ],
    "highlights": [
@@ -1551,35 +1643,43 @@
    "days": [
     {
      "title": "Day 1: Arrival in Milan",
-     "body": "Arrive in Milan, the vibrant capital of Lombardy, and transfer by private coach to your hotel. Take time to relax after your flight or explore the surrounding area independently. In the evening, meet your guides and fellow travelers for a welcome dinner followed by a drive through the city to see some of its notable sights.\nOvernight: Milan"
+     "body": "Arrive in Milan, the vibrant capital of Lombardy, and transfer by private coach to your hotel. Take time to relax after your flight or explore the surrounding area independently. In the evening, meet your guides and fellow travelers for a welcome dinner followed by a drive through the city to see some of its notable sights.\nOvernight: Milan",
+     "image": "it-day-northern-italy-highlights-1"
     },
     {
      "title": "Day 2: Explore Milan’s Architecture and Culture",
-     "body": "Begin the morning with a guided walking tour through Milan’s historic centre, accompanied by a local guide. Admire important landmarks, including the magnificent Duomo, and discover the city’s rich architectural heritage. Spend the afternoon at your leisure, browsing local shops or exploring the historic streets independently.\nOvernight: Milan"
+     "body": "Begin the morning with a guided walking tour through Milan’s historic centre, accompanied by a local guide. Admire important landmarks, including the magnificent Duomo, and discover the city’s rich architectural heritage. Spend the afternoon at your leisure, browsing local shops or exploring the historic streets independently.\nOvernight: Milan",
+     "image": "it-day-northern-italy-highlights-2"
     },
     {
      "title": "Day 3: From Milan to Parma",
-     "body": "Depart Milan by coach and travel south through the landscapes of northern Italy towards Parma. Along the way, discover the region’s culinary traditions and learn about its well-known local food products. Upon arrival, check in to your hotel and enjoy the remainder of the day at your own pace.\nOvernight: Parma"
+     "body": "Depart Milan by coach and travel south through the landscapes of northern Italy towards Parma. Along the way, discover the region’s culinary traditions and learn about its well-known local food products. Upon arrival, check in to your hotel and enjoy the remainder of the day at your own pace.\nOvernight: Parma",
+     "image": "it-day-northern-italy-highlights-3"
     },
     {
      "title": "Day 4: Discover Parma’s History and Food Traditions",
-     "body": "Explore Parma’s historic centre on a guided walking tour with a local guide. Admire its elegant squares, historic buildings and cultural landmarks while learning about the city’s heritage. Spend the rest of the day discovering local cafés, sampling regional specialities or relaxing at your leisure.\nOvernight: Parma"
+     "body": "Explore Parma’s historic centre on a guided walking tour with a local guide. Admire its elegant squares, historic buildings and cultural landmarks while learning about the city’s heritage. Spend the rest of the day discovering local cafés, sampling regional specialities or relaxing at your leisure.\nOvernight: Parma",
+     "image": "it-day-northern-italy-highlights-4"
     },
     {
      "title": "Day 5: Explore the Coastal Villages of Cinque Terre",
-     "body": "Travel west towards the Ligurian coast to discover the picturesque villages of Cinque Terre. Admire colourful houses set against rugged cliffs, enjoy the coastal scenery and take a boat excursion along the Mediterranean shoreline, subject to weather and operating conditions. Spend time exploring the narrow village streets before returning to your hotel for dinner, if included in the package.\nOvernight: Italian Riviera"
+     "body": "Travel west towards the Ligurian coast to discover the picturesque villages of Cinque Terre. Admire colourful houses set against rugged cliffs, enjoy the coastal scenery and take a boat excursion along the Mediterranean shoreline, subject to weather and operating conditions. Spend time exploring the narrow village streets before returning to your hotel for dinner, if included in the package.\nOvernight: Italian Riviera",
+     "image": "it-day-northern-italy-highlights-5"
     },
     {
      "title": "Day 6: From the Ligurian Coast to Lake Maggiore",
-     "body": "After breakfast, depart the coast and travel towards Genoa, a historic port city known for its maritime heritage and attractive old town. Enjoy a guided walking tour with a local guide before continuing north by coach to Lake Maggiore. Upon arrival, check in to your accommodation and enjoy the peaceful lakeside surroundings.\nOvernight: Lake Maggiore"
+     "body": "After breakfast, depart the coast and travel towards Genoa, a historic port city known for its maritime heritage and attractive old town. Enjoy a guided walking tour with a local guide before continuing north by coach to Lake Maggiore. Upon arrival, check in to your accommodation and enjoy the peaceful lakeside surroundings.\nOvernight: Lake Maggiore",
+     "image": "it-day-northern-italy-highlights-6"
     },
     {
      "title": "Day 7: Enjoy the Scenery of Lake Maggiore",
-     "body": "Spend the day enjoying the natural beauty of Lake Maggiore. Relax along the waterfront, explore nearby towns or choose an optional boat excursion to the Borromean Islands, known for their gardens, historic residences and scenic views. Alternatively, enjoy the surrounding alpine landscape at your own pace.\nOvernight: Lake Maggiore"
+     "body": "Spend the day enjoying the natural beauty of Lake Maggiore. Relax along the waterfront, explore nearby towns or choose an optional boat excursion to the Borromean Islands, known for their gardens, historic residences and scenic views. Alternatively, enjoy the surrounding alpine landscape at your own pace.\nOvernight: Lake Maggiore",
+     "image": "it-day-northern-italy-highlights-7"
     },
     {
      "title": "Day 8: Departure From Milan",
-     "body": "Enjoy breakfast at your hotel before checking out. Transfer by private coach to Milan Malpensa Airport for your onward flight home."
+     "body": "Enjoy breakfast at your hotel before checking out. Transfer by private coach to Milan Malpensa Airport for your onward flight home.",
+     "image": "it-day-northern-italy-highlights-8"
     }
    ],
    "highlights": [
@@ -1665,31 +1765,38 @@
    "days": [
     {
      "title": "Day 1: Arrival in Bari",
-     "body": "Welcome to Italy! Upon arrival at Bari Airport, collect your rental car and drive to your hotel in the city. Spend the remainder of the day at leisure, exploring Bari’s historic centre and coastal atmosphere.\nOvernight: Overnight in Bari."
+     "body": "Welcome to Italy! Upon arrival at Bari Airport, collect your rental car and drive to your hotel in the city. Spend the remainder of the day at leisure, exploring Bari’s historic centre and coastal atmosphere.\nOvernight: Overnight in Bari.",
+     "image": "it-day-puglia-self-drive-holiday-1"
     },
     {
      "title": "Day 2: Bari – Lecce",
-     "body": "After breakfast at the hotel, enjoy some additional time in Bari before driving south toward Lecce. Travel along the Adriatic coast and arrive in Lecce, known for its elegant Baroque architecture. Spend the evening at leisure.\nOvernight: Overnight in Lecce."
+     "body": "After breakfast at the hotel, enjoy some additional time in Bari before driving south toward Lecce. Travel along the Adriatic coast and arrive in Lecce, known for its elegant Baroque architecture. Spend the evening at leisure.\nOvernight: Overnight in Lecce.",
+     "image": "it-day-puglia-self-drive-holiday-2"
     },
     {
      "title": "Day 3: Lecce & Southern Puglia Coast",
-     "body": "After breakfast, enjoy time exploring Lecce or choose to visit the southern Puglia coastline. Optional stops include seaside towns such as Santa Cesarea Terme or Santa Maria di Leuca. Return to Lecce later in the day.\nOvernight: Overnight in Lecce."
+     "body": "After breakfast, enjoy time exploring Lecce or choose to visit the southern Puglia coastline. Optional stops include seaside towns such as Santa Cesarea Terme or Santa Maria di Leuca. Return to Lecce later in the day.\nOvernight: Overnight in Lecce.",
+     "image": "it-day-puglia-self-drive-holiday-3"
     },
     {
      "title": "Day 4: Lecce – Brindisi – Ostuni – Alberobello",
-     "body": "After breakfast, depart Lecce and drive north with stops in Brindisi and Ostuni. Explore Ostuni’s whitewashed historic centre before continuing to Alberobello. Arrive and settle in for the evening.\nOvernight: Overnight in Alberobello."
+     "body": "After breakfast, depart Lecce and drive north with stops in Brindisi and Ostuni. Explore Ostuni’s whitewashed historic centre before continuing to Alberobello. Arrive and settle in for the evening.\nOvernight: Overnight in Alberobello.",
+     "image": "it-day-puglia-self-drive-holiday-4"
     },
     {
      "title": "Day 5: Alberobello – Locorotondo – Polignano A Mare",
-     "body": "After breakfast, explore Alberobello and its iconic trulli houses. Continue to Locorotondo for a short visit before driving on to the coastal town of Polignano a Mare. Enjoy the evening by the sea.\nOvernight: Overnight in Polignano a Mare."
+     "body": "After breakfast, explore Alberobello and its iconic trulli houses. Continue to Locorotondo for a short visit before driving on to the coastal town of Polignano a Mare. Enjoy the evening by the sea.\nOvernight: Overnight in Polignano a Mare.",
+     "image": "it-day-puglia-self-drive-holiday-5"
     },
     {
      "title": "Day 6: Polignano A Mare & Optional Matera",
-     "body": "After breakfast, enjoy the day in Polignano a Mare, with time to relax by the sea or explore the old town. An optional excursion is available to Matera, known for its ancient cave dwellings. Return to Polignano a Mare in the evening.\nOvernight: Overnight in Polignano a Mare."
+     "body": "After breakfast, enjoy the day in Polignano a Mare, with time to relax by the sea or explore the old town. An optional excursion is available to Matera, known for its ancient cave dwellings. Return to Polignano a Mare in the evening.\nOvernight: Overnight in Polignano a Mare.",
+     "image": "it-day-puglia-self-drive-holiday-6"
     },
     {
      "title": "Day 7: Polignano A Mare – Bari Departure",
-     "body": "After breakfast, drive back to Bari to return your rental car. Enjoy any final sightseeing before proceeding to the airport for departure."
+     "body": "After breakfast, drive back to Bari to return your rental car. Enjoy any final sightseeing before proceeding to the airport for departure.",
+     "image": "it-day-puglia-self-drive-holiday-7"
     }
    ],
    "highlights": [
@@ -1763,43 +1870,53 @@
    "days": [
     {
      "title": "Day 1: Welcome to Rome",
-     "body": "Welcome to Italy! Arrive in Rome independently and check in to your hotel. Depending on arrival time, enjoy a relaxed walk through the historic centre, with time to see landmarks such as the Trevi Fountain or explore Trastevere.\nOvernight: Overnight in Rome."
+     "body": "Welcome to Italy! Arrive in Rome independently and check in to your hotel. Depending on arrival time, enjoy a relaxed walk through the historic centre, with time to see landmarks such as the Trevi Fountain or explore Trastevere.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-1"
     },
     {
      "title": "Day 2: Rome At Leisure",
-     "body": "After breakfast at the hotel, spend the day exploring Rome at your own pace. Visit highlights such as Vatican City, St. Peter’s Square, the Colosseum, or the Roman Forum. Enjoy the evening at leisure in the city.\nOvernight: Overnight in Rome."
+     "body": "After breakfast at the hotel, spend the day exploring Rome at your own pace. Visit highlights such as Vatican City, St. Peter’s Square, the Colosseum, or the Roman Forum. Enjoy the evening at leisure in the city.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-2"
     },
     {
      "title": "Day 3: Rome – Florence",
-     "body": "After breakfast, travel to the railway station for your high-speed train journey to Florence. Upon arrival, collect your rental car and drive to your hotel just outside the city. Spend the remainder of the day at leisure.\nOvernight: Overnight near Florence."
+     "body": "After breakfast, travel to the railway station for your high-speed train journey to Florence. Upon arrival, collect your rental car and drive to your hotel just outside the city. Spend the remainder of the day at leisure.\nOvernight: Overnight near Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-3"
     },
     {
      "title": "Day 4: Florence",
-     "body": "After breakfast, travel into Florence to explore the historic centre. Visit key landmarks such as the Duomo, Baptistery, and Santa Croce, then enjoy free time to wander the city streets. Return to your hotel in the afternoon.\nOvernight: Overnight near Florence."
+     "body": "After breakfast, travel into Florence to explore the historic centre. Visit key landmarks such as the Duomo, Baptistery, and Santa Croce, then enjoy free time to wander the city streets. Return to your hotel in the afternoon.\nOvernight: Overnight near Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-4"
     },
     {
      "title": "Day 5: Florence – Siena – San Gimignano",
-     "body": "After breakfast, drive to Siena to explore its medieval centre and famous squares. Continue to San Gimignano to stroll among its iconic towers and historic streets. Return to your hotel outside Florence in the evening.\nOvernight: Overnight near Florence."
+     "body": "After breakfast, drive to Siena to explore its medieval centre and famous squares. Continue to San Gimignano to stroll among its iconic towers and historic streets. Return to your hotel outside Florence in the evening.\nOvernight: Overnight near Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-5"
     },
     {
      "title": "Day 6: Chianti Wine Villages",
-     "body": "After breakfast, drive into the Chianti countryside, passing vineyards and rolling hills. Visit traditional wine villages such as Radda and Greve, with time to explore and enjoy local flavours. Return to your hotel in the afternoon.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, drive into the Chianti countryside, passing vineyards and rolling hills. Visit traditional wine villages such as Radda and Greve, with time to explore and enjoy local flavours. Return to your hotel in the afternoon.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-6"
     },
     {
      "title": "Day 7: Val D’Orcia Hill Towns",
-     "body": "After breakfast, set out to explore the Val d’Orcia region. Visit hill towns such as Montepulciano, Pienza, and Montalcino, known for scenic views and local produce. Return to your hotel outside Florence in the evening.\nOvernight: Overnight near Florence."
+     "body": "After breakfast, set out to explore the Val d’Orcia region. Visit hill towns such as Montepulciano, Pienza, and Montalcino, known for scenic views and local produce. Return to your hotel outside Florence in the evening.\nOvernight: Overnight near Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-7"
     },
     {
      "title": "Day 8: Tuscan Cooking Experience",
-     "body": "After breakfast, enjoy a relaxed morning at leisure. Later, travel to Florence to take part in a traditional Tuscan cooking experience followed by a shared meal. Return to your hotel in the evening.\nOvernight: Overnight near Florence."
+     "body": "After breakfast, enjoy a relaxed morning at leisure. Later, travel to Florence to take part in a traditional Tuscan cooking experience followed by a shared meal. Return to your hotel in the evening.\nOvernight: Overnight near Florence.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-8"
     },
     {
      "title": "Day 9: Florence – Rome",
-     "body": "After breakfast, drive to Florence to return your rental car. Board the high-speed train back to Rome and enjoy free time upon arrival.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, drive to Florence to return your rental car. Board the high-speed train back to Rome and enjoy free time upon arrival.\nOvernight: Overnight in Rome.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-9"
     },
     {
      "title": "Day 10: Departure From Rome",
-     "body": "After breakfast, transfer to the airport for your onward flight or continue to your next destination."
+     "body": "After breakfast, transfer to the airport for your onward flight or continue to your next destination.",
+     "image": "it-day-chauffeured-rome-tuscany-hig-10"
     }
    ],
    "highlights": [
@@ -1888,35 +2005,43 @@
    "days": [
     {
      "title": "Day 1: Tempio Di Pausania",
-     "body": "Welcome to Sardinia! Arrive at Olbia Airport and travel to Tempio di Pausania. Spend the remainder of the day at leisure, settling in and exploring the town at your own pace.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "Welcome to Sardinia! Arrive at Olbia Airport and travel to Tempio di Pausania. Spend the remainder of the day at leisure, settling in and exploring the town at your own pace.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-1"
     },
     {
      "title": "Day 2: Alghero, Capo Caccia & Porto Conte",
-     "body": "After breakfast at the hotel, travel to the northwest coast of Sardinia. Explore Alghero’s historic centre before continuing along the scenic cliffs of Capo Caccia and Porto Conte. Return to Tempio di Pausania in the evening.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "After breakfast at the hotel, travel to the northwest coast of Sardinia. Explore Alghero’s historic centre before continuing along the scenic cliffs of Capo Caccia and Porto Conte. Return to Tempio di Pausania in the evening.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-2"
     },
     {
      "title": "Day 3: Costa Smeralda, Porto Cervo & Porto Rotondo",
-     "body": "After breakfast, travel through the landscapes of northern Sardinia. Visit coastal towns along the Costa Smeralda, including Porto Cervo and nearby villages. Return to Tempio di Pausania later in the day.\nOvernight: Overnight in Tempio di Pausania."
+     "body": "After breakfast, travel through the landscapes of northern Sardinia. Visit coastal towns along the Costa Smeralda, including Porto Cervo and nearby villages. Return to Tempio di Pausania later in the day.\nOvernight: Overnight in Tempio di Pausania.",
+     "image": "it-day-discover-sardinias-finest-3"
     },
     {
      "title": "Day 4: Corsica: Bonifacio Excursion",
-     "body": "After breakfast, travel to Santa Teresa di Gallura and take the ferry to Bonifacio in Corsica. Explore the harbour and cliff-top town before returning to Sardinia. Drive back to your hotel in the evening.\nOvernight: Overnight in Tempio di Pausania area."
+     "body": "After breakfast, travel to Santa Teresa di Gallura and take the ferry to Bonifacio in Corsica. Explore the harbour and cliff-top town before returning to Sardinia. Drive back to your hotel in the evening.\nOvernight: Overnight in Tempio di Pausania area.",
+     "image": "it-day-discover-sardinias-finest-4"
     },
     {
      "title": "Day 5: Sant’Antioco Di Bisarcio & Barumini to Cagliari",
-     "body": "After breakfast, travel south through Sardinia’s interior. Visit historic sites before continuing to Cagliari, the island’s capital. Arrive and settle in for the evening.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, travel south through Sardinia’s interior. Visit historic sites before continuing to Cagliari, the island’s capital. Arrive and settle in for the evening.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-5"
     },
     {
      "title": "Day 6: Cagliari & Santa Margherita Di Pula",
-     "body": "After breakfast, explore Cagliari’s historic centre and key landmarks. In the afternoon, travel to Santa Margherita di Pula and nearby coastal areas. Return to Cagliari in the evening.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, explore Cagliari’s historic centre and key landmarks. In the afternoon, travel to Santa Margherita di Pula and nearby coastal areas. Return to Cagliari in the evening.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-6"
     },
     {
      "title": "Day 7: Villasimius & Costa Rei",
-     "body": "After breakfast, travel along the southeastern coast to Villasimius and Costa Rei. Enjoy time at leisure for swimming or relaxing by the sea. Return to Cagliari later in the day.\nOvernight: Overnight in Cagliari."
+     "body": "After breakfast, travel along the southeastern coast to Villasimius and Costa Rei. Enjoy time at leisure for swimming or relaxing by the sea. Return to Cagliari later in the day.\nOvernight: Overnight in Cagliari.",
+     "image": "it-day-discover-sardinias-finest-7"
     },
     {
      "title": "Day 8: Barbagia & Departure",
-     "body": "After breakfast, travel toward Cagliari or Olbia Airport. Enjoy scenic landscapes along the way before departing."
+     "body": "After breakfast, travel toward Cagliari or Olbia Airport. Enjoy scenic landscapes along the way before departing.",
+     "image": "it-day-discover-sardinias-finest-8"
     }
    ],
    "highlights": [
@@ -1988,39 +2113,48 @@
    "days": [
     {
      "title": "Day 1: Arrival in Palermo",
-     "body": "Arrive in Palermo, Sicily’s lively capital, and transfer to your hotel. Take time to settle in after your flight before meeting your guides and fellow travelers for a welcome dinner featuring traditional Sicilian cuisine.\nOvernight: Palermo"
+     "body": "Arrive in Palermo, Sicily’s lively capital, and transfer to your hotel. Take time to settle in after your flight before meeting your guides and fellow travelers for a welcome dinner featuring traditional Sicilian cuisine.\nOvernight: Palermo",
+     "image": "it-day-sicily-unveiled-1"
     },
     {
      "title": "Day 2: Monreale’s Cathedral and Palermo’s Historic Streets",
-     "body": "Activities: Begin the morning with a short drive to Monreale, a hilltop town renowned for its magnificent cathedral. Explore the building with a local guide and admire its intricate Byzantine mosaics. Return to Palermo in the afternoon to discover its historic neighbourhoods, bustling markets and local food traditions at your own pace.\nOvernight: Palermo"
+     "body": "Activities: Begin the morning with a short drive to Monreale, a hilltop town renowned for its magnificent cathedral. Explore the building with a local guide and admire its intricate Byzantine mosaics. Return to Palermo in the afternoon to discover its historic neighbourhoods, bustling markets and local food traditions at your own pace.\nOvernight: Palermo",
+     "image": "it-day-sicily-unveiled-2"
     },
     {
      "title": "Day 3: Medieval Erice and the Wine Traditions of Marsala",
-     "body": "Depart Palermo and travel towards Erice, a historic hilltop town overlooking the surrounding countryside and coastline. Explore its medieval streets and enjoy views across western Sicily. Continue past the coastal salt pans, where traditional salt production has shaped the landscape, before arriving in Marsala. Spend the evening relaxing or sampling the area’s renowned fortified wine independently.\nOvernight: Marsala"
+     "body": "Depart Palermo and travel towards Erice, a historic hilltop town overlooking the surrounding countryside and coastline. Explore its medieval streets and enjoy views across western Sicily. Continue past the coastal salt pans, where traditional salt production has shaped the landscape, before arriving in Marsala. Spend the evening relaxing or sampling the area’s renowned fortified wine independently.\nOvernight: Marsala",
+     "image": "it-day-sicily-unveiled-3"
     },
     {
      "title": "Day 4: Agrigento’s Ancient Temples and Baroque Ragusa",
-     "body": "Travel south to Agrigento and explore the Valley of the Temples with a local guide. Discover the remains of ancient Greek temples and learn about Sicily’s classical heritage. Continue inland towards Ragusa, a beautiful town known for its dramatic setting and distinctive Baroque architecture. Explore its historic districts before enjoying the evening at your leisure.\nOvernight: Ragusa"
+     "body": "Travel south to Agrigento and explore the Valley of the Temples with a local guide. Discover the remains of ancient Greek temples and learn about Sicily’s classical heritage. Continue inland towards Ragusa, a beautiful town known for its dramatic setting and distinctive Baroque architecture. Explore its historic districts before enjoying the evening at your leisure.\nOvernight: Ragusa",
+     "image": "it-day-sicily-unveiled-4"
     },
     {
      "title": "Day 5: Ragusa’s Baroque Heritage and Modica’s Chocolate",
-     "body": "Spend the morning exploring Ragusa’s historic streets, elegant churches and ornate Baroque buildings. Later, travel to nearby Modica, a town celebrated for its distinctive chocolate-making tradition. Discover the techniques used to produce its characteristic chocolate and enjoy free time to visit local shops, cafés and winding streets.\nOvernight: Ragusa"
+     "body": "Spend the morning exploring Ragusa’s historic streets, elegant churches and ornate Baroque buildings. Later, travel to nearby Modica, a town celebrated for its distinctive chocolate-making tradition. Discover the techniques used to produce its characteristic chocolate and enjoy free time to visit local shops, cafés and winding streets.\nOvernight: Ragusa",
+     "image": "it-day-sicily-unveiled-5"
     },
     {
      "title": "Day 6: Syracuse: Ancient History and Seaside Charm",
-     "body": "Continue east to Syracuse, a coastal city with a rich Greek and Roman past. Visit the Neapolis Archaeological Park to see important ancient monuments, accompanied by a local guide. Continue to Ortigia, the historic island at the heart of the city, where you can explore its atmospheric lanes, attractive squares and waterfront. Enjoy the afternoon at leisure before dinner with the group, if included in the package.\nOvernight: Syracuse"
+     "body": "Continue east to Syracuse, a coastal city with a rich Greek and Roman past. Visit the Neapolis Archaeological Park to see important ancient monuments, accompanied by a local guide. Continue to Ortigia, the historic island at the heart of the city, where you can explore its atmospheric lanes, attractive squares and waterfront. Enjoy the afternoon at leisure before dinner with the group, if included in the package.\nOvernight: Syracuse",
+     "image": "it-day-sicily-unveiled-6"
     },
     {
      "title": "Day 7: Mount Etna’s Volcanic Landscapes and Taormina",
-     "body": "Travel north through eastern Sicily, passing landscapes shaped by Mount Etna, one of Europe’s most active volcanoes. Continue to Taormina, a picturesque town overlooking the Ionian Sea. Visit its ancient Greek theatre with a local guide and enjoy spectacular views of the coastline and surrounding landscape. Spend the evening exploring the town or dining independently.\nOvernight: Taormina"
+     "body": "Travel north through eastern Sicily, passing landscapes shaped by Mount Etna, one of Europe’s most active volcanoes. Continue to Taormina, a picturesque town overlooking the Ionian Sea. Visit its ancient Greek theatre with a local guide and enjoy spectacular views of the coastline and surrounding landscape. Spend the evening exploring the town or dining independently.\nOvernight: Taormina",
+     "image": "it-day-sicily-unveiled-7"
     },
     {
      "title": "Day 8: A Relaxing Day in Taormina",
-     "body": "Enjoy a leisurely day discovering Taormina at your own pace. Walk along Corso Umberto, browse local boutiques and cafés, or admire panoramic views across the Ionian Sea. If you prefer time by the water, consider visiting one of the nearby beaches or coastal coves before returning to town.\nOvernight: Taormina"
+     "body": "Enjoy a leisurely day discovering Taormina at your own pace. Walk along Corso Umberto, browse local boutiques and cafés, or admire panoramic views across the Ionian Sea. If you prefer time by the water, consider visiting one of the nearby beaches or coastal coves before returning to town.\nOvernight: Taormina",
+     "image": "it-day-sicily-unveiled-8"
     },
     {
      "title": "Day 9: Departure From Sicily",
-     "body": "Enjoy breakfast at your hotel before checking out and transferring to the airport for your onward journey. Depart Sicily with memories of its historic towns, archaeological treasures, regional cuisine and beautiful Mediterranean scenery."
+     "body": "Enjoy breakfast at your hotel before checking out and transferring to the airport for your onward journey. Depart Sicily with memories of its historic towns, archaeological treasures, regional cuisine and beautiful Mediterranean scenery.",
+     "image": "it-day-sicily-unveiled-9"
     }
    ],
    "highlights": [
@@ -2111,59 +2245,73 @@
    "days": [
     {
      "title": "Day 1: Milan to Lake Como",
-     "body": "Welcome to Italy! Arrive in Milan, collect your campervan, and drive to Lake Como. Settle into your campsite and enjoy a relaxed evening by the lake.\nOvernight: Overnight at Lake Como."
+     "body": "Welcome to Italy! Arrive in Milan, collect your campervan, and drive to Lake Como. Settle into your campsite and enjoy a relaxed evening by the lake.\nOvernight: Overnight at Lake Como.",
+     "image": "it-day-the-definitive-italian-drivi-1"
     },
     {
      "title": "Day 2: Lake Como: Bellagio",
-     "body": "After breakfast, spend the day exploring Bellagio. Stroll along the lakefront, wander narrow streets, and enjoy the town’s relaxed atmosphere. Return to your campsite in the evening.\nOvernight: Overnight at Lake Como."
+     "body": "After breakfast, spend the day exploring Bellagio. Stroll along the lakefront, wander narrow streets, and enjoy the town’s relaxed atmosphere. Return to your campsite in the evening.\nOvernight: Overnight at Lake Como.",
+     "image": "it-day-the-definitive-italian-drivi-2"
     },
     {
      "title": "Day 3: Lake Como: Leisure Day",
-     "body": "After breakfast, enjoy a full day at leisure around Lake Como. Relax by the water, explore nearby towns, or visit local cafés and shops. Enjoy a restful evening at the campsite.\nOvernight: Overnight at Lake Como."
+     "body": "After breakfast, enjoy a full day at leisure around Lake Como. Relax by the water, explore nearby towns, or visit local cafés and shops. Enjoy a restful evening at the campsite.\nOvernight: Overnight at Lake Como.",
+     "image": "it-day-the-definitive-italian-drivi-3"
     },
     {
      "title": "Day 4: Lake Como to Ortisei",
-     "body": "After breakfast, begin the drive to Ortisei in the Dolomites. Enjoy scenic stops along the way before arriving in this alpine town. Settle in for the evening.\nOvernight: Overnight in Ortisei."
+     "body": "After breakfast, begin the drive to Ortisei in the Dolomites. Enjoy scenic stops along the way before arriving in this alpine town. Settle in for the evening.\nOvernight: Overnight in Ortisei.",
+     "image": "it-day-the-definitive-italian-drivi-4"
     },
     {
      "title": "Day 5: Ortisei and Seceda",
-     "body": "After breakfast, take the cable car to Seceda and enjoy scenic hiking trails. Spend the afternoon exploring Ortisei and enjoying the alpine atmosphere. Return to your campsite in the evening.\nOvernight: Overnight in Ortisei."
+     "body": "After breakfast, take the cable car to Seceda and enjoy scenic hiking trails. Spend the afternoon exploring Ortisei and enjoying the alpine atmosphere. Return to your campsite in the evening.\nOvernight: Overnight in Ortisei.",
+     "image": "it-day-the-definitive-italian-drivi-5"
     },
     {
      "title": "Day 6: Lago Di Braies, Lago Di Landro & Cortina D’Ampezzo",
-     "body": "After breakfast, visit Lago di Braies and Lago di Landro before continuing to Cortina d’Ampezzo. Enjoy time to explore the town before returning to camp. Relax and enjoy the evening.\nOvernight: Overnight at Camping Rocchetta."
+     "body": "After breakfast, visit Lago di Braies and Lago di Landro before continuing to Cortina d’Ampezzo. Enjoy time to explore the town before returning to camp. Relax and enjoy the evening.\nOvernight: Overnight at Camping Rocchetta.",
+     "image": "it-day-the-definitive-italian-drivi-6"
     },
     {
      "title": "Day 7: Tre Cime Di Lavaredo & Cadini Di Misurina",
-     "body": "After breakfast, drive to Tre Cime di Lavaredo National Park. Explore Cadini di Misurina and enjoy hiking with panoramic mountain views. Return to your campsite in the evening.\nOvernight: Overnight at Tre Cime di Lavaredo."
+     "body": "After breakfast, drive to Tre Cime di Lavaredo National Park. Explore Cadini di Misurina and enjoy hiking with panoramic mountain views. Return to your campsite in the evening.\nOvernight: Overnight at Tre Cime di Lavaredo.",
+     "image": "it-day-the-definitive-italian-drivi-7"
     },
     {
      "title": "Day 8: Bologna",
-     "body": "After breakfast, drive to Bologna and explore the historic centre. Enjoy local cuisine and soak up the city’s lively atmosphere. Spend the evening at leisure.\nOvernight: Overnight in Bologna."
+     "body": "After breakfast, drive to Bologna and explore the historic centre. Enjoy local cuisine and soak up the city’s lively atmosphere. Spend the evening at leisure.\nOvernight: Overnight in Bologna.",
+     "image": "it-day-the-definitive-italian-drivi-8"
     },
     {
      "title": "Day 9: Florence",
-     "body": "After breakfast, travel to Florence and explore its historic landmarks. Enjoy views, stroll iconic streets, and relax in the city centre. Return to your campsite in the evening.\nOvernight: Overnight at Poggio ai Pini campground."
+     "body": "After breakfast, travel to Florence and explore its historic landmarks. Enjoy views, stroll iconic streets, and relax in the city centre. Return to your campsite in the evening.\nOvernight: Overnight at Poggio ai Pini campground.",
+     "image": "it-day-the-definitive-italian-drivi-9"
     },
     {
      "title": "Day 10: San Gimignano & Siena",
-     "body": "After breakfast, drive to San Gimignano to explore its medieval streets. Continue to Siena to visit the historic centre and main squares. Settle in for the evening nearby.\nOvernight: Overnight near Siena."
+     "body": "After breakfast, drive to San Gimignano to explore its medieval streets. Continue to Siena to visit the historic centre and main squares. Settle in for the evening nearby.\nOvernight: Overnight near Siena.",
+     "image": "it-day-the-definitive-italian-drivi-10"
     },
     {
      "title": "Day 11: Saturnia & Tuscan Wineries",
-     "body": "After breakfast, visit the natural hot springs of Saturnia. Continue to a Tuscan winery area before driving onward toward the coast. Relax at your campsite in the evening.\nOvernight: Overnight at Camping Pian di Picche."
+     "body": "After breakfast, visit the natural hot springs of Saturnia. Continue to a Tuscan winery area before driving onward toward the coast. Relax at your campsite in the evening.\nOvernight: Overnight at Camping Pian di Picche.",
+     "image": "it-day-the-definitive-italian-drivi-11"
     },
     {
      "title": "Day 12: Cinque Terre: Vernazza, Riomaggiore & Manarola",
-     "body": "After breakfast, take the train to explore the Cinque Terre villages. Enjoy coastal walks, swimming spots, and scenic viewpoints. Return to your campsite in the evening.\nOvernight: Overnight at Camping Pian di Picche."
+     "body": "After breakfast, take the train to explore the Cinque Terre villages. Enjoy coastal walks, swimming spots, and scenic viewpoints. Return to your campsite in the evening.\nOvernight: Overnight at Camping Pian di Picche.",
+     "image": "it-day-the-definitive-italian-drivi-12"
     },
     {
      "title": "Day 13: Portofino",
-     "body": "After breakfast, enjoy a day trip to Portofino. Explore the harbour, coastal paths, and village centre at leisure. Relax and enjoy the evening.\nOvernight: Overnight at Camping Rapallo."
+     "body": "After breakfast, enjoy a day trip to Portofino. Explore the harbour, coastal paths, and village centre at leisure. Relax and enjoy the evening.\nOvernight: Overnight at Camping Rapallo.",
+     "image": "it-day-the-definitive-italian-drivi-13"
     },
     {
      "title": "Day 14: Milan",
-     "body": "After breakfast, drive back to Milan. Explore key landmarks and enjoy final time in the city before concluding your journey."
+     "body": "After breakfast, drive back to Milan. Explore key landmarks and enjoy final time in the city before concluding your journey.",
+     "image": "it-day-the-definitive-italian-drivi-14"
     }
    ],
    "highlights": [
@@ -2277,59 +2425,73 @@
    "days": [
     {
      "title": "Day 1: Arrival in Genoa",
-     "body": "Welcome to Italy! Arrive in Genoa and check in to your hotel. Spend the remainder of the day at leisure, exploring the historic streets and enjoying the lively atmosphere of this port city.\nOvernight: Overnight in Genoa."
+     "body": "Welcome to Italy! Arrive in Genoa and check in to your hotel. Spend the remainder of the day at leisure, exploring the historic streets and enjoying the lively atmosphere of this port city.\nOvernight: Overnight in Genoa.",
+     "image": "it-day-italys-historic-cities-lakes-1"
     },
     {
      "title": "Day 2: Portofino & Cinque Terre",
-     "body": "After breakfast at the hotel, begin the day with a visit to Portofino. Continue to the Cinque Terre to explore coastal villages and enjoy time by the sea. End the day in the Cinque Terre area.\nOvernight: Overnight in La Spezia."
+     "body": "After breakfast at the hotel, begin the day with a visit to Portofino. Continue to the Cinque Terre to explore coastal villages and enjoy time by the sea. End the day in the Cinque Terre area.\nOvernight: Overnight in La Spezia.",
+     "image": "it-day-italys-historic-cities-lakes-2"
     },
     {
      "title": "Day 3: Lucca & Florence",
-     "body": "After breakfast, explore the historic town of Lucca and its Renaissance landmarks. Continue to Florence to discover its iconic sights and enjoy time at leisure. Arrive in Florence in the evening.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, explore the historic town of Lucca and its Renaissance landmarks. Continue to Florence to discover its iconic sights and enjoy time at leisure. Arrive in Florence in the evening.\nOvernight: Overnight in Florence.",
+     "image": "it-day-italys-historic-cities-lakes-3"
     },
     {
      "title": "Day 4: Rome",
-     "body": "After breakfast, spend the day exploring Rome’s historic centre. Visit famous landmarks, squares, and ancient sites before enjoying the evening at leisure.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, spend the day exploring Rome’s historic centre. Visit famous landmarks, squares, and ancient sites before enjoying the evening at leisure.\nOvernight: Overnight in Rome.",
+     "image": "it-day-italys-historic-cities-lakes-4"
     },
     {
      "title": "Day 5: Amalfi Coast",
-     "body": "After breakfast, drive along the Amalfi Coast, stopping in scenic villages along the way. Enjoy coastal views and time to explore at your own pace. Settle in for the evening on the coast.\nOvernight: Overnight on the Amalfi Coast."
+     "body": "After breakfast, drive along the Amalfi Coast, stopping in scenic villages along the way. Enjoy coastal views and time to explore at your own pace. Settle in for the evening on the coast.\nOvernight: Overnight on the Amalfi Coast.",
+     "image": "it-day-italys-historic-cities-lakes-5"
     },
     {
      "title": "Day 6: Scalea & Calabria",
-     "body": "After breakfast, explore Scalea and surrounding areas of Calabria. Enjoy coastal scenery and relax by the sea before returning to your accommodation. Spend the evening at leisure.\nOvernight: Overnight in Calabria."
+     "body": "After breakfast, explore Scalea and surrounding areas of Calabria. Enjoy coastal scenery and relax by the sea before returning to your accommodation. Spend the evening at leisure.\nOvernight: Overnight in Calabria.",
+     "image": "it-day-italys-historic-cities-lakes-6"
     },
     {
      "title": "Day 7: Sicily (Ragusa & South)",
-     "body": "After breakfast, travel by ferry to Sicily and drive to the Ragusa area. Enjoy a relaxed afternoon in the countryside and settle into your accommodation.\nOvernight: Overnight in Ragusa."
+     "body": "After breakfast, travel by ferry to Sicily and drive to the Ragusa area. Enjoy a relaxed afternoon in the countryside and settle into your accommodation.\nOvernight: Overnight in Ragusa.",
+     "image": "it-day-italys-historic-cities-lakes-7"
     },
     {
      "title": "Day 8: Valley of the Temples & Stair of the Turks",
-     "body": "After breakfast, visit the Valley of the Temples in Agrigento. Continue to the Stair of the Turks to admire the coastline and enjoy time by the sea. Return to your hotel in the evening.\nOvernight: Overnight in southern Sicily."
+     "body": "After breakfast, visit the Valley of the Temples in Agrigento. Continue to the Stair of the Turks to admire the coastline and enjoy time by the sea. Return to your hotel in the evening.\nOvernight: Overnight in southern Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-8"
     },
     {
      "title": "Day 9: Erice",
-     "body": "After breakfast, explore the medieval hilltop town of Erice. Wander through historic streets and enjoy panoramic views over the surrounding landscape. Return to your accommodation later in the day.\nOvernight: Overnight in Erice."
+     "body": "After breakfast, explore the medieval hilltop town of Erice. Wander through historic streets and enjoy panoramic views over the surrounding landscape. Return to your accommodation later in the day.\nOvernight: Overnight in Erice.",
+     "image": "it-day-italys-historic-cities-lakes-9"
     },
     {
      "title": "Day 10: Palermo",
-     "body": "After breakfast, explore Palermo’s historic landmarks and vibrant streets. Enjoy free time to sample local cuisine and discover the city at your own pace.\nOvernight: Overnight in Palermo."
+     "body": "After breakfast, explore Palermo’s historic landmarks and vibrant streets. Enjoy free time to sample local cuisine and discover the city at your own pace.\nOvernight: Overnight in Palermo.",
+     "image": "it-day-italys-historic-cities-lakes-10"
     },
     {
      "title": "Day 11: Taormina",
-     "body": "After breakfast, explore the town of Taormina and its main attractions. Enjoy views over the coastline and time at leisure in the historic centre.\nOvernight: Overnight in Taormina."
+     "body": "After breakfast, explore the town of Taormina and its main attractions. Enjoy views over the coastline and time at leisure in the historic centre.\nOvernight: Overnight in Taormina.",
+     "image": "it-day-italys-historic-cities-lakes-11"
     },
     {
      "title": "Day 12: Sicily Leisure Day",
-     "body": "After breakfast, enjoy a full day at leisure in Sicily. Relax at the beach or explore nearby coastal areas at your own pace.\nOvernight: Overnight in Sicily."
+     "body": "After breakfast, enjoy a full day at leisure in Sicily. Relax at the beach or explore nearby coastal areas at your own pace.\nOvernight: Overnight in Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-12"
     },
     {
      "title": "Day 13: Sicily North Coast",
-     "body": "After breakfast, explore the northern coast of Sicily. Enjoy scenic drives, coastal towns, and local cuisine throughout the day. Return to your accommodation in the evening.\nOvernight: Overnight in Sicily."
+     "body": "After breakfast, explore the northern coast of Sicily. Enjoy scenic drives, coastal towns, and local cuisine throughout the day. Return to your accommodation in the evening.\nOvernight: Overnight in Sicily.",
+     "image": "it-day-italys-historic-cities-lakes-13"
     },
     {
      "title": "Day 14: Departure",
-     "body": "After breakfast, check out of your hotel and transfer to the airport. Return your rental car and conclude your journey through Italy."
+     "body": "After breakfast, check out of your hotel and transfer to the airport. Return your rental car and conclude your journey through Italy.",
+     "image": "it-day-italys-historic-cities-lakes-14"
     }
    ],
    "highlights": [
@@ -2438,31 +2600,38 @@
    "days": [
     {
      "title": "Day 1: Arrival in Bari",
-     "body": "Welcome to Italy! Upon arrival at Bari Airport, meet your private driver and transfer to your accommodation. Spend the remainder of the day at leisure, relaxing or beginning to explore the city at your own pace.\nOvernight: Overnight in Bari."
+     "body": "Welcome to Italy! Upon arrival at Bari Airport, meet your private driver and transfer to your accommodation. Spend the remainder of the day at leisure, relaxing or beginning to explore the city at your own pace.\nOvernight: Overnight in Bari.",
+     "image": "it-day-puglia-self-drive-holiday-1"
     },
     {
      "title": "Day 2: Bari to Lecce",
-     "body": "After breakfast at the hotel, enjoy free time to further explore Bari. Later, travel along the Adriatic coast to Lecce, renowned for its elegant Baroque architecture. Spend the evening strolling through the historic centre.\nOvernight: Overnight in Lecce."
+     "body": "After breakfast at the hotel, enjoy free time to further explore Bari. Later, travel along the Adriatic coast to Lecce, renowned for its elegant Baroque architecture. Spend the evening strolling through the historic centre.\nOvernight: Overnight in Lecce.",
+     "image": "it-day-puglia-self-drive-holiday-2"
     },
     {
      "title": "Day 3: Lecce & Southern Puglia Coast",
-     "body": "After breakfast, continue discovering Lecce and its artistic heritage. Optionally, explore the southern Puglia coastline, with time to enjoy seaside views and relaxed coastal towns. Return to Lecce in the evening.\nOvernight: Overnight in Lecce."
+     "body": "After breakfast, continue discovering Lecce and its artistic heritage. Optionally, explore the southern Puglia coastline, with time to enjoy seaside views and relaxed coastal towns. Return to Lecce in the evening.\nOvernight: Overnight in Lecce.",
+     "image": "it-day-puglia-self-drive-holiday-3"
     },
     {
      "title": "Day 4: From Lecce to Alberobello Via Brindisi & Ostuni",
-     "body": "After breakfast, depart Lecce and travel toward Alberobello. Stop along the way to explore Brindisi and the whitewashed streets of Ostuni. Arrive in Alberobello in the afternoon.\nOvernight: Overnight in Alberobello."
+     "body": "After breakfast, depart Lecce and travel toward Alberobello. Stop along the way to explore Brindisi and the whitewashed streets of Ostuni. Arrive in Alberobello in the afternoon.\nOvernight: Overnight in Alberobello.",
+     "image": "it-day-puglia-self-drive-holiday-4"
     },
     {
      "title": "Day 5: Alberobello, Locorotondo & Polignano A Mare",
-     "body": "After breakfast, explore Alberobello and its unique trulli houses. Continue to Locorotondo before travelling on to the seaside town of Polignano a Mare. Enjoy the evening at leisure.\nOvernight: Overnight in Polignano a Mare."
+     "body": "After breakfast, explore Alberobello and its unique trulli houses. Continue to Locorotondo before travelling on to the seaside town of Polignano a Mare. Enjoy the evening at leisure.\nOvernight: Overnight in Polignano a Mare.",
+     "image": "it-day-puglia-self-drive-holiday-5"
     },
     {
      "title": "Day 6: Polignano A Mare & Optional Matera Excursion",
-     "body": "After breakfast, enjoy a relaxed day in Polignano a Mare, exploring the historic centre or relaxing by the sea. An optional excursion allows time to visit Matera and its ancient cave dwellings. Return to Polignano a Mare in the evening.\nOvernight: Overnight in Polignano a Mare."
+     "body": "After breakfast, enjoy a relaxed day in Polignano a Mare, exploring the historic centre or relaxing by the sea. An optional excursion allows time to visit Matera and its ancient cave dwellings. Return to Polignano a Mare in the evening.\nOvernight: Overnight in Polignano a Mare.",
+     "image": "it-day-puglia-self-drive-holiday-6"
     },
     {
      "title": "Day 7: Return to Bari & Departure",
-     "body": "After breakfast, travel back to Bari. Enjoy any final sightseeing before continuing to the airport for departure."
+     "body": "After breakfast, travel back to Bari. Enjoy any final sightseeing before continuing to the airport for departure.",
+     "image": "it-day-puglia-self-drive-holiday-7"
     }
    ],
    "highlights": [
@@ -2537,43 +2706,53 @@
    "days": [
     {
      "title": "Day 1: Milan Arrival",
-     "body": "Welcome to Italy! Upon arrival at Milan Airport, collect your rental car and drive to your hotel. Spend the remainder of the day at leisure, enjoying your first introduction to the city.\nOvernight: Overnight in Milan."
+     "body": "Welcome to Italy! Upon arrival at Milan Airport, collect your rental car and drive to your hotel. Spend the remainder of the day at leisure, enjoying your first introduction to the city.\nOvernight: Overnight in Milan.",
+     "image": "it-day-italy-in-style-milan-to-veni-1"
     },
     {
      "title": "Day 2: Milan & Lake Como",
-     "body": "After breakfast at the hotel, explore Milan’s historic centre and key landmarks. In the afternoon, drive to Lake Como to visit lakeside towns and enjoy the scenery. Return to Milan in the evening.\nOvernight: Overnight in Milan."
+     "body": "After breakfast at the hotel, explore Milan’s historic centre and key landmarks. In the afternoon, drive to Lake Como to visit lakeside towns and enjoy the scenery. Return to Milan in the evening.\nOvernight: Overnight in Milan.",
+     "image": "it-day-italy-in-style-milan-to-veni-2"
     },
     {
      "title": "Day 3: Milan to Venice Via Sirmione & Verona",
-     "body": "After breakfast, drive toward Venice with stops at Lake Garda and Verona. Explore Sirmione or nearby lakeside towns before continuing to Verona’s historic centre. Continue on to Venice for the night.\nOvernight: Overnight in Venice."
+     "body": "After breakfast, drive toward Venice with stops at Lake Garda and Verona. Explore Sirmione or nearby lakeside towns before continuing to Verona’s historic centre. Continue on to Venice for the night.\nOvernight: Overnight in Venice.",
+     "image": "it-day-italy-in-style-milan-to-veni-3"
     },
     {
      "title": "Day 4: Venice & Islands",
-     "body": "After breakfast, spend the day exploring Venice’s main sights. Visit St. Mark’s Square and surrounding landmarks before continuing to Murano and Burano. Return to Venice in the evening.\nOvernight: Overnight in Venice."
+     "body": "After breakfast, spend the day exploring Venice’s main sights. Visit St. Mark’s Square and surrounding landmarks before continuing to Murano and Burano. Return to Venice in the evening.\nOvernight: Overnight in Venice.",
+     "image": "it-day-italy-in-style-milan-to-veni-4"
     },
     {
      "title": "Day 5: Venice to Florence Via Padova & Ferrara",
-     "body": "After breakfast, depart Venice and drive south toward Florence. Stop in Padova and Ferrara to explore historic centres along the way. Arrive in Florence for an evening at leisure.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, depart Venice and drive south toward Florence. Stop in Padova and Ferrara to explore historic centres along the way. Arrive in Florence for an evening at leisure.\nOvernight: Overnight in Florence.",
+     "image": "it-day-italy-in-style-milan-to-veni-5"
     },
     {
      "title": "Day 6: Florence & Pisa",
-     "body": "After breakfast, explore Florence’s historic centre and Renaissance landmarks. In the afternoon, drive to Pisa to see the Leaning Tower and surrounding monuments. Return to Florence in the evening.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, explore Florence’s historic centre and Renaissance landmarks. In the afternoon, drive to Pisa to see the Leaning Tower and surrounding monuments. Return to Florence in the evening.\nOvernight: Overnight in Florence.",
+     "image": "it-day-italy-in-style-milan-to-veni-6"
     },
     {
      "title": "Day 7: Florence to Rome Via Perugia & Assisi",
-     "body": "After breakfast, drive toward Rome with stops in Perugia and Assisi. Explore historic centres before continuing on to Rome for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, drive toward Rome with stops in Perugia and Assisi. Explore historic centres before continuing on to Rome for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Rome.",
+     "image": "it-day-italy-in-style-milan-to-veni-7"
     },
     {
      "title": "Day 8: Rome Panoramic Tour & Vatican",
-     "body": "After breakfast, enjoy a panoramic tour of Rome’s highlights. Spend the afternoon exploring the Vatican area at your own pace. Return to your hotel in the evening.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, enjoy a panoramic tour of Rome’s highlights. Spend the afternoon exploring the Vatican area at your own pace. Return to your hotel in the evening.\nOvernight: Overnight in Rome.",
+     "image": "it-day-italy-in-style-milan-to-veni-8"
     },
     {
      "title": "Day 9: Rome to Naples & Pompeii, Return to Rome",
-     "body": "After breakfast, travel south to Naples to explore the city’s waterfront and historic landmarks. Continue to Pompeii to visit the ancient ruins before returning to Rome. Arrive back in Rome in the evening.\nOvernight: Overnight in Rome."
+     "body": "After breakfast, travel south to Naples to explore the city’s waterfront and historic landmarks. Continue to Pompeii to visit the ancient ruins before returning to Rome. Arrive back in Rome in the evening.\nOvernight: Overnight in Rome.",
+     "image": "it-day-italy-in-style-milan-to-veni-9"
     },
     {
      "title": "Day 10: Rome Departure",
-     "body": "After breakfast, transfer to the airport for departure, marking the end of your Italian journey."
+     "body": "After breakfast, transfer to the airport for departure, marking the end of your Italian journey.",
+     "image": "it-day-italy-in-style-milan-to-veni-10"
     }
    ],
    "highlights": [
@@ -2665,35 +2844,43 @@
    "days": [
     {
      "title": "Day 1: Arrival",
-     "body": "Welcome to Italy! Arrive at your hotel in the Tigliole d’Asti area of Piedmont, where your private chauffeur will assist with arrival. Spend the remainder of the day at leisure, relaxing or beginning to explore the town at your own pace.\nOvernight: Overnight in Piedmont."
+     "body": "Welcome to Italy! Arrive at your hotel in the Tigliole d’Asti area of Piedmont, where your private chauffeur will assist with arrival. Spend the remainder of the day at leisure, relaxing or beginning to explore the town at your own pace.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-1"
     },
     {
      "title": "Day 2: Le Langhe & Piedmont Wine Tasting",
-     "body": "After breakfast at the hotel, travel south into the Langhe region with your chauffeur. Visit historic wine towns such as Alba, Grinzane Cavour, La Morra, and Barolo, known for rolling vineyards and renowned wines. Return to your hotel in the evening.\nOvernight: Overnight in Piedmont."
+     "body": "After breakfast at the hotel, travel south into the Langhe region with your chauffeur. Visit historic wine towns such as Alba, Grinzane Cavour, La Morra, and Barolo, known for rolling vineyards and renowned wines. Return to your hotel in the evening.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-2"
     },
     {
      "title": "Day 3: Asti & Moscato Wine Region",
-     "body": "After breakfast, explore Asti and the surrounding Langa Astigiana. Visit key landmarks before continuing through the Moscato d’Asti wine region, with time for a traditional cellar tasting. Return to your hotel later in the day.\nOvernight: Overnight in Piedmont."
+     "body": "After breakfast, explore Asti and the surrounding Langa Astigiana. Visit key landmarks before continuing through the Moscato d’Asti wine region, with time for a traditional cellar tasting. Return to your hotel later in the day.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-3"
     },
     {
      "title": "Day 4: Lerici & Gulf of Poets",
-     "body": "After breakfast, depart Piedmont with your private chauffeur and travel toward the Ligurian coast. Stop along the Gulf of Tigullio to explore seaside towns before continuing to Ameglia for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Ameglia."
+     "body": "After breakfast, depart Piedmont with your private chauffeur and travel toward the Ligurian coast. Stop along the Gulf of Tigullio to explore seaside towns before continuing to Ameglia for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Ameglia.",
+     "image": "it-day-the-italian-wine-route-by-ch-4"
     },
     {
      "title": "Day 5: Cinque Terre: Rapallo & Portovenere",
-     "body": "After breakfast, dedicate the day to discovering the Cinque Terre. Visit iconic coastal villages, enjoying dramatic scenery, historic streets, and local flavours. Return to Ameglia in the evening.\nOvernight: Overnight in Ameglia."
+     "body": "After breakfast, dedicate the day to discovering the Cinque Terre. Visit iconic coastal villages, enjoying dramatic scenery, historic streets, and local flavours. Return to Ameglia in the evening.\nOvernight: Overnight in Ameglia.",
+     "image": "it-day-the-italian-wine-route-by-ch-5"
     },
     {
      "title": "Day 6: Siena & San Gimignano",
-     "body": "After breakfast, journey through the Tuscan countryside toward Siena. Explore medieval towns and enjoy a winery visit before continuing to Siena to discover its historic centre. Settle into your hotel in the evening.\nOvernight: Overnight in Siena."
+     "body": "After breakfast, journey through the Tuscan countryside toward Siena. Explore medieval towns and enjoy a winery visit before continuing to Siena to discover its historic centre. Settle into your hotel in the evening.\nOvernight: Overnight in Siena.",
+     "image": "it-day-the-italian-wine-route-by-ch-6"
     },
     {
      "title": "Day 7: Florence & Chianti Wine",
-     "body": "After breakfast, travel through the Chianti hills toward Florence. Stop for a wine tasting before spending the day exploring Florence’s Renaissance landmarks. Return to your hotel in the evening.\nOvernight: Overnight in Siena."
+     "body": "After breakfast, travel through the Chianti hills toward Florence. Stop for a wine tasting before spending the day exploring Florence’s Renaissance landmarks. Return to your hotel in the evening.\nOvernight: Overnight in Siena.",
+     "image": "it-day-the-italian-wine-route-by-ch-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, check out of your hotel. Your private chauffeur will assist with departure, concluding your Italian journey."
+     "body": "After breakfast, check out of your hotel. Your private chauffeur will assist with departure, concluding your Italian journey.",
+     "image": "it-day-the-italian-wine-route-by-ch-8"
     }
    ],
    "highlights": [
@@ -2775,35 +2962,43 @@
    "days": [
     {
      "title": "Day 1: Arrival",
-     "body": "Welcome to Italy! Arrive at your hotel in the Tigliole d’Asti area of Piedmont. Spend the remainder of the day at leisure, relaxing or exploring the town at your own pace.\nOvernight: Overnight in Piedmont."
+     "body": "Welcome to Italy! Arrive at your hotel in the Tigliole d’Asti area of Piedmont. Spend the remainder of the day at leisure, relaxing or exploring the town at your own pace.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-1"
     },
     {
      "title": "Day 2: Le Langhe & Piedmont Wine Region",
-     "body": "After breakfast at the hotel, drive south into the Langhe region. Visit charming hill towns such as Alba, La Morra, and Barolo, known for their vineyards and scenic landscapes. Return to your hotel in the evening.\nOvernight: Overnight in Piedmont."
+     "body": "After breakfast at the hotel, drive south into the Langhe region. Visit charming hill towns such as Alba, La Morra, and Barolo, known for their vineyards and scenic landscapes. Return to your hotel in the evening.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-2"
     },
     {
      "title": "Day 3: Asti & Moscato Wine Area",
-     "body": "After breakfast, explore Asti and the surrounding countryside. Visit historic landmarks and travel through towns known for Moscato d’Asti production, with time for a local wine tasting. Return to your hotel later in the day.\nOvernight: Overnight in Piedmont."
+     "body": "After breakfast, explore Asti and the surrounding countryside. Visit historic landmarks and travel through towns known for Moscato d’Asti production, with time for a local wine tasting. Return to your hotel later in the day.\nOvernight: Overnight in Piedmont.",
+     "image": "it-day-the-italian-wine-route-by-ch-3"
     },
     {
      "title": "Day 4: Piedmont – Liguria Coast",
-     "body": "After breakfast, depart Piedmont and drive toward the Ligurian coast. Stop along the way to explore seaside towns before arriving in Ameglia for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Ameglia."
+     "body": "After breakfast, depart Piedmont and drive toward the Ligurian coast. Stop along the way to explore seaside towns before arriving in Ameglia for hotel check-in. Enjoy the evening at leisure.\nOvernight: Overnight in Ameglia.",
+     "image": "it-day-the-italian-wine-route-by-ch-4"
     },
     {
      "title": "Day 5: Cinque Terre",
-     "body": "After breakfast, dedicate the day to exploring the Cinque Terre. Travel by train to visit villages such as Riomaggiore, Manarola, Vernazza, and Monterosso. Return to your hotel in the evening.\nOvernight: Overnight in Ameglia."
+     "body": "After breakfast, dedicate the day to exploring the Cinque Terre. Travel by train to visit villages such as Riomaggiore, Manarola, Vernazza, and Monterosso. Return to your hotel in the evening.\nOvernight: Overnight in Ameglia.",
+     "image": "it-day-the-italian-wine-route-by-ch-5"
     },
     {
      "title": "Day 6: Liguria – Siena Area",
-     "body": "After breakfast, drive south through Tuscany toward the Siena area. Stop to explore medieval towns and countryside before arriving at your hotel. Settle in for the evening.\nOvernight: Overnight in Siena."
+     "body": "After breakfast, drive south through Tuscany toward the Siena area. Stop to explore medieval towns and countryside before arriving at your hotel. Settle in for the evening.\nOvernight: Overnight in Siena.",
+     "image": "it-day-the-italian-wine-route-by-ch-6"
     },
     {
      "title": "Day 7: Florence & Chianti",
-     "body": "After breakfast, travel through the Chianti hills toward Florence. Explore the city’s Renaissance highlights before returning to the Siena area in the evening. Enjoy your final night in Tuscany.\nOvernight: Overnight in Siena."
+     "body": "After breakfast, travel through the Chianti hills toward Florence. Explore the city’s Renaissance highlights before returning to the Siena area in the evening. Enjoy your final night in Tuscany.\nOvernight: Overnight in Siena.",
+     "image": "it-day-the-italian-wine-route-by-ch-7"
     },
     {
      "title": "Day 8: Departure",
-     "body": "After breakfast, check out of your hotel and conclude your journey through Italy."
+     "body": "After breakfast, check out of your hotel and conclude your journey through Italy.",
+     "image": "it-day-the-italian-wine-route-by-ch-8"
     }
    ],
    "highlights": [
@@ -2885,31 +3080,38 @@
    "days": [
     {
      "title": "Day 1: Welcome to Florence",
-     "body": "Welcome to Italy! Upon arrival at Florence Airport, you will reach the car hire office to collect your car. After that, drive to your hotel for check-in. Take some time to wander through the oldest streets of the city, including the Arno River and the famous Ponte Vecchio.\nOvernight: Overnight in Florence."
+     "body": "Welcome to Italy! Upon arrival at Florence Airport, you will reach the car hire office to collect your car. After that, drive to your hotel for check-in. Take some time to wander through the oldest streets of the city, including the Arno River and the famous Ponte Vecchio.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-1"
     },
     {
      "title": "Day 2: Florence",
-     "body": "After breakfast at the hotel, spend the day discovering Florence’s most famous sights. Visit the Accademia Gallery to see Michelangelo’s David, then continue to Piazza del Duomo to admire the Cathedral and Dome. Enjoy the remainder of the day at leisure in the city centre.\nOvernight: Overnight in Florence."
+     "body": "After breakfast at the hotel, spend the day discovering Florence’s most famous sights. Visit the Accademia Gallery to see Michelangelo’s David, then continue to Piazza del Duomo to admire the Cathedral and Dome. Enjoy the remainder of the day at leisure in the city centre.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-2"
     },
     {
      "title": "Day 3: Florence – Pisa – Florence",
-     "body": "After breakfast, drive to Pisa to visit the renowned Piazza dei Miracoli. See the Leaning Tower and surrounding monuments, with time to explore and take photos. Return to Florence later in the day.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, drive to Pisa to visit the renowned Piazza dei Miracoli. See the Leaning Tower and surrounding monuments, with time to explore and take photos. Return to Florence later in the day.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-3"
     },
     {
      "title": "Day 4: Florence – Chianti Area – Gaiole in Chianti",
-     "body": "After breakfast, drive south into the Chianti countryside. Enjoy scenic landscapes along the way before arriving in Gaiole in Chianti for hotel check-in. Spend the remainder of the day at leisure.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, drive south into the Chianti countryside. Enjoy scenic landscapes along the way before arriving in Gaiole in Chianti for hotel check-in. Spend the remainder of the day at leisure.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-timeless-tuscany-art-vineyar-4"
     },
     {
      "title": "Day 5: Gaiole in Chianti",
-     "body": "After breakfast, enjoy a full day at leisure in Gaiole in Chianti. Explore the surrounding countryside, nearby villages, or relax and enjoy the Tuscan setting. Spend the evening at leisure.\nOvernight: Overnight in Gaiole in Chianti."
+     "body": "After breakfast, enjoy a full day at leisure in Gaiole in Chianti. Explore the surrounding countryside, nearby villages, or relax and enjoy the Tuscan setting. Spend the evening at leisure.\nOvernight: Overnight in Gaiole in Chianti.",
+     "image": "it-day-timeless-tuscany-art-vineyar-5"
     },
     {
      "title": "Day 6: Gaiole in Chianti – Siena – San Gimignano – Gaiole in Chianti",
-     "body": "After breakfast, drive to Siena to explore its historic centre and Piazza del Campo. Continue to San Gimignano to wander its medieval streets and admire the iconic towers. Return to Gaiole in Chianti in the evening.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, drive to Siena to explore its historic centre and Piazza del Campo. Continue to San Gimignano to wander its medieval streets and admire the iconic towers. Return to Gaiole in Chianti in the evening.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-timeless-tuscany-art-vineyar-6"
     },
     {
      "title": "Day 7: Gaiole in Chianti – Florence Departure",
-     "body": "After breakfast, enjoy a leisurely morning before driving to Florence Airport. Return your rental car and proceed with check-in for your onward journey."
+     "body": "After breakfast, enjoy a leisurely morning before driving to Florence Airport. Return your rental car and proceed with check-in for your onward journey.",
+     "image": "it-day-timeless-tuscany-art-vineyar-7"
     }
    ],
    "highlights": [
@@ -2984,31 +3186,38 @@
    "days": [
     {
      "title": "Day 1: Welcome to Florence",
-     "body": "Welcome to Italy! Upon arrival at Florence Airport, your private chauffeur will meet you and transfer you to your hotel. Spend the remainder of the day at leisure, exploring Florence’s historic streets and the Arno River.\nOvernight: Overnight in Florence."
+     "body": "Welcome to Italy! Upon arrival at Florence Airport, your private chauffeur will meet you and transfer you to your hotel. Spend the remainder of the day at leisure, exploring Florence’s historic streets and the Arno River.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-1"
     },
     {
      "title": "Day 2: Florence",
-     "body": "After breakfast at the hotel, spend the day exploring Florence with your chauffeur. Visit key highlights such as the Accademia Gallery and the historic centre. Enjoy free time to explore the city further at your own pace.\nOvernight: Overnight in Florence."
+     "body": "After breakfast at the hotel, spend the day exploring Florence with your chauffeur. Visit key highlights such as the Accademia Gallery and the historic centre. Enjoy free time to explore the city further at your own pace.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-2"
     },
     {
      "title": "Day 3: Florence - Pisa - Florence",
-     "body": "After breakfast, travel with your chauffeur to Pisa for a day visit. Explore the Piazza dei Miracoli and admire the Leaning Tower and surrounding landmarks. Return to Florence later in the day.\nOvernight: Overnight in Florence."
+     "body": "After breakfast, travel with your chauffeur to Pisa for a day visit. Explore the Piazza dei Miracoli and admire the Leaning Tower and surrounding landmarks. Return to Florence later in the day.\nOvernight: Overnight in Florence.",
+     "image": "it-day-timeless-tuscany-art-vineyar-3"
     },
     {
      "title": "Day 4: Florence – Chianti Area – Gaiole in Chanti",
-     "body": "After breakfast, travel with your chauffeur into the Chianti countryside. Enjoy a relaxed day exploring vineyards, small towns, and scenic landscapes. Settle into your accommodation in the Chianti area.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, travel with your chauffeur into the Chianti countryside. Enjoy a relaxed day exploring vineyards, small towns, and scenic landscapes. Settle into your accommodation in the Chianti area.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-timeless-tuscany-art-vineyar-4"
     },
     {
      "title": "Day 5: Gaiole in Chianti",
-     "body": "After breakfast, enjoy a full day at leisure in Gaiole in Chianti. Explore local villages, wineries, or relax in the Tuscan countryside. Spend the evening at leisure.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, enjoy a full day at leisure in Gaiole in Chianti. Explore local villages, wineries, or relax in the Tuscan countryside. Spend the evening at leisure.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-timeless-tuscany-art-vineyar-5"
     },
     {
      "title": "Day 6: Gaiole in Chianti – Siena – San Gimignano – Gaiole in Chianti",
-     "body": "After breakfast, travel with your chauffeur to Siena and explore its historic centre. Continue to San Gimignano to wander medieval streets and admire its iconic towers. Return to the Chianti area in the evening.\nOvernight: Overnight in the Chianti Area."
+     "body": "After breakfast, travel with your chauffeur to Siena and explore its historic centre. Continue to San Gimignano to wander medieval streets and admire its iconic towers. Return to the Chianti area in the evening.\nOvernight: Overnight in the Chianti Area.",
+     "image": "it-day-timeless-tuscany-art-vineyar-6"
     },
     {
      "title": "Day 7: Gaiole in Chianti / Departure Florence",
-     "body": "After breakfast, enjoy a relaxed morning before your chauffeur transfers you to Florence Airport for departure."
+     "body": "After breakfast, enjoy a relaxed morning before your chauffeur transfers you to Florence Airport for departure.",
+     "image": "it-day-timeless-tuscany-art-vineyar-7"
     }
    ],
    "highlights": [
@@ -3613,6 +3822,582 @@
   "it-team-ciara": {
    "alt": "Ciara, Go Italia Trips",
    "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Tuscan-Countryside-Travel-Guide-Portrait.png"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-1": {
+   "alt": "Day 1: Arrival in Rome (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-2": {
+   "alt": "Day 2: Rome Highlights (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-3": {
+   "alt": "Day 3: Tivoli & Eataly (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-4": {
+   "alt": "Day 4: Vatican Museums & Drive to Sorrento (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-11.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-5": {
+   "alt": "Day 5: Amalfi Coast: Positano, Amalfi & Ravello (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-6": {
+   "alt": "Day 6: Capri (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-7": {
+   "alt": "Day 7: Pompeii & Caserta, Return to Rome (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-10.webp"
+  },
+  "it-day-chauffeured-rome-amalfi-coas-8": {
+   "alt": "Day 8: Departure (Chauffeured Rome & Amalfi Coast)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-6.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-1": {
+   "alt": "Day 1: Welcome to Rome (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-2": {
+   "alt": "Day 2: Rome At Leisure (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-3": {
+   "alt": "Day 3: Florence (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-4": {
+   "alt": "Day 4: Florence (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-5": {
+   "alt": "Day 5: Visit Siena and San Gimignano (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-6": {
+   "alt": "Day 6: Chianti Wine Villages: Radda & Greve (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-7": {
+   "alt": "Day 7: Val D’Orcia Hill Towns: Montepulciano, Pienza & Montalcino (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-2.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-8": {
+   "alt": "Day 8: Tuscan Cooking Experience (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-9": {
+   "alt": "Day 9: Return to Rome (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-9.webp"
+  },
+  "it-day-chauffeured-rome-tuscany-hig-10": {
+   "alt": "Day 10: Departure From Rome (Chauffeured Rome & Tuscany Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-10.webp"
+  },
+  "it-day-discover-sardinias-finest-1": {
+   "alt": "Day 1: Tempio Di Pausania (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-6.webp"
+  },
+  "it-day-discover-sardinias-finest-2": {
+   "alt": "Day 2: Alghero – Capo Caccia – Porto Conte (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-6.webp"
+  },
+  "it-day-discover-sardinias-finest-3": {
+   "alt": "Day 3: The Glamour of Costa Smeralda (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-6.webp"
+  },
+  "it-day-discover-sardinias-finest-4": {
+   "alt": "Day 4: Corsica – Bonifacio Excursion (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-7.webp"
+  },
+  "it-day-discover-sardinias-finest-5": {
+   "alt": "Day 5: Barumini – Cagliari (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-6.webp"
+  },
+  "it-day-discover-sardinias-finest-6": {
+   "alt": "Day 6: Cagliari – Santa Margherita Di Pula (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-6.webp"
+  },
+  "it-day-discover-sardinias-finest-7": {
+   "alt": "Day 7: Villasimius – Costa Rei (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-6.webp"
+  },
+  "it-day-discover-sardinias-finest-8": {
+   "alt": "Day 8: Barbagia – Departure (Discover Sardinia’s Finest)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-4.webp"
+  },
+  "it-day-go-italias-signature-coach-j-1": {
+   "alt": "Day 1: Arrival in Rome (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-23.webp"
+  },
+  "it-day-go-italias-signature-coach-j-2": {
+   "alt": "Day 2: Vatican Art and Ancient Rome (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-21.webp"
+  },
+  "it-day-go-italias-signature-coach-j-3": {
+   "alt": "Day 3: Rome to Venice (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-21.webp"
+  },
+  "it-day-go-italias-signature-coach-j-4": {
+   "alt": "Day 4: Venice and Historic Verona (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-22.webp"
+  },
+  "it-day-go-italias-signature-coach-j-5": {
+   "alt": "Day 5: Pisa and Florence (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-21.webp"
+  },
+  "it-day-go-italias-signature-coach-j-6": {
+   "alt": "Day 6: Florence's Art and Architecture (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-24.webp"
+  },
+  "it-day-go-italias-signature-coach-j-7": {
+   "alt": "Day 7: Departure From Rome (Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-21.webp"
+  },
+  "it-day-grand-sicily-1": {
+   "alt": "Day 1: Welcome to Palermo (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-4.webp"
+  },
+  "it-day-grand-sicily-2": {
+   "alt": "Day 2: Monreale & Corleone Or Mondello Beach (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-4.webp"
+  },
+  "it-day-grand-sicily-3": {
+   "alt": "Day 3: Erice – Segesta – Coastal Swim (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-4.webp"
+  },
+  "it-day-grand-sicily-4": {
+   "alt": "Day 4: Palermo – Agrigento – Ragusa (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-5.webp"
+  },
+  "it-day-grand-sicily-5": {
+   "alt": "Day 5: Chiaramonte Gulfi – Vittoria – Montalbano Coast (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-4.webp"
+  },
+  "it-day-grand-sicily-6": {
+   "alt": "Day 6: Modica & Ragusa Ibla Or Coast (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-4.webp"
+  },
+  "it-day-grand-sicily-7": {
+   "alt": "Day 7: Marzamemi – Syracuse Or Beach Day (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-4.webp"
+  },
+  "it-day-grand-sicily-8": {
+   "alt": "Day 8: Departure (Grand Sicily)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-2.webp"
+  },
+  "it-day-italy-in-focus-1": {
+   "alt": "Day 1: Arrival in Rome (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-17.webp"
+  },
+  "it-day-italy-in-focus-2": {
+   "alt": "Day 2: Vatican Art and Ancient Rome (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-18.webp"
+  },
+  "it-day-italy-in-focus-3": {
+   "alt": "Day 3: Pompeii and the Island of Capri (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-12.webp"
+  },
+  "it-day-italy-in-focus-4": {
+   "alt": "Day 4: Discover Capri and Its Coastline (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4.png"
+  },
+  "it-day-italy-in-focus-5": {
+   "alt": "Day 5: Through Umbria to Assisi (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-51-12.webp"
+  },
+  "it-day-italy-in-focus-6": {
+   "alt": "Day 6: Assisi’s Basilica and the Journey to Venice (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-20.webp"
+  },
+  "it-day-italy-in-focus-7": {
+   "alt": "Day 7: Venice’s Canals and Traditional Crafts (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71-13.webp"
+  },
+  "it-day-italy-in-focus-8": {
+   "alt": "Day 8: Pisa’s Landmarks and the Tuscan Countryside (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-81-8.webp"
+  },
+  "it-day-italy-in-focus-9": {
+   "alt": "Day 9: Florence’s Art and Architectural Heritage (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-9-7.webp"
+  },
+  "it-day-italy-in-focus-10": {
+   "alt": "Day 10: San Gimignano and Return to Rome (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-10-6.webp"
+  },
+  "it-day-italy-in-focus-11": {
+   "alt": "Day 11: Departure From Rome (Italy in Focus)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-18.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-1": {
+   "alt": "Day 1: Arrival in Milan (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-8.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-2": {
+   "alt": "Day 2: Milanese Culture & Lake Como (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-21-8.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-3": {
+   "alt": "Day 3: Sirmione, Verona & Onward to Venice (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-8.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-4": {
+   "alt": "Day 4: The Magic of Venice & Its Islands (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-15.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-5": {
+   "alt": "Day 5: Padova, Ferrara & the Road to Florence (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-51-8.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-6": {
+   "alt": "Day 6: Renaissance Florence & the Leaning Tower of Pisa (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-14.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-7": {
+   "alt": "Day 7: Umbrian Charm: Perugia, Assisi & Rome (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71-7.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-8": {
+   "alt": "Day 8: Panoramic Rome & the Vatican (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-10.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-9": {
+   "alt": "Day 9: Southern Excursion: Naples & Pompeii (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-9-2.webp"
+  },
+  "it-day-italy-in-style-milan-to-veni-10": {
+   "alt": "Day 10: Departure From Rome (Italy in Style: Milan to Venice by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-101-1.webp"
+  },
+  "it-day-italys-historic-cities-lakes-1": {
+   "alt": "Day 1: Arrival in Genoa (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-10.webp"
+  },
+  "it-day-italys-historic-cities-lakes-2": {
+   "alt": "Day 2: Portofino & Cinque Terre (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-14.webp"
+  },
+  "it-day-italys-historic-cities-lakes-3": {
+   "alt": "Day 3: Lucca & Florence (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-14.webp"
+  },
+  "it-day-italys-historic-cities-lakes-4": {
+   "alt": "Day 4: Rome (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-41-8.webp"
+  },
+  "it-day-italys-historic-cities-lakes-5": {
+   "alt": "Day 5: Amalfi Coast (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-14.webp"
+  },
+  "it-day-italys-historic-cities-lakes-6": {
+   "alt": "Day 6: Scalea & Calabria (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-16.webp"
+  },
+  "it-day-italys-historic-cities-lakes-7": {
+   "alt": "Day 7: Sicily (Ragusa & South) (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-15.webp"
+  },
+  "it-day-italys-historic-cities-lakes-8": {
+   "alt": "Day 8: Valley of the Temples & Stair of the Turks (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-12.webp"
+  },
+  "it-day-italys-historic-cities-lakes-9": {
+   "alt": "Day 9: Erice (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-91-2.webp"
+  },
+  "it-day-italys-historic-cities-lakes-10": {
+   "alt": "Day 10: Palermo (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-101-3.webp"
+  },
+  "it-day-italys-historic-cities-lakes-11": {
+   "alt": "Day 11: Taormina (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-11.webp"
+  },
+  "it-day-italys-historic-cities-lakes-12": {
+   "alt": "Day 12: Sicily Leisure Day (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-121.webp"
+  },
+  "it-day-italys-historic-cities-lakes-13": {
+   "alt": "Day 13: Sicily North Coast (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-13.webp"
+  },
+  "it-day-italys-historic-cities-lakes-14": {
+   "alt": "Day 14: Departure (Italy’s Historic Cities & Lakes by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-141.webp"
+  },
+  "it-day-northern-italy-highlights-1": {
+   "alt": "Day 1: Arrival in Milan (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-18.webp"
+  },
+  "it-day-northern-italy-highlights-2": {
+   "alt": "Day 2: Explore Milan’s Architecture and Culture (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-21-13.webp"
+  },
+  "it-day-northern-italy-highlights-3": {
+   "alt": "Day 3: From Milan to Parma (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-19.webp"
+  },
+  "it-day-northern-italy-highlights-4": {
+   "alt": "Day 4: Discover Parma’s History and Food Traditions (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-41-11.webp"
+  },
+  "it-day-northern-italy-highlights-5": {
+   "alt": "Day 5: Explore the Coastal Villages of Cinque Terre (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-19.webp"
+  },
+  "it-day-northern-italy-highlights-6": {
+   "alt": "Day 6: From the Ligurian Coast to Lake Maggiore (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-22.webp"
+  },
+  "it-day-northern-italy-highlights-7": {
+   "alt": "Day 7: Enjoy the Scenery of Lake Maggiore (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71-15.webp"
+  },
+  "it-day-northern-italy-highlights-8": {
+   "alt": "Day 8: Departure From Milan (Northern Italy Highlights)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-17.webp"
+  },
+  "it-day-puglia-self-drive-holiday-1": {
+   "alt": "Day 1: Arrival in Bari (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-8.webp"
+  },
+  "it-day-puglia-self-drive-holiday-2": {
+   "alt": "Day 2: Bari – Lecce (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-8.webp"
+  },
+  "it-day-puglia-self-drive-holiday-3": {
+   "alt": "Day 3: Lecce & Southern Puglia Coast (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-8.webp"
+  },
+  "it-day-puglia-self-drive-holiday-4": {
+   "alt": "Day 4: Lecce – Brindisi – Ostuni – Alberobello (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-9.webp"
+  },
+  "it-day-puglia-self-drive-holiday-5": {
+   "alt": "Day 5: Alberobello – Locorotondo – Polignano A Mare (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-8.webp"
+  },
+  "it-day-puglia-self-drive-holiday-6": {
+   "alt": "Day 6: Polignano A Mare & Optional Matera (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-8.webp"
+  },
+  "it-day-puglia-self-drive-holiday-7": {
+   "alt": "Day 7: Polignano A Mare – Bari Departure (Puglia Self Drive Holiday)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-8.webp"
+  },
+  "it-day-sicily-unveiled-1": {
+   "alt": "Day 1: Arrival in Palermo (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-23.webp"
+  },
+  "it-day-sicily-unveiled-2": {
+   "alt": "Day 2: Monreale’s Cathedral and Palermo’s Historic Streets (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-23.webp"
+  },
+  "it-day-sicily-unveiled-3": {
+   "alt": "Day 3: Medieval Erice and the Wine Traditions of Marsala (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-23.webp"
+  },
+  "it-day-sicily-unveiled-4": {
+   "alt": "Day 4: Agrigento’s Ancient Temples and Baroque Ragusa (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-24.webp"
+  },
+  "it-day-sicily-unveiled-5": {
+   "alt": "Day 5: Ragusa’s Baroque Heritage and Modica’s Chocolate (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-23.webp"
+  },
+  "it-day-sicily-unveiled-6": {
+   "alt": "Day 6: Syracuse: Ancient History and Seaside Charm (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-61-15.webp"
+  },
+  "it-day-sicily-unveiled-7": {
+   "alt": "Day 7: Mount Etna’s Volcanic Landscapes and Taormina (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71-18.webp"
+  },
+  "it-day-sicily-unveiled-8": {
+   "alt": "Day 8: A Relaxing Day in Taormina (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-81-11.webp"
+  },
+  "it-day-sicily-unveiled-9": {
+   "alt": "Day 9: Departure From Sicily (Sicily Unveiled)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-9-9.webp"
+  },
+  "it-day-the-definitive-italian-drivi-1": {
+   "alt": "Day 1: Milan to Lake Como (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-1-15.webp"
+  },
+  "it-day-the-definitive-italian-drivi-2": {
+   "alt": "Day 2: Lake Como: Bellagio (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-16.webp"
+  },
+  "it-day-the-definitive-italian-drivi-3": {
+   "alt": "Day 3: Lake Como: Leisure Day (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-16.webp"
+  },
+  "it-day-the-definitive-italian-drivi-4": {
+   "alt": "Day 4: Lake Como to Ortisei (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-18.webp"
+  },
+  "it-day-the-definitive-italian-drivi-5": {
+   "alt": "Day 5: Ortisei and Seceda (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-16.webp"
+  },
+  "it-day-the-definitive-italian-drivi-6": {
+   "alt": "Day 6: Lago Di Braies, Lago Di Landro & Cortina D’Ampezzo (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-61-9.webp"
+  },
+  "it-day-the-definitive-italian-drivi-7": {
+   "alt": "Day 7: Tre Cime Di Lavaredo & Cadini Di Misurina (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71-10.webp"
+  },
+  "it-day-the-definitive-italian-drivi-8": {
+   "alt": "Day 8: Bologna (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-14.webp"
+  },
+  "it-day-the-definitive-italian-drivi-9": {
+   "alt": "Day 9: Florence (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-9-5.webp"
+  },
+  "it-day-the-definitive-italian-drivi-10": {
+   "alt": "Day 10: San Gimignano & Siena (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-10-4.webp"
+  },
+  "it-day-the-definitive-italian-drivi-11": {
+   "alt": "Day 11: Saturnia & Tuscan Wineries (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-111-1.webp"
+  },
+  "it-day-the-definitive-italian-drivi-12": {
+   "alt": "Day 12: Cinque Terre: Vernazza, Riomaggiore & Manarola (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-12-1.webp"
+  },
+  "it-day-the-definitive-italian-drivi-13": {
+   "alt": "Day 13: Portofino (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-13-2.webp"
+  },
+  "it-day-the-definitive-italian-drivi-14": {
+   "alt": "Day 14: Milan (The Definitive Italian Driving Expedition)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-141-2.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-1": {
+   "alt": "Day 1: Arrival (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-6.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-2": {
+   "alt": "Day 2: Le Langhe & Piedmont Wine Tasting (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-21-6.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-3": {
+   "alt": "Day 3: Asti & Moscato Wine Region (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-6.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-4": {
+   "alt": "Day 4: Lerici & Gulf of Poets (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-13.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-5": {
+   "alt": "Day 5: Cinque Terre: Rapallo & Portovenere (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-51-6.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-6": {
+   "alt": "Day 6: Siena & San Gimignano (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-12.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-7": {
+   "alt": "Day 7: Florence & Chianti Wine (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-12.webp"
+  },
+  "it-day-the-italian-wine-route-by-ch-8": {
+   "alt": "Day 8: Departure (The Italian Wine Route by Chauffeur)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-8.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-1": {
+   "alt": "Day 1: Welcome to Florence (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Day-1.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-2": {
+   "alt": "Day 2: Florence (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Day-2.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-3": {
+   "alt": "Day 3: Florence – Pisa – Florence (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Day-3.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-4": {
+   "alt": "Day 4: Florence – Chianti Area – Gaiole in Chianti (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-5": {
+   "alt": "Day 5: Gaiole in Chianti (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-6": {
+   "alt": "Day 6: Gaiole in Chianti – Siena – San Gimignano – Gaiole in Chianti (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6.webp"
+  },
+  "it-day-timeless-tuscany-art-vineyar-7": {
+   "alt": "Day 7: Gaiole in Chianti – Florence Departure (Timeless Tuscany: Art, Vineyards & Medieval Hill Towns)",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7.webp"
+  },
+  "it-hero-about": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Hero-Section.webp"
+  },
+  "it-about-1": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/untitled-design-2026-01-06t150917453-695cb526756f1.webp"
+  },
+  "it-about-2": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Embark-on-Your-Next-Adventure-1.webp"
+  },
+  "it-hero-contact": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2025/12/italy2.webp"
+  },
+  "it-hero-couples": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-6abd111082cf0.webp"
+  },
+  "it-hero-self-drive": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/self-drive-car.jpg"
+  },
+  "it-hero-coach": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/04/new-coach2.webp"
+  },
+  "it-hero-chauffeur": {
+   "alt": "Italy",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Chauffeur-Driven-3.webp"
+  },
+  "it-selfdrive-block": {
+   "alt": "Self-drive car in Rome",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/01/Self-Drive-Vacations-with-Round-The-Clock-Back-Up.webp"
+  },
+  "it-card-couples": {
+   "alt": "Italy tours for couples",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/couples-6ad76a4e704cb.webp"
+  },
+  "it-card-families": {
+   "alt": "Italy tours for families",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/families-6ad76a4e8a3f4.webp"
+  },
+  "it-card-first-time-italy-visitors": {
+   "alt": "Italy tours for first time italy visitors",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/First-Time-Italy-Visitors.webp"
+  },
+  "it-card-food-and-wine-lovers": {
+   "alt": "Italy tours for food and wine lovers",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Food-and-Wine-Lovers.webp"
+  },
+  "it-card-honeymooners": {
+   "alt": "Italy tours for honeymooners",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Honeymooners.webp"
+  },
+  "it-card-solo-travelers": {
+   "alt": "Italy tours for solo travelers",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Solo-Travelers.webp"
   }
  },
  "site": {

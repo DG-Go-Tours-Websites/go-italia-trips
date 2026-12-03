@@ -46,22 +46,7 @@
 {{-- 2. FOUR PROMISES --}}
 @include('partials.sections.how')
 
-{{-- 3. INTRO --}}
-<section class="py-16 sm:py-24" aria-labelledby="intro-title">
-    <div class="container-x grid items-center gap-10 lg:grid-cols-2">
-        @if($img = $m('it-site-hero'))<x-picture :path="$img->path" sizes="(min-width: 1024px) 50vw, 100vw" class="aspect-[10/9] w-full object-cover"/>@endif
-        <div>
-            <h2 id="intro-title" class="!font-sans !font-bold text-brand-navy">Italy Getaways, Vacation Packages & Tours</h2>
-            <div class="mt-6 space-y-4">
-                <p>Go Italia Trips is an Italy-founded and locally run travel company creating personalized journeys across Italy. From affordable escapes to premium experiences, every trip is tailored to your style, interests, and budget.</p>
-                <p><a href="{{ route('team') }}" class="text-brand-red">Our team of Italian locals</a> brings deep knowledge of Italy’s culture, history, and hidden gems, combining iconic sights with authentic experiences beyond the usual tourist routes.</p>
-                <p>Travel seamlessly from the Alps to the southern coast with carefully planned routes, accommodations, and experiences—no unnecessary detours, hidden costs, or rigid schedules.</p>
-                <p>Perfect for solo travelers, couples, families, and groups, we create tailored Italian adventures that make exploring Italy easy, authentic, and unforgettable.</p>
-            </div>
-            <x-button class="mt-8" @click="$store.modal.show()">Get Quote Now!</x-button>
-        </div>
-    </div>
-</section>
+@include('partials.it.intro')
 
 {{-- 4. SAVINGS BANNER (offer copied from the source site: confirm before launch) --}}
 <section class="pb-16" aria-labelledby="offer-title">
@@ -160,17 +145,7 @@
 {{-- 8. COUNTERS --}}
 @include('partials.sections.banner')
 
-{{-- 9. REVIEWS: only testimonials switched on in the admin are shown --}}
-@if($testimonials->isNotEmpty())
-<section class="bg-[#f5f5f5] py-16 text-center sm:py-24" aria-labelledby="rev-title">
-    <div class="container-x">
-        <h2 id="rev-title" class="mx-auto max-w-xl !font-sans !font-normal text-brand-navy-soft">What Travelers Are Saying About Our Tours</h2>
-        <ul class="mt-12 grid gap-8 md:grid-cols-3">
-            @foreach($testimonials->take(3) as $r)<li><p class="font-bold text-brand-navy">{{ $r->name }}</p><p class="mt-4 text-sm">&ldquo;{{ $r->quote }}&rdquo;</p></li>@endforeach
-        </ul>
-    </div>
-</section>
-@endif
+@include('partials.it.reviews')
 
 {{-- 10. GALLERY --}}
 <section class="py-16 text-center sm:py-24" aria-labelledby="gal-title">
@@ -188,57 +163,13 @@
     </div>
 </section>
 
-{{-- 11. PAYMENTS --}}
-<section class="bg-[#f5f5f5] py-16 sm:py-24" aria-labelledby="pay-title">
-    <div class="container-x">
-        <h2 id="pay-title" class="mx-auto max-w-xl text-center text-black">Stress-Free Payments with Our Simple Online Booking System</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center">Planning a group trip should be fun, not stressful. Our easy-to-use payment system eliminates the hassle of chasing down payments from your group, making booking smooth and simple.</p>
-        <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            @foreach([['No More Payment Hassles', 'Each traveler pays individually online, so managing payments is easy and hassle-free.', 'document'], ['Fast & Secure Payments', 'Enjoy fast, safe, and secure transactions from anywhere with ease and confidence.', 'shield'],
-                ['Instant Booking Confirmation', 'Once your group is ready, booking confirmations are sent instantly for your convenience.', 'check'], ['Flexible Payment Options', 'Choose the best payment option for everyone, ensuring a smooth, flexible process.', 'adjust']] as [$t, $d, $ic])
-                <li class="rounded-md border border-brand-navy bg-white p-6 text-brand-navy transition hover:bg-brand-navy hover:text-white">
-                    <span class="grid size-12 place-items-center rounded-full border border-current" aria-hidden="true"><x-icon :name="$ic" class="h-6 w-6"/></span>
-                    <h3 class="mt-8 !font-sans !text-base !font-bold">{{ $t }}</h3>
-                    <p class="mt-3 text-sm">{{ $d }}</p>
-                </li>
-            @endforeach
-        </ul>
-    </div>
-</section>
+@include('partials.it.payments')
 
 {{-- 12. PARTNERS --}}
 @include('partials.sections.partners', ['bg' => 'bg-brand-navy-dark'])
 
-{{-- 13. TRAVEL GUIDE --}}
-@if($posts->isNotEmpty())
-<section class="py-16 sm:py-24" aria-labelledby="guide-title">
-    <div class="container-x">
-        <h2 id="guide-title" class="text-center !font-sans !font-normal uppercase text-brand-navy">Explore Our Travel Guide</h2>
-        <ul class="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
-            @foreach($posts->take(3) as $post)
-                <li class="flex flex-col bg-white shadow-card">
-                    @if($post->image)<x-picture :path="$post->image" sizes="(min-width: 768px) 20rem, 100vw" class="aspect-[3/2] w-full object-cover"/>@endif
-                    <div class="flex flex-1 flex-col p-5">
-                        <p class="text-xs uppercase text-brand-navy">{{ $post->category }} &middot; {{ $post->published_at?->format('F j, Y') }}</p>
-                        <h3 class="mt-3 flex-1 !font-sans !text-base !font-bold text-brand-navy">{{ $post->title }}</h3>
-                        <a href="{{ route('blog.show', $post->slug) }}" class="mt-5 text-sm font-bold uppercase text-brand-navy">Read More &rarr;</a>
-                    </div>
-                </li>
-            @endforeach
-        </ul>
-    </div>
-</section>
-@endif
+@include('partials.it.guide')
 
-{{-- 14. CALL TO ACTION --}}
-<section class="bg-brand-cream py-14 text-center text-brand-navy" aria-labelledby="cta-title">
-    <div class="container-x">
-        <h2 id="cta-title" class="!font-sans !text-lg !font-normal">Request your custom quote today and start planning your dream trip!</h2>
-        <x-button class="mt-6" @click="$store.modal.show()">REQUEST A QUOTE</x-button>
-        @if(!empty($site['phone']))
-            <p class="mt-6">Consult with our Travel Specialists at</p>
-            <a href="tel:{{ $site['phone'] }}" class="mt-3 inline-flex items-center gap-3 text-3xl"><x-icon name="phone" class="h-7 w-7"/>{{ $site['phone_display'] ?: $site['phone'] }}</a>
-        @endif
-    </div>
-</section>
+@include('partials.it.cta')
+
 @endsection

@@ -18,10 +18,8 @@ class DestinationsAndTravelStylesTest extends TestCase
         $this->seedContent();
         $d = Destination::where('slug', 'cochem')->first();
 
-        $this->get('/destinations')->assertOk()->assertSee('Destinations worth slowing down for')->assertSee('All our')
-            ->assertSee('Castles, river bends &amp; vineyards', false)->assertSee('Explore Cochem')->assertSee(route('destinations.show', 'cochem'));
-        $this->get('/destinations/cochem')->assertOk()->assertSee('Explore Cochem')->assertSee('Trips that visit')->assertSee('Bernkastel-Kues')
-            ->assertSee('More destinations to')->assertSee('Ready for')->assertSee(route('packages.index', ['destination' => 'cochem']), false)
+        $this->get('/destinations')->assertOk()->assertSee('Explore Italy’s Cities')->assertSee(route('destinations.show', 'cochem'));
+        $this->get('/destinations/cochem')->assertOk()->assertSee('City: Cochem')->assertSee('Make Cochem Your Next Great Escape')
             ->assertSee($d->packages()->published()->first()->title);
     }
 
@@ -42,8 +40,8 @@ class DestinationsAndTravelStylesTest extends TestCase
         $in = $style->packages()->published()->first();
         $out = Package::published()->whereDoesntHave('travelStyles', fn ($q) => $q->whereKey($style->id))->first();
 
-        $this->get('/travel-styles')->assertOk()->assertSee('Travel styles for Italy')->assertSee('Not sure which')->assertSee('Food &amp; Wine', false)->assertSee('Adventure');
-        $this->get('/travel-styles/food-wine')->assertOk()->assertSee('Food &amp; Wine Tours of Italy', false)->assertSee('Other ways to see')->assertSee('Ready for a')
+        $this->get('/travel-styles')->assertOk()->assertSee('Find Your Way To Italy')->assertSee('Choose Your Travel Style')->assertSee('Food &amp; Wine', false)->assertSee('Adventure');
+        $this->get('/travel-styles/food-wine')->assertOk()->assertSee('Discover Italy With Food &amp; Wine', false)
             ->assertSee($in->title)->assertDontSee('&amp;amp;', false)
             // (the header's Tours menu lists every package, so check the page's own list rather than the HTML)
             ->assertViewHas('packages', fn ($list) => $list->contains('id', $in->id) && ! $list->contains('id', $out->id));
