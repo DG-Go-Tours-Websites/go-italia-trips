@@ -223,7 +223,7 @@ p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
     .main-nav > a:hover, .main-nav > div > span > a:hover, .main-nav > div > button:hover,
     .main-nav [aria-current='page'], .main-nav .is-open { color: var(--color-brand-gold); }
     header.is-solid .main-nav > a:hover, header.is-solid .main-nav > div > span > a:hover, header.is-solid .main-nav > div > button:hover,
-    header.is-solid .main-nav [aria-current='page'], header.is-solid .main-nav .is-open, header.sticky .main-nav .is-open { color: var(--color-brand-red); }
+    header.is-solid .main-nav [aria-current='page'], header.is-solid .main-nav .is-open { color: var(--color-brand-red); }
 /* Quiz answer tiles only (not the form fields): centred, also when a question has fewer than four options */
 .quiz-light #quote .quiz-tiles { display: flex; flex-wrap: wrap; justify-content: center; }
 .quiz-light #quote .quiz-tiles > * { width: calc((100% - 0.75rem) / 2); }
@@ -231,3 +231,29 @@ p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
 /* Mega menu: the source shows Arial body copy with Playfair headings */
 .mega-panel.mega-panel p { font-family: var(--font-sans); font-weight: 400; }
 .mega-panel.mega-panel p.font-display { font-family: var(--font-display); font-weight: 500; }
+header.is-solid .main-nav > a[data-home][aria-current='page']:not(:hover) { color: inherit; } /* Home stays green, as on the source */
+header.is-inner .main-nav [aria-current='page'] { color: #8c121b; }
+
+/* Header sizes measured on the source: home 103px, inner pages 110px, 75px once scrolled */
+.site-bar { padding-block: 1rem; transition: padding .5s ease-in-out; }
+.site-logo { height: 3rem; transition: height .5s ease-in-out; }
+.site-spacer { height: 5rem; }
+@media (min-width: 64rem) {
+    .site-logo { height: 4.75rem; }
+    .site-spacer { height: 6.75rem; }
+    .is-shrunk .site-logo { height: 41px; }
+    .is-shrunk .site-bar { padding-block: 17px; }
+}
+@media (min-width: 80rem) {
+    .site-bar { padding-block: 5px; }
+    .site-logo { height: 92px; }
+    .is-inner .site-bar { padding-block: 12.5px; }
+    .is-inner .site-logo { height: 85px; }
+    .is-shrunk .site-bar, .is-shrunk.is-inner .site-bar { padding-block: 17px; }
+    .is-shrunk .site-logo, .is-shrunk.is-inner .site-logo { height: 41px; }
+    .site-spacer { height: 110px; }
+    .main-nav { gap: 30px; padding-right: 15px; }
+    .is-inner .main-nav { gap: 20px; padding-right: 10px; }
+}
+.is-inner .main-nav [data-caret]::after { content: ''; display: inline-block; margin-left: 6px; margin-right: 5px; vertical-align: middle; border: 5px solid transparent; border-top-color: currentColor; border-bottom-width: 0; }
+

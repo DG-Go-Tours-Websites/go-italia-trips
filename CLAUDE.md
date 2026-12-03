@@ -98,4 +98,4 @@ Live site (Hostinger) is updated with `GGT_SSH_PASSWORD=... bash scripts/deploy.
 
 ## Mega menu (copied from goitaliatrips.com, measured at 1920px)
 `partials/header.blade.php`: full-width cream panels on a 1380px grid; the home header stays see-through while a menu is open (`is-solid` only after scrolling or on mobile). Menu artwork is static in `public/images/it/menu-*` (panel photos, six city photos named `menu-city-<slug>.webp`, which take priority over the city's admin photo; delete the file to use the admin photo; About Us cards, traveler type icons). The "First-Times Italy Visitor" label is the source's wording, menu only.
-
+Header: fixed on all pages and shrinks to 75px after 24px of scroll (`.site-header` / `.is-shrunk` sizes in `app.css`). Solid (inner) pages start at 110px with dropdown arrows and add `.site-spacer` under the header.

@@ -19,26 +19,29 @@
     // as on the source site: only the home page header is see-through
     $solid = ! request()->routeIs('home') || \Illuminate\Support\Facades\View::hasSection('solid_header');
 @endphp
-<header class="{{ $solid ? 'sticky' : 'fixed inset-x-0' }} top-0 z-40 border-b transition-colors duration-300"
-        x-data="{ mobile: false, menu: null, scrolled: {{ $solid ? 'true' : 'false' }},
+{{-- Fixed on every page; shrinks to 75px once scrolled, as on the source (sizes in app.css) --}}
+<header class="site-header fixed inset-x-0 top-0 z-40 transition-colors duration-500 {{ $solid ? 'is-solid is-inner bg-brand-cream text-brand-navy' : '' }}"
+        x-data="{ mobile: false, menu: null, scrolled: false,
                   hover(name) { if (window.matchMedia('(hover: hover)').matches) this.menu = name } }"
         @keydown.escape="mobile = false; menu = null" @click.outside="menu = null"
-        @if(! $solid) x-init="scrolled = window.scrollY > 24" @scroll.window.passive="scrolled = window.scrollY > 24" @endif
-        :class="scrolled || mobile ? 'is-solid bg-brand-cream border-brand-custard text-brand-navy shadow-sm' : 'bg-transparent border-transparent text-white'">
-    <div class="container-x flex items-center justify-between gap-4 transition-[padding] duration-300 {{ $solid ? 'py-[13px] xl:py-[5px]' : '' }}"
-         @if(! $solid) :class="scrolled ? 'py-3' : 'py-[13px] xl:py-[5px]'" @endif>
+        x-init="scrolled = window.scrollY > 24" @scroll.window.passive="scrolled = window.scrollY > 24"
+        @if($solid) :class="scrolled && 'is-shrunk shadow-[0_2px_10px_rgb(0_0_0/0.08)]'"
+        @else :class="[scrolled && 'is-shrunk shadow-[0_2px_10px_rgb(0_0_0/0.08)]', scrolled || mobile ? 'is-solid bg-brand-cream text-brand-navy' : 'bg-transparent text-white']" @endif>
+    <div class="site-bar container-x flex items-center justify-between gap-4">
         <a href="{{ route('home') }}" class="flex items-center gap-2.5 font-display font-extrabold text-xl leading-none" aria-label="{{ $site['brand_name'] }}">
             @if($logo)
-                <img src="{{ $logo->url(min(480, max($logo->widths))) }}" alt="{{ $site['brand_name'] }}" width="{{ $logo->width }}" height="{{ $logo->height }}" class="h-10 w-auto">
+                <img src="{{ $logo->url(min(480, max($logo->widths))) }}" alt="{{ $site['brand_name'] }}" width="{{ $logo->width }}" height="{{ $logo->height }}" class="site-logo w-auto">
+            @elseif($solid)
+                <x-logo-mark :light="false" class="site-logo w-auto"/>
             @else
-                {{-- white logo over the hero, colour logo once the header turns white --}}
-                <x-logo-mark class="h-12 w-auto lg:h-[4.75rem] xl:h-[92px]" x-show="!(scrolled || mobile)"/>
-                <x-logo-mark :light="false" class="h-12 w-auto lg:h-[4.75rem] xl:h-[92px]" x-show="scrolled || mobile" x-cloak/>
+                {{-- white logo over the hero, colour logo once the header turns cream --}}
+                <x-logo-mark class="site-logo w-auto" x-show="!(scrolled || mobile)"/>
+                <x-logo-mark :light="false" class="site-logo w-auto" x-show="scrolled || mobile" x-cloak/>
             @endif
         </a>
 
-        <nav class="main-nav font-nav hidden lg:flex items-center gap-3 whitespace-nowrap text-[0.78rem] uppercase xl:gap-[30px] xl:pr-[15px] xl:text-base" aria-label="Main">
-            <a href="{{ route('home') }}" class="py-2" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
+        <nav class="main-nav font-nav hidden lg:flex items-center gap-3 whitespace-nowrap text-[0.78rem] uppercase xl:text-base" aria-label="Main">
+            <a data-home href="{{ route('home') }}" class="py-2" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
 
             @php
                 $services = [['self-drive', 'Self-Drive Tours', 'Freedom to follow your own road', 'Choose the freedom of the open road, the ease of a coach tour, or the comfort of a professional driver.', 'Explore Self-Drive'],
@@ -57,7 +60,7 @@
             {{-- SERVICES --}}
             <div @mouseenter="hover('tours')" @mouseleave="menu === 'tours' && (menu = null)">
                 <span class="inline-flex items-center">
-                    <a href="{{ route('packages.index') }}" class="py-2 uppercase" :class="menu === 'tours' && 'is-open'" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
+                    <a href="{{ route('packages.index') }}" data-caret class="py-2 uppercase" :class="menu === 'tours' && 'is-open'" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
                     <button type="button" class="{{ $chevron }}" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the services menu" @click="menu = menu === 'tours' ? null : 'tours'"><x-icon name="chevron-down" class="w-3 h-3"/></button>
                 </span>
                 <div id="mega-tours" x-show="menu === 'tours'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
@@ -93,7 +96,7 @@
             {{-- BY CITIES --}}
             <div @mouseenter="hover('destinations')" @mouseleave="menu === 'destinations' && (menu = null)">
                 <span class="inline-flex items-center">
-                    <a href="{{ route('destinations.index') }}" class="py-2 uppercase" :class="menu === 'destinations' && 'is-open'" @if(request()->routeIs('destinations.*')) aria-current="page" @endif>By Cities</a>
+                    <a data-caret href="{{ route('destinations.index') }}" class="py-2 uppercase" :class="menu === 'destinations' && 'is-open'" @if(request()->routeIs('destinations.*')) aria-current="page" @endif>By Cities</a>
                     <button type="button" class="{{ $chevron }}" :aria-expanded="menu === 'destinations'" aria-controls="mega-destinations" aria-label="Show the cities menu" @click="menu = menu === 'destinations' ? null : 'destinations'"><x-icon name="chevron-down" class="w-3 h-3"/></button>
                 </span>
                 <div id="mega-destinations" x-show="menu === 'destinations'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
@@ -132,7 +135,7 @@
             {{-- TRAVELER TYPES --}}
             <div @mouseenter="hover('styles')" @mouseleave="menu === 'styles' && (menu = null)">
                 <span class="inline-flex items-center">
-                    <a href="{{ route('travel-styles.index') }}" class="py-2 uppercase" :class="menu === 'styles' && 'is-open'" @if(request()->routeIs('travel-styles.*')) aria-current="page" @endif>Traveler Types</a>
+                    <a data-caret href="{{ route('travel-styles.index') }}" class="py-2 uppercase" :class="menu === 'styles' && 'is-open'" @if(request()->routeIs('travel-styles.*')) aria-current="page" @endif>Traveler Types</a>
                     <button type="button" class="{{ $chevron }}" :aria-expanded="menu === 'styles'" aria-controls="mega-styles" aria-label="Show the traveler types menu" @click="menu = menu === 'styles' ? null : 'styles'"><x-icon name="chevron-down" class="w-3 h-3"/></button>
                 </span>
                 <div id="mega-styles" x-show="menu === 'styles'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
@@ -167,7 +170,7 @@
 
             {{-- ABOUT US --}}
             <div @mouseenter="hover('about')" @mouseleave="menu === 'about' && (menu = null)">
-                <button type="button" class="py-2 uppercase" :class="menu === 'about' && 'is-open'" :aria-expanded="menu === 'about'" aria-controls="mega-about" @click="menu = menu === 'about' ? null : 'about'">About Us</button>
+                <button type="button" data-caret class="py-2 uppercase" @if(request()->routeIs('about', 'team', 'testimonials', 'blog.*')) aria-current="page" @endif :class="menu === 'about' && 'is-open'" :aria-expanded="menu === 'about'" aria-controls="mega-about" @click="menu = menu === 'about' ? null : 'about'">About Us</button>
                 <div id="mega-about" x-show="menu === 'about'" x-cloak x-transition.opacity.duration.200ms class="{{ $panel }}">
                     <div class="mx-auto grid w-[min(1380px,100%-2rem)] grid-cols-4 gap-5 px-0 pb-[60px] pt-[30px] xl:gap-10 xl:px-5">
                         @foreach([['about', 'About Us', 'Choosing the right travel company makes all the difference between an ordinary trip and a lifetime experience.', 'about'],
@@ -262,3 +265,4 @@
         </div>
     </nav>
 </header>
+@if($solid)<div class="site-spacer" aria-hidden="true"></div>@endif
