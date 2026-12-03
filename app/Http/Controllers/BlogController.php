@@ -11,7 +11,7 @@ class BlogController extends Controller
     {
         return view('blog.index', [
             'posts' => Post::published()->paginate(9),
-            'seo' => Seo::make('Germany Travel Guides', 'Travel guides and ideas for planning a Germany trip: fairytale towns, river valleys and island escapes.', [
+            'seo' => Seo::make('Italy Travel Guides', 'Travel guides and ideas for planning a Italy trip: art cities, coastlines and countryside.', [
                 'canonical' => route('blog.index'),
                 'breadcrumbs' => [['name' => 'Home', 'url' => url('/')], ['name' => 'Travel guides', 'url' => route('blog.index')]],
             ]),

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-@include('partials.page-header', ['title' => 'Germany Travel Guides', 'lead' => 'Ideas and tips for planning your trip.', 'crumbs' => [['Home', route('home')], ['Travel guides', null]]])
+@include('partials.page-header', ['title' => 'Italy Travel Guides', 'lead' => 'Ideas and tips for planning your trip.', 'crumbs' => [['Home', route('home')], ['Travel guides', null]]])
 <div class="container-x py-12 sm:py-16">
     @forelse($posts as $post)
         @if($loop->first && $posts->currentPage() === 1)

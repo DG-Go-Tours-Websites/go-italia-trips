@@ -1,4 +1,4 @@
-{{-- HOME HERO (fairytale): a bright, warm storybook look. Real photo of a half-timbered German town in daylight, soft cream light on the left for the
+{{-- HOME HERO (fairytale): a bright, warm storybook look. Real photo of a half-timbered Italian town in daylight, soft cream light on the left for the
      headline, golden sun glow and a few twinkling sparkles; the quiz card stays dark navy so it stands out. The previous dark hero is in hero-dark.blade.php. --}}
 @php
     $fairy = \App\Models\Media::byStem('quedlinburg-lane');
@@ -26,10 +26,10 @@
 
     <div class="container-x grid items-center gap-8 pt-28 pb-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:pt-28 lg:pb-10">
         <div class="text-center lg:text-left">
-            <p class="eyebrow text-brand-red-dark">The Germany Collection</p>
+            <p class="eyebrow text-brand-red-dark">The Italy Collection</p>
             @php
                 // Highlighted words: wrap them in *stars* in Admin > Pages > Home; otherwise the last three words are highlighted.
-                $h1 = trim($page->text('hero_h1', 'Tailor-Made Tours of *Germany\'s Fairytale Towns*'));
+                $h1 = trim($page->text('hero_h1', 'Tailor-Made Tours of *Italy\'s Fairytale Towns*'));
                 if (preg_match('/^(.*?)\*(.+?)\*(.*)$/s', $h1, $m)) {
                     [$h1a, $h1b, $h1c] = [trim($m[1]), trim($m[2]), trim($m[3])];
                 } else {
@@ -48,7 +48,7 @@
                 @endif
                 @if($h1c)<span class="block">{{ $h1c }}</span>@endif
             </h1>
-            <p class="mx-auto mt-5 max-w-xl text-base font-medium text-brand-navy/90 sm:text-lg lg:mx-0 [@media(max-height:820px)]:lg:text-base">{{ $page->text('hero_sub', 'Self drive, chauffeur driven or small-group coach. Explore Quedlinburg, Saxon Switzerland, Cochem, Hiddensee and Gengenbach, planned around you.') }}</p>
+            <p class="mx-auto mt-5 max-w-xl text-base font-medium text-brand-navy/90 sm:text-lg lg:mx-0 [@media(max-height:820px)]:lg:text-base">{{ $page->text('hero_sub', 'Self drive, chauffeur driven or small-group coach. Explore Rome, Venice, Florence, the Amalfi Coast and Sicily, planned around you.') }}</p>
 
             <x-google-rating :light="false" class="mt-6 flex-wrap justify-center lg:justify-start"/>
         </div>
@@ -57,7 +57,7 @@
             <x-hero-quiz :solid="true">
                 {{-- highlights, inside the quiz card --}}
                 <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 border-t border-white/20 pt-4 text-[0.66rem] font-bold uppercase tracking-[0.04em] text-white sm:flex-nowrap sm:text-[0.62rem] lg:flex-wrap xl:flex-nowrap" aria-label="Highlights">
-                    @foreach([['check', 'Free, no-obligation quote'], ['lock', 'Private tours'], ['pin', 'Local Germany experts']] as [$ic, $txt])
+                    @foreach([['check', 'Free, no-obligation quote'], ['lock', 'Private tours'], ['pin', 'Local Italy experts']] as [$ic, $txt])
                         <li class="flex items-center gap-1.5 whitespace-nowrap"><x-icon :name="$ic" class="h-3.5 w-3.5 shrink-0 text-brand-gold"/>{{ $txt }}</li>
                     @endforeach
                 </ul>

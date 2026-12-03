@@ -30,8 +30,8 @@ class PackageController extends Controller
             'page' => Page::byKey('home'), 'testimonials' => Testimonial::active()->get(), 'faqs' => Faq::home()->get(),
             'packages' => $query->get(), 'types' => $types, 'destinations' => $destinations,
             'type' => $type, 'dest' => $dest,
-            'seo' => Seo::make('Germany Tour Packages: Self Drive, Chauffeur and Coach',
-                'Browse Germany tour packages for Quedlinburg, Saxon Switzerland, Cochem, Hiddensee and Gengenbach. Filter by tour type and destination, then request a free quote.',
+            'seo' => Seo::make('Italy Tour Packages: Self Drive, Chauffeur and Coach',
+                'Browse Italy tour packages for Rome, Venice, Florence, the Amalfi Coast and Sicily. Filter by tour type and destination, then request a free quote.',
                 ['canonical' => route('packages.index'), 'noindex' => $filtered,
                     'breadcrumbs' => [['name' => 'Home', 'url' => url('/')], ['name' => 'Packages', 'url' => route('packages.index')]]]),
         ]);

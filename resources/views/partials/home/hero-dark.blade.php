@@ -19,10 +19,10 @@
 
     <div class="container-x my-auto grid items-center gap-8 pt-32 pb-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:pt-32 lg:pb-10 [@media(max-height:820px)]:lg:pt-28 [@media(max-height:820px)]:lg:pb-6">
         <div class="text-center lg:text-left">
-            <p class="eyebrow text-brand-gold">The Germany Collection</p>
+            <p class="eyebrow text-brand-gold">The Italy Collection</p>
             @php
             // Highlighted words: wrap them in *stars* in Admin > Pages > Home; otherwise the last three words are highlighted.
-            $h1 = trim($page->text('hero_h1', 'Tailor-Made Tours of *Germany\'s Fairytale Towns*'));
+            $h1 = trim($page->text('hero_h1', 'Tailor-Made Tours of *Italy\'s Fairytale Towns*'));
             if (preg_match('/^(.*?)\*(.+?)\*(.*)$/s', $h1, $m)) {
                 [$h1a, $h1b, $h1c] = [trim($m[1]), trim($m[2]), trim($m[3])];
             } else {
@@ -41,7 +41,7 @@
                 @endif
                 @if($h1c)<span class="block">{{ $h1c }}</span>@endif
             </h1>
-            <p class="mx-auto lg:mx-0 mt-5 max-w-xl text-base sm:text-lg text-white/90 [@media(max-height:820px)]:lg:text-base">{{ $page->text('hero_sub', 'Self drive, chauffeur driven or small-group coach. Explore Quedlinburg, Saxon Switzerland, Cochem, Hiddensee and Gengenbach, planned around you.') }}</p>
+            <p class="mx-auto lg:mx-0 mt-5 max-w-xl text-base sm:text-lg text-white/90 [@media(max-height:820px)]:lg:text-base">{{ $page->text('hero_sub', 'Self drive, chauffeur driven or small-group coach. Explore Rome, Venice, Florence, the Amalfi Coast and Sicily, planned around you.') }}</p>
 
             <x-google-rating class="mt-6 flex-wrap justify-center lg:justify-start"/>
 
@@ -51,7 +51,7 @@
             <x-hero-quiz>
                 {{-- highlights, inside the quiz card --}}
                 <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 border-t border-white/20 pt-4 text-[0.66rem] font-bold uppercase tracking-[0.04em] text-white sm:flex-nowrap sm:text-[0.62rem] lg:flex-wrap xl:flex-nowrap" aria-label="Highlights">
-                @foreach([['check', 'Free, no-obligation quote'], ['lock', 'Private tours'], ['pin', 'Local Germany experts']] as [$ic, $txt])
+                @foreach([['check', 'Free, no-obligation quote'], ['lock', 'Private tours'], ['pin', 'Local Italy experts']] as [$ic, $txt])
                     <li class="flex items-center gap-1.5 whitespace-nowrap"><x-icon :name="$ic" class="h-3.5 w-3.5 shrink-0 text-brand-gold"/>{{ $txt }}</li>
                 @endforeach
             </ul>

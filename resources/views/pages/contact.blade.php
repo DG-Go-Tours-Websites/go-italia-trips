@@ -11,9 +11,9 @@
 <div class="container-x py-12 sm:py-16">
     <div class="mx-auto max-w-3xl text-center">
         <p class="eyebrow text-brand-red-dark">Get in touch</p>
-        <h2 class="mt-4">We're here to help you explore Germany</h2>
+        <h2 class="mt-4">We're here to help you explore Italy</h2>
         <span class="flag-rule mx-auto" aria-hidden="true"></span>
-        <p class="mt-5 text-base sm:text-lg text-ink-soft">Have a question about a package or need help planning your trip? Our team of Germany travel experts is here to help every step of the way. [PLACEHOLDER: replace this intro]</p>
+        <p class="mt-5 text-base sm:text-lg text-ink-soft">Have a question about a package or need help planning your trip? Our team of Italy travel experts is here to help every step of the way. [PLACEHOLDER: replace this intro]</p>
     </div>
 
     <div class="mt-12 grid gap-10 lg:grid-cols-[24rem_1fr] lg:items-start">

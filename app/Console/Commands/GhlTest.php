@@ -41,7 +41,7 @@ class GhlTest extends Command
                 }
             }
             $result = $client->upsertContact([
-                'firstName' => 'TEST', 'lastName' => 'DO NOT CONTACT (Go Germany Tours connection test)',
+                'firstName' => 'TEST', 'lastName' => 'DO NOT CONTACT (Go Italia Trips connection test)',
                 'email' => 'ghl-connection-test@example.com', 'tags' => ['connection-test'], 'customFields' => $fields,
             ]);
             $id = $result['contact']['id'] ?? null;

@@ -6,10 +6,10 @@
     $navDestinations = \App\Models\Destination::active()->get(['id', 'name', 'slug', 'tagline', 'summary', 'image']);
     $navStyles = \App\Models\TravelStyle::active()->get(['id', 'name', 'slug', 'tagline', 'image']);
     $aboutLinks = [
-        ['about', 'About Us', 'Who we are and how we plan your trip', 'hero-quedlinburg'],
-        ['team', 'Meet Our Team', 'The people behind your journey', 'gengenbach-rathaus'],
-        ['testimonials', 'Testimonials', 'What travelers say about us', 'cochem-mosel'],
-        ['faqs', 'FAQs', 'Answers to common questions', 'saxon-switzerland-bastei'],
+        ['about', 'About Us', 'Who we are and how we plan your trip', 'it-site-story'],
+        ['team', 'Meet Our Team', 'The people behind your journey', 'it-site-florence'],
+        ['testimonials', 'Testimonials', 'What travelers say about us', 'it-site-venice'],
+        ['faqs', 'FAQs', 'Answers to common questions', 'it-site-como'],
     ];
     $aboutMedia = \App\Models\Media::query()->where(function ($q) use ($aboutLinks) {
         foreach ($aboutLinks as $l) { $q->orWhere('path', 'like', 'media/'.$l[3].'-%'); }
@@ -43,7 +43,7 @@
             <div @mouseenter="hover('tours')" @mouseleave="menu === 'tours' && (menu = null)">
                 {{-- "Tours" is a link to the Packages page; hovering (or the arrow button, for keyboard and touch) opens the mega menu --}}
                 <span class="inline-flex items-center rounded-lg uppercase hover:bg-current/10">
-                    <a href="{{ route('packages.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3 xl:pr-1" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Tours</a>
+                    <a href="{{ route('packages.index') }}" class="py-2 pl-2 pr-0.5 xl:pl-3 xl:pr-1" @if(request()->routeIs('packages.*', 'tours.*')) aria-current="page" @endif>Services</a>
                     <button type="button" class="py-2 pl-0.5 pr-2 xl:pl-1 xl:pr-3" :aria-expanded="menu === 'tours'" aria-controls="mega-tours" aria-label="Show the tours menu"
                             @click="menu = menu === 'tours' ? null : 'tours'">
                         <span class="inline-flex transition" :class="menu === 'tours' && 'rotate-180'"><x-icon name="chevron-down" class="w-4 h-4"/></span>
@@ -88,8 +88,8 @@
             </div>
 
             {{-- DESTINATIONS and TRAVEL STYLES: full-width mega menus with an image card per item (like goeurotours.com) --}}
-            @foreach([['destinations', 'Destinations', route('destinations.index'), 'destinations.*', $navDestinations, 'destinations.show', 'All destinations', 'Not sure where to start? Tell us what you love and we will suggest a region.'],
-                      ['styles', 'Travel Styles', route('travel-styles.index'), 'travel-styles.*', $navStyles, 'travel-styles.show', 'All travel styles', 'Every style works with self drive, a private driver or a small-group coach.']]
+            @foreach([['destinations', 'By Cities', route('destinations.index'), 'destinations.*', $navDestinations, 'destinations.show', 'View More Cities', 'Not sure where to start? Tell us what you love and we will suggest a city.'],
+                      ['styles', 'Traveler Types', route('travel-styles.index'), 'travel-styles.*', $navStyles, 'travel-styles.show', 'Explore Traveler Types', 'Every style works with self drive, a private driver or a small-group coach.']]
                      as [$key, $label, $allUrl, $routePattern, $items, $itemRoute, $allLabel, $promo])
                 @continue($items->isEmpty())
                 <div @mouseenter="hover('{{ $key }}')" @mouseleave="menu === '{{ $key }}' && (menu = null)">
@@ -158,7 +158,7 @@
                 </div>
             </div>
 
-            <a href="{{ route('contact') }}" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10">Contact</a>
+            <a href="{{ route('contact') }}" class="px-2 py-2 xl:px-3 rounded-lg hover:bg-current/10">Contact Us</a>
             <button type="button" class="btn btn-primary btn-sm ml-1 xl:ml-2" @click="$store.modal.show()">Free Quote</button>
         </nav>
 
@@ -196,7 +196,7 @@
             </div>
 
             {{-- DESTINATIONS and TRAVEL STYLES --}}
-            @foreach([['m-destinations', 'Destinations', $navDestinations, 'destinations.show', route('destinations.index'), 'All destinations'], ['m-styles', 'Travel Styles', $navStyles, 'travel-styles.show', route('travel-styles.index'), 'All travel styles']] as [$mid, $label, $items, $itemRoute, $allUrl, $allLabel])
+            @foreach([['m-destinations', 'Destinations', $navDestinations, 'destinations.show', route('destinations.index'), 'View More Cities'], ['m-styles', 'Travel Styles', $navStyles, 'travel-styles.show', route('travel-styles.index'), 'Explore Traveler Types']] as [$mid, $label, $items, $itemRoute, $allUrl, $allLabel])
                 @continue($items->isEmpty())
                 <div class="border-b border-brand-custard">
                     <button type="button" class="flex w-full items-center justify-between py-3.5 text-sm uppercase tracking-wider" :aria-expanded="sec === '{{ $mid }}'" aria-controls="{{ $mid }}" @click="sec = sec === '{{ $mid }}' ? null : '{{ $mid }}'">
@@ -232,7 +232,7 @@
                 </div>
             </div>
 
-            <a class="block border-b border-brand-custard py-3.5 text-sm uppercase tracking-wider" href="{{ route('contact') }}">Contact</a>
+            <a class="block border-b border-brand-custard py-3.5 text-sm uppercase tracking-wider" href="{{ route('contact') }}">Contact Us</a>
             <button type="button" class="btn btn-primary mt-4 w-full" @click="mobile = false; $store.modal.show()">Get a Free Quote</button>
         </div>
     </nav>

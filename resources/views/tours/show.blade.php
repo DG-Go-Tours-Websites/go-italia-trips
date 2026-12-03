@@ -15,7 +15,7 @@
                     <li><span aria-current="page">{{ $type->name }}</span></li>
                 </ol>
             </nav>
-            <h1 class="max-w-3xl text-4xl sm:text-5xl">{{ $base }} Tours of Germany</h1>
+            <h1 class="max-w-3xl text-4xl sm:text-5xl">{{ $base }} Tours of Italy</h1>
             @if($type->summary)<p class="mt-4 max-w-xl text-lg text-white/90">{{ $type->summary }}</p>@endif
             <ul class="mt-6 max-w-xl space-y-3 border-t border-white/25 pt-5" aria-label="Why book with us">
                 @foreach([['check', 'Free, no-obligation quote'], ['shield', 'Self drive, chauffeur or coach'], ['adjust', 'Itineraries built around you']] as [$ic, $txt])

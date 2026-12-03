@@ -12,10 +12,10 @@ class QuizSeeder extends Seeder
     public function run(): void
     {
         $steps = [
-            ['destination', 'Would you like to visit Quedlinburg or Cochem?', 'tiles', [['Quedlinburg', '🏘️'], ['Cochem', '🏰']]],
+            ['destination', 'Would you like to visit Rome or Venice?', 'tiles', [['Rome', '🏘️'], ['Venice', '🏰']]],
             ['time_of_year', 'What time of year do you want to travel?', 'tiles', [['Spring', '🌸'], ['Summer', '☀️'], ['Autumn', '🍂'], ['Winter', '❄️']]],
-            ['travel_style', 'What is your favourite way to see a new country?', 'tiles', [
-                ['By coach with other travellers', '🚌'], ['Driving yourself', '🚗'], ['With a tour guide driving', '🧭'], ["Don't know", '❓']]],
+            ['travel_style', 'What is your favorite way to see a new country?', 'tiles', [
+                ['By coach with other travelers', '🚌'], ['Driving yourself', '🚗'], ['With a tour guide driving', '🧭'], ["Don't know", '❓']]],
             ['group_size', 'How many people are in your group?', 'dropdown', array_map(fn ($n) => [(string) $n, null], [1, 2, 3, 4, 5, 6, 7, 8, '9 or more'])],
             ['nights', 'How many nights?', 'dropdown', array_map(fn ($n) => [$n, null], ['3 to 4', '5 to 6', '7 to 8', '9 to 10', '11 to 14', '15 or more'])],
             ['flights_booked', 'Have you booked flights?', 'tiles', [['Yes', '✈️'], ['No', '🛫']]],

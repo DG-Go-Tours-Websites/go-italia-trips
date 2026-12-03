@@ -10,7 +10,7 @@ class Countries
         return [
             'US' => ['United States', '+1'], 'CA' => ['Canada', '+1'], 'GB' => ['United Kingdom', '+44'],
             'IE' => ['Ireland', '+353'], 'AU' => ['Australia', '+61'], 'NZ' => ['New Zealand', '+64'],
-            'DE' => ['Germany', '+49'], 'AT' => ['Austria', '+43'], 'CH' => ['Switzerland', '+41'],
+            'DE' => ['Italy', '+49'], 'AT' => ['Austria', '+43'], 'CH' => ['Switzerland', '+41'],
             'FR' => ['France', '+33'], 'ES' => ['Spain', '+34'], 'IT' => ['Italy', '+39'], 'PT' => ['Portugal', '+351'],
             'NL' => ['Netherlands', '+31'], 'BE' => ['Belgium', '+32'], 'LU' => ['Luxembourg', '+352'],
             'DK' => ['Denmark', '+45'], 'SE' => ['Sweden', '+46'], 'NO' => ['Norway', '+47'], 'FI' => ['Finland', '+358'],

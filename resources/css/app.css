@@ -186,3 +186,13 @@
 /* Home page sections (not the hero): 90px top/bottom, 60px left/right from tablet width up (unlayered so it wins over py-* utilities) */
 @media (min-width: 40rem) { .home-sec, .home-secs > section { padding: 90px 60px; } }
 @media (min-width: 40rem) { .home-sec.home-sec-flush { padding-inline: 0; } }
+
+/* Home hero quiz as on goitaliatrips.com: white card with a thick red frame (unlayered so it beats the component's utilities) */
+.quiz-light #quote { background: #fff; border: 6px solid var(--color-brand-red); border-radius: 4px; color: #222; backdrop-filter: none; }
+.quiz-light #quote #quiz-title, .quiz-light #quote #quiz-title ~ p { display: none; }
+.quiz-light #quote .text-white, .quiz-light #quote [class*='text-white/'], .quiz-light #quote .text-brand-gold { color: #222; }
+.quiz-light #quote .btn { color: #fff; }
+.quiz-light #quote, .quiz-light #quote [x-ref], .quiz-light #quote > div { min-height: 0 !important; }
+.quiz-light #quote [role='progressbar'] { background: #eee; }
+.quiz-light #quote .bg-white\/10 { background: #fff; border-color: #d8d8d8; }
+@media (min-width: 40rem) { .quiz-light #quote .grid-cols-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

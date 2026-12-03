@@ -4,8 +4,8 @@
 @section('content')
 @include('partials.collection-hero', [
     'heroImage' => $styles->first()?->image, 'eyebrow' => 'Travel your way',
-    'title' => 'Travel styles for Germany',
-    'lead' => 'Slow or active, scenic or full of culture, with a glass of Riesling or a private driver. Pick a style to see the trips that fit it.',
+    'title' => 'Travel styles for Italy',
+    'lead' => 'Romantic, family, foodie or solo: choose the trip that fits you. Pick a style to see the trips that fit it.',
     'crumbs' => [['Home', route('home')], ['Travel styles', null]],
 ])
 
@@ -20,5 +20,5 @@
     </div>
 </section>
 
-@include('partials.ready-band', ['eyebrow' => 'Your Germany trip', 'before' => 'Not sure which', 'emphasis' => 'style suits you?', 'subject' => 'a Germany trip'])
+@include('partials.ready-band', ['eyebrow' => 'Your Italy trip', 'before' => 'Not sure which', 'emphasis' => 'style suits you?', 'subject' => 'a Italy trip'])
 @endsection

@@ -17,8 +17,8 @@ class TravelStyleController extends Controller
 
         return view('travel-styles.index', $this->shared() + [
             'styles' => $styles,
-            'seo' => Seo::make('Germany Travel Styles: Find the Trip That Suits You',
-                'Slow, scenic, luxury, food and wine, cultural or active: choose how you like to travel and see Germany tours planned around it.', [
+            'seo' => Seo::make('Italy Travel Styles: Find the Trip That Suits You',
+                'Couples, families, first-timers, food lovers, honeymooners or solo: choose your traveler type and see Italy tours planned around it.', [
                     'image' => $styles->first()?->image,
                     'breadcrumbs' => [['name' => 'Home', 'url' => url('/')], ['name' => 'Travel styles', 'url' => route('travel-styles.index')]],
                 ]),
@@ -33,7 +33,7 @@ class TravelStyleController extends Controller
         return view('travel-styles.show', $this->shared() + [
             'style' => $style, 'packages' => $packages,
             'others' => TravelStyle::active()->where('id', '!=', $style->id)->withCount(['packages' => fn ($q) => $q->published()])->get(),
-            'seo' => Seo::make($style->seo_title ?: "{$style->name} Tours of Germany", $style->meta_description ?: $style->summary, [
+            'seo' => Seo::make($style->seo_title ?: "{$style->name} Tours of Italy", $style->meta_description ?: $style->summary, [
                 'image' => $style->image,
                 'breadcrumbs' => [['name' => 'Home', 'url' => url('/')], ['name' => 'Travel styles', 'url' => route('travel-styles.index')], ['name' => $style->name, 'url' => route('travel-styles.show', $style->slug)]],
             ]),

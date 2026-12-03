@@ -1,20 +1,18 @@
 {{-- 6. OUR DIFFERENCE (dark, split layout) --}}
 <section class="relative isolate overflow-hidden py-16 sm:py-24 bg-brand-navy text-white" aria-labelledby="why-title">
     {{-- faint backdrop on smaller screens; a full map column on wide ones --}}
-    <x-germany-map class="pointer-events-none absolute -z-10 top-1/2 h-[110%] w-auto -translate-y-1/2 opacity-25 -right-16 hidden sm:block xl:hidden"/>
     <div class="container-x relative grid gap-14 lg:grid-cols-[0.8fr_1.2fr] xl:grid-cols-[0.8fr_0.7fr_1.3fr] xl:gap-10">
         <div>
             <p class="eyebrow text-brand-gold">Why {{ $site['brand_name'] }}</p>
             <h2 id="why-title" class="mt-4 text-white">{{ $page->text('why_title', 'Why travelers choose us') }}</h2>
             <span class="flag-rule" aria-hidden="true"></span>
-            <p class="mt-5 text-base sm:text-lg text-white/85">{{ $page->text('why_intro', 'Germany is easier to enjoy when the planning is done for you.') }}</p>
+            <p class="mt-5 text-base sm:text-lg text-white/85">{{ $page->text('why_intro', 'Italy is easier to enjoy when the planning is done for you.') }}</p>
             <button type="button" class="btn btn-primary mt-8" @click="$store.modal.show()">Start planning</button>
         </div>
-        <div class="hidden xl:flex items-center justify-center" aria-hidden="true"><x-germany-map class="h-[28rem] w-auto"/></div>
         <ul data-carousel="sm" data-carousel-light class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-10 sm:gap-y-8 sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden">
             @foreach([
                 ['adjust', 'Choose how you travel', 'Drive yourself, relax with a private driver, or join a small-group coach tour.'],
-                ['pin', 'Beyond the usual stops', 'Quedlinburg, Saxon Switzerland, Cochem, Hiddensee and Gengenbach: towns and landscapes many itineraries skip.'],
+                ['pin', 'Beyond the usual stops', 'Rome, Venice, Florence, the Amalfi Coast, Sicily, Sardinia, Puglia and the places in between.'],
                 ['check', 'Built around you', 'Tell us your dates, group size and budget and we shape the trip to fit.'],
                 ['chat', 'A real person replies', 'Send your details and a member of the team follows up with your quote.'],
             ] as [$ic, $t, $d])

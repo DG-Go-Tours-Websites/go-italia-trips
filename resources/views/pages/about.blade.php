@@ -11,7 +11,7 @@
             @endif
             <div class="{{ $aboutImg ? '' : 'lg:col-span-2 max-w-3xl' }}">
                 <p class="eyebrow text-brand-red-dark">About {{ $site['brand_name'] }}</p>
-                <h2 id="about-title" class="mt-4">Germany vacations planned around you</h2>
+                <h2 id="about-title" class="mt-4">Italy vacations planned around you</h2>
                 <span class="flag-rule" aria-hidden="true"></span>
                 <div class="prose-ggt mt-5 text-base sm:text-lg">{!! $content !!}</div>
                 <p class="mt-8"><x-button @click="$store.modal.show()">Get a Free Quote</x-button></p>

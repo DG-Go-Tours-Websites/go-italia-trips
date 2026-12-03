@@ -12,15 +12,8 @@ class DatabaseSeeder extends Seeder
         $this->seedAdmin();
         $this->call([
             PagesSeeder::class,
-            CatalogSeeder::class,
             QuizSeeder::class,
-            ContentSeeder::class,
-            TourTypeFaqSeeder::class,
-            ImageSeeder::class,
-            TravelStyleSeeder::class,
-            FiveToursPerDestinationSeeder::class,
-            PackageContentSeeder::class,
-            MoreBlogPostsSeeder::class,
+            ItalySeeder::class,
         ]);
     }
 

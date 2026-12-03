@@ -3,9 +3,9 @@
 {{-- Destinations overview, laid out like gobelgiumtrips.com/destinations: quiz hero, then one card per destination (photo, tour count, name, Explore link). --}}
 @section('content')
 @include('partials.collection-hero', [
-    'heroImage' => $destinations->first()?->image, 'eyebrow' => 'Discover Germany',
+    'heroImage' => $destinations->first()?->image, 'eyebrow' => 'Discover Italy',
     'title' => 'Destinations worth slowing down for',
-    'lead' => $destinations->count().' places to build a Germany trip around. Pick one and we will show you the tours that go there.',
+    'lead' => $destinations->count().' places to build a Italy trip around. Pick one and we will show you the tours that go there.',
     'crumbs' => [['Home', route('home')], ['Destinations', null]],
 ])
 

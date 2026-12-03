@@ -12,7 +12,7 @@
 
     <div class="container-x max-w-4xl py-24 sm:py-32 transition duration-1000 ease-out [text-shadow:0_2px_28px_rgb(0_20_30/0.75)]"
          :class="shown ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'">
-        <p class="eyebrow centered text-brand-gold">Germany, your way</p>
+        <p class="eyebrow centered text-brand-gold">Italy, your way</p>
         <h2 id="banner-title" class="mt-4 text-white">From Alpine peaks to
             <em class="block italic font-medium text-brand-gold">fairytale towns.</em></h2>
         <span class="flag-rule centered" aria-hidden="true"></span>

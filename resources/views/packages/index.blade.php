@@ -14,7 +14,7 @@
                     <li><span aria-current="page">Packages</span></li>
                 </ol>
             </nav>
-            <h1 class="max-w-3xl text-4xl sm:text-5xl">Germany Tour Packages</h1>
+            <h1 class="max-w-3xl text-4xl sm:text-5xl">Italy Tour Packages</h1>
             <p class="mt-4 max-w-xl text-lg text-white/90">Self drive, chauffeur driven and coach tours. Filter by tour type or destination, then ask for a quote.</p>
             <ul class="mt-6 max-w-xl space-y-3 border-t border-white/25 pt-5" aria-label="Why book with us">
                 @foreach([['check', 'Free, no-obligation quote'], ['shield', 'Self drive, chauffeur or coach'], ['adjust', 'Itineraries built around you']] as [$ic, $txt])

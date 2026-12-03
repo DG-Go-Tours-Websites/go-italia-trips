@@ -1,11 +1,11 @@
 @extends('layouts.app')
 
-{{-- One travel style, laid out like gobelgiumtrips.com/travel-styles/{style}: quiz hero, "Germany for X" text + what to expect,
+{{-- One travel style, laid out like gobelgiumtrips.com/travel-styles/{style}: quiz hero, "Italy for X" text + what to expect,
      the trips in this style, other styles, and a "Ready for X?" closing band. --}}
 @section('content')
 @include('partials.collection-hero', [
     'heroImage' => $style->image, 'eyebrow' => $style->tagline ?: $style->name.' travel',
-    'title' => $style->name.' Tours of Germany', 'lead' => $style->summary,
+    'title' => $style->name.' Tours of Italy', 'lead' => $style->summary,
     'crumbs' => [['Home', route('home')], ['Travel styles', route('travel-styles.index')], [$style->name, null]],
 ])
 @php $points = $style->points(); @endphp
@@ -14,7 +14,7 @@
 <section class="bg-white py-16 sm:py-24" aria-labelledby="about-style">
     <div class="container-x max-w-3xl text-center">
         <p class="eyebrow centered text-brand-red-dark">{{ $style->name }} travel</p>
-        <h2 id="about-style" class="mt-4">Germany for <em class="font-medium italic text-brand-red">{{ strtolower($style->name) }}</em> travelers</h2>
+        <h2 id="about-style" class="mt-4">Italy for <em class="font-medium italic text-brand-red">{{ strtolower($style->name) }}</em> travelers</h2>
         <span class="flag-rule centered" aria-hidden="true"></span>
         @if($style->description)<div class="prose-ggt mx-auto mt-6 text-left sm:text-center">{!! $style->description !!}</div>
         @elseif($style->summary)<p class="mt-6 text-lg text-ink-soft">{{ $style->summary }}</p>@endif
@@ -51,7 +51,7 @@
 @if($others->isNotEmpty())
 <section class="bg-white py-16 sm:py-24" aria-labelledby="style-more">
     <div class="container-x">
-        <h2 id="style-more">Other ways to see <em class="font-medium italic text-brand-red">Germany</em></h2>
+        <h2 id="style-more">Other ways to see <em class="font-medium italic text-brand-red">Italy</em></h2>
         <span class="flag-rule" aria-hidden="true"></span>
         <div class="mt-10">@include('partials.collection-tiles', ['items' => $others, 'itemRoute' => 'travel-styles.show'])</div>
     </div>
