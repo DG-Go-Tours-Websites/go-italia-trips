@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-@include('partials.page-header', ['title' => $page->title, 'crumbs' => [['Home', route('home')], [$page->title, null]]])
+@include('partials.page-header', ['quiz' => true, 'title' => $page->title, 'crumbs' => [['Home', route('home')], [$page->title, null]]])
 @if(request()->routeIs('about'))
     @php $aboutImg = \App\Models\Destination::active()->get()->first(fn ($d) => $d->image)?->image ?? \App\Models\TourType::active()->get()->first(fn ($t) => $t->image)?->image; @endphp
     <section class="py-14 sm:py-20" aria-labelledby="about-title">

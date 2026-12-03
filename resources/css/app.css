@@ -196,3 +196,7 @@
 .quiz-light #quote [role='progressbar'] { background: #eee; }
 .quiz-light #quote .bg-white\/10 { background: #fff; border-color: #d8d8d8; }
 @media (min-width: 40rem) { .quiz-light #quote .grid-cols-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* goitaliatrips.com has no flag rule under headings and no ruled eyebrow labels */
+.flag-rule { display: none; }
+.eyebrow::before, .eyebrow.centered::after { display: none; }

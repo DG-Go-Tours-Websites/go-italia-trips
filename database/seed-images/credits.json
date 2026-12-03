@@ -1,312 +1,834 @@
 [
-    {
-        "slug": "hero-quedlinburg",
-        "type": "ai",
-        "title": "Quedlinburg old town below the Schlossberg (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "quedlinburg-lane",
-        "type": "ai",
-        "title": "Cobbled lane in Quedlinburg below the castle hill (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "saxon-switzerland-bastei",
-        "type": "ai",
-        "title": "Bastei rocks, Saxon Switzerland (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "cochem-mosel",
-        "type": "ai",
-        "title": "Cochem and its castle on the Mosel (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "mosel-vineyard",
-        "type": "ai",
-        "title": "Mosel vineyards and river bend (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hiddensee-lighthouse",
-        "type": "ai",
-        "title": "Dornbusch lighthouse, Hiddensee (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hiddensee-beach",
-        "type": "ai",
-        "title": "Fishing boat on the beach, Hiddensee (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "gengenbach-rathaus",
-        "type": "ai",
-        "title": "Gengenbach town hall and market square (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "neuschwanstein-castle",
-        "type": "ai",
-        "title": "Neuschwanstein Castle in Bavaria (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "bacharach-rhine",
-        "type": "ai",
-        "title": "Bacharach on the Rhine (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "allgau-alps",
-        "title": "Allgäu alps autumn 2017-10-13.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Allg%C3%A4u_alps_autumn_2017-10-13.jpg",
-        "artist": "Tommy Rau",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
-    {
-        "slug": "selfdrive-road",
-        "type": "ai",
-        "title": "Self drive road trip through the Mosel valley (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "chauffeur-private-driver",
-        "type": "ai",
-        "title": "Chauffeur and black sedan on a town square (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "coach-tour-cochem",
-        "type": "ai",
-        "title": "Coach tour group on the Mosel riverside in Cochem (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "couple-rhine-vineyard",
-        "type": "ai",
-        "title": "Couple on a vineyard path above the Rhine (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "family-old-town",
-        "type": "ai",
-        "title": "Family strolling through a half-timbered German old town (illustration)",
-        "tool": "Higgsfield (Nano Banana 2)"
-    },
-    {
-        "slug": "medieval-castle-path",
-        "type": "ai",
-        "title": "Medieval hilltop castle at sunset (illustration)",
-        "tool": "Higgsfield (Nano Banana 2)"
-    },
-    {
-        "slug": "anniversary-dinner-terrace",
-        "type": "ai",
-        "title": "Celebration dinner on a terrace below a castle (illustration)",
-        "tool": "Higgsfield (Nano Banana 2)"
-    },
-    {
-        "slug": "neuschwanstein-autumn",
-        "type": "ai",
-        "title": "Neuschwanstein Castle in golden autumn light (illustration)",
-        "tool": "Google Gemini"
-    },
-    {
-        "slug": "bavaria-village",
-        "type": "ai",
-        "title": "Bavarian Alpine village in spring sunshine (illustration)",
-        "tool": "Google Gemini"
-    },
-    {
-        "slug": "koenigssee",
-        "type": "ai",
-        "title": "Königssee and St. Bartholomä in summer sunshine (illustration)",
-        "tool": "Google Gemini"
-    },
-    {
-        "slug": "bacharach-view",
-        "title": "Bacharach am Rhein - Flickr - abbilder.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Bacharach_am_Rhein_-_Flickr_-_abbilder.jpg",
-        "artist": "abbilder",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-        "slug": "koenigssee-hero",
-        "type": "ai",
-        "title": "Königssee and St. Bartholomä, home hero photo (illustration)",
-        "tool": "Google Gemini"
-    },
-    {
-        "slug": "hl-quedlinburg-market",
-        "type": "ai",
-        "title": "Market square of Quedlinburg with the ivy-covered Renaissance town hall and half-timbered houses (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-wernigerode-castle",
-        "type": "ai",
-        "title": "Wernigerode Castle on a wooded hill above the town in autumn (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-brocken-railway",
-        "type": "ai",
-        "title": "Narrow-gauge Harz steam train climbing through spruce forest towards the Brocken (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-bode-gorge",
-        "type": "ai",
-        "title": "Riverside hiking path through the granite Bode gorge near Thale (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-goslar",
-        "type": "ai",
-        "title": "Market square of Goslar with slate-roofed half-timbered houses and a fountain (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-harz-trail",
-        "type": "ai",
-        "title": "Hiking trail with a wooden signpost through mossy spruce forest in the Harz (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-koenigstein",
-        "type": "ai",
-        "title": "Königstein Fortress on its sandstone plateau above a bend of the Elbe (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-dresden",
-        "type": "ai",
-        "title": "Dresden skyline with the Frauenkirche dome lit up over the Elbe at blue hour (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-meissen",
-        "type": "ai",
-        "title": "Albrechtsburg castle and Meissen cathedral above the Elbe at sunset (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-schrammsteine",
-        "type": "ai",
-        "title": "Sandstone rock towers rising from forest at the Schrammsteine in Saxon Switzerland (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-elbe-steamer",
-        "type": "ai",
-        "title": "Historic paddle steamer cruising the Elbe below sandstone cliffs (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-burg-eltz",
-        "type": "ai",
-        "title": "Burg Eltz castle with its turrets in a forested valley in autumn (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-beilstein",
-        "type": "ai",
-        "title": "Wine village of Beilstein on the Mosel below a castle ruin and vineyards (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-bernkastel",
-        "type": "ai",
-        "title": "Half-timbered market square of Bernkastel-Kues with a fountain and cafe tables (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-wine-cellar",
-        "type": "ai",
-        "title": "Riesling tasting by candlelight on an oak barrel in a vaulted Mosel wine cellar (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-rhine-loreley",
-        "type": "ai",
-        "title": "The Rhine bending past the Loreley rock, vineyards and a hilltop castle (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-trier",
-        "type": "ai",
-        "title": "The Roman Porta Nigra city gate in Trier with cafes in front (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-hiddensee-cycling",
-        "type": "ai",
-        "title": "Two cyclists on a sandy path through dunes and heather on Hiddensee, lighthouse in the distance (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-ruegen-cliffs",
-        "type": "ai",
-        "title": "White chalk cliffs of Rügen above the turquoise Baltic Sea framed by beech trees (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-stralsund",
-        "type": "ai",
-        "title": "Red-brick Gothic gables and a sailing ship in the harbour of Stralsund at sunset (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-binz",
-        "type": "ai",
-        "title": "Seaside promenade of Binz with white resort villas and the pier (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-beach-chairs",
-        "type": "ai",
-        "title": "Striped wicker beach chairs on a sandy Baltic Sea beach (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-triberg",
-        "type": "ai",
-        "title": "Triberg waterfalls cascading over mossy rocks in a Black Forest fir forest (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-titisee",
-        "type": "ai",
-        "title": "Rowing boats at a wooden jetty on Lake Titisee in the Black Forest (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-freiburg",
-        "type": "ai",
-        "title": "Freiburg minster above the market on the cathedral square (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-baden-baden",
-        "type": "ai",
-        "title": "The Kurhaus of Baden-Baden with its columns and flower gardens (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-schiltach",
-        "type": "ai",
-        "title": "Half-timbered houses on the sloping market square of Schiltach (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    },
-    {
-        "slug": "hl-black-forest-cake",
-        "type": "ai",
-        "title": "A slice of Black Forest cherry cake with coffee in a Black Forest cafe (illustration)",
-        "tool": "Higgsfield (GPT Image 2.6)"
-    }
+  {
+    "slug": "it-city-rome",
+    "title": "Rome, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-6ad7509a562b6.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-venice",
+    "title": "Venice, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-6ad7509c955e4.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-florence",
+    "title": "Florence, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6ad750931cc95.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-milan",
+    "title": "Milan, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/milan-6ad750969c6c4.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-naples",
+    "title": "Naples, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/naples-6ad75096bf0cd.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-verona",
+    "title": "Verona, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/verona-6ad7509ca1009.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-agrigento",
+    "title": "Agrigento, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/agrigento-6ad7508f19820.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-alghero",
+    "title": "Alghero, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/alghero-6ad7508f17190.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-asti",
+    "title": "Asti, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/asti-6ad750901e004.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-bari",
+    "title": "Bari, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/bari-6ad7509029e10.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-bologna",
+    "title": "Bologna, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/bologna-6ad7509116f84.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-brindisi",
+    "title": "Brindisi, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/brindisi-6ad7509117ca3.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-cagliari",
+    "title": "Cagliari, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/cagliari-6ad7509224631.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-caserta",
+    "title": "Caserta, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/caserta-6ad7509228a3c.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-ferrara",
+    "title": "Ferrara, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/ferrara-6ad7509310461.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-genoa",
+    "title": "Genoa, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/genoa-6ad75093eaefa.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-la-spezia",
+    "title": "La Spezia, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/la-spezia-6ad750941615d.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-lecce",
+    "title": "Lecce, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/lecce-6ad75094ce575.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-lucca",
+    "title": "Lucca, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/lucca-6ad75094ecda6.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-marsala",
+    "title": "Marsala, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/marsala-6ad75095b80ba.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-matera",
+    "title": "Matera, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/matera-6ad75095d545e.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-olbia",
+    "title": "Olbia, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/olbia-6ad750977b6cb.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-padova",
+    "title": "Padova, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/padova-6ad750979ba9f.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-palermo",
+    "title": "Palermo, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/palermo-6ad750986dd1b.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-parma",
+    "title": "Parma, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/parma-6ad75098765f8.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-perugia",
+    "title": "Perugia, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/perugia-6ad750995838d.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-pisa",
+    "title": "Pisa, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/pisa-6ad750995c1dd.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-ragusa",
+    "title": "Ragusa, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/ragusa-6ad7509a4fd2b.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-siena",
+    "title": "Siena, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/siena-6ad7509b9b76a.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-city-syracuse",
+    "title": "Syracuse, Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/syracuse-6ad7509b8cbda.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-chauffeured-rome-amalfi-coast",
+    "title": "Chauffeured Rome & Amalfi Coast",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-11.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-chauffeured-rome-amalfi-coast",
+    "title": "Route map: Chauffeured Rome & Amalfi Coast",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-bco535bco535bco5-6ac4c80829e06-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-chauffeured-rome-tuscany-highlights",
+    "title": "Chauffeured Rome & Tuscany Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-21-5.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-chauffeured-rome-tuscany-highlights",
+    "title": "Route map: Chauffeured Rome & Tuscany Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-6jyqia6jyqia6jyq-6ac4cb2f6e87f-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-discover-sardinias-finest",
+    "title": "Discover Sardinia’s Finest",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-3-7.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-discover-sardinias-finest",
+    "title": "Route map: Discover Sardinia’s Finest",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-ct9t9cct9t9cct9t-6ac4bf589462a-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-go-italias-signature-coach-journey-rome-venice-renaissance-tuscany",
+    "title": "Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-21.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-go-italias-signature-coach-journey-rome-venice-renaissance-tuscany",
+    "title": "Route map: Go Italia’s Signature Coach Journey: Rome, Venice & Renaissance Tuscany",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Gemini_Generated_Image_y8104cy8104cy810-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-grand-sicily",
+    "title": "Grand Sicily",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-5.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-grand-sicily",
+    "title": "Route map: Grand Sicily",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-e4ohnee4ohnee4oh-6ac4bfe900952-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-grand-sicily-by-chauffeur",
+    "title": "Grand Sicily by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-7-4.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-grand-sicily-by-chauffeur",
+    "title": "Route map: Grand Sicily by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-339ro9339ro9339r-6ac4cab4ce838-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-italy-in-focus",
+    "title": "Italy in Focus",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-11-19.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-italy-in-focus",
+    "title": "Route map: Italy in Focus",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-24ahnl24ahnl24ah-6ac601759af89-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-italy-in-style-milan-to-venice-by-chauffeur",
+    "title": "Italy in Style: Milan to Venice by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-9.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-italy-in-style-milan-to-venice-by-chauffeur",
+    "title": "Route map: Italy in Style: Milan to Venice by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-b4qq6cb4qq6cb4qq-6ac4c6e739e79-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-italys-historic-cities-lakes-by-chauffeur",
+    "title": "Italy’s Historic Cities & Lakes by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-51-10.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-italys-historic-cities-lakes-by-chauffeur",
+    "title": "Route map: Italy’s Historic Cities & Lakes by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-nfls99nfls99nfls-6ac4c68236ba6-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-la-dolce-vita-drive-rome-capri-the-amalfi-coast",
+    "title": "La Dolce Vita Drive: Rome, Capri & the Amalfi Coast",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-11.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-la-dolce-vita-drive-rome-capri-the-amalfi-coast",
+    "title": "Route map: La Dolce Vita Drive: Rome, Capri & the Amalfi Coast",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-swxetbswxetbswxe-6ac4bcedd5180-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-northern-italy-highlights",
+    "title": "Northern Italy Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-20.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-northern-italy-highlights",
+    "title": "Route map: Northern Italy Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-1souhh1souhh1sou-6ac6010567991-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-puglia-self-drive-holiday",
+    "title": "Puglia Self Drive Holiday",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-4.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-puglia-self-drive-holiday",
+    "title": "Route map: Puglia Self Drive Holiday",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-49bxo549bxo549bx-6ac4bd7ad7915-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-rome-tuscany-highlights",
+    "title": "Rome & Tuscany Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-2-3.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-rome-tuscany-highlights",
+    "title": "Route map: Rome & Tuscany Highlights",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-drbdaedrbdaedrbd-6ac4c04f7dd51-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-sardinias-finest-by-chauffeur",
+    "title": "Sardinia’s Finest by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-6-6.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-sardinias-finest-by-chauffeur",
+    "title": "Route map: Sardinia’s Finest by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-5xulf05xulf05xul-6ac4c90ed3af5-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-sicily-unveiled",
+    "title": "Sicily Unveiled",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-61-16.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-sicily-unveiled",
+    "title": "Route map: Sicily Unveiled",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Gemini_Generated_Image_p4rhe5p4rhe5p4rh-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-definitive-italian-driving-expedition",
+    "title": "The Definitive Italian Driving Expedition",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-61-10.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-definitive-italian-driving-expedition",
+    "title": "Route map: The Definitive Italian Driving Expedition",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/untitled-design-2026-11-09t201535358-6af1b96f37dd7-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-grand-northern-central-italy-driving-journey",
+    "title": "The Grand Northern & Central Italy Driving Journey",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-21-10.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-grand-northern-central-italy-driving-journey",
+    "title": "Route map: The Grand Northern & Central Italy Driving Journey",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Gemini_Generated_Image_ndyvr6ndyvr6ndyv-753x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-grand-puglia-tour-by-chauffeur",
+    "title": "The Grand Puglia Tour by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-4.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-grand-puglia-tour-by-chauffeur",
+    "title": "Route map: The Grand Puglia Tour by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-8p6fz58p6fz58p6f-6ac4c89aad23a-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-italian-art-culture-circuit-milan-to-rome",
+    "title": "The Italian Art & Culture Circuit: Milan to Rome",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-31-9.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-italian-art-culture-circuit-milan-to-rome",
+    "title": "Route map: The Italian Art & Culture Circuit: Milan to Rome",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/untitled-design-2026-11-09t202022084-6af1ba8e32592-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-italian-wine-route-by-chauffeur",
+    "title": "The Italian Wine Route by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-4-14.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-italian-wine-route-by-chauffeur",
+    "title": "Route map: The Italian Wine Route by Chauffeur",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-1gfftl1gfftl1gff-6ac4c76e6fa2b-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-the-italian-wine-route-itinerary",
+    "title": "The Italian Wine Route Itinerary",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-8-9.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-the-italian-wine-route-itinerary",
+    "title": "Route map: The Italian Wine Route Itinerary",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-nw74pdnw74pdnw74-6ac4bc19d896a-764x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-timeless-tuscany-art-vineyards-medieval-hill-towns",
+    "title": "Timeless Tuscany: Art, Vineyards & Medieval Hill Towns",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-51.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-timeless-tuscany-art-vineyards-medieval-hill-towns",
+    "title": "Route map: Timeless Tuscany: Art, Vineyards & Medieval Hill Towns",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-bn0syzbn0syzbn0s-6ac4c0e3cb7c2-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-pkg-tuscany-by-chauffeur-art-vineyards-hill-towns",
+    "title": "Tuscany by Chauffeur: Art, Vineyards & Hill Towns",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-71.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-map-tuscany-by-chauffeur-art-vineyards-hill-towns",
+    "title": "Route map: Tuscany by Chauffeur: Art, Vineyards & Hill Towns",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/gemini-generated-image-g4s9e6g4s9e6g4s9-6ac4cbbc50612-765x1024.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-type-self-drive",
+    "title": "Self-drive car on an Italian coast road",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/self-drive-car.jpg",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-type-coach",
+    "title": "Tour coach on an Italian road",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/04/new-coach2.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-type-chauffeur",
+    "title": "Chauffeur opening a car door in Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Chauffeur-Driven-3.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-philip",
+    "title": "Philip, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/09/philip.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-jack",
+    "title": "Jack, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/09/Jack.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-brooke",
+    "title": "Brooke, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/09/Brooke.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-hero",
+    "title": "Lakeside village in Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Italy-Getaways-Vacation-Packages-Tours.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-venice",
+    "title": "Venice",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Venice-1.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-rome",
+    "title": "Rome",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Rome.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-florence",
+    "title": "Florence",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Florence.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-tuscany",
+    "title": "Tuscany",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Tuscany.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-amalfi",
+    "title": "Amalfi Coast",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/amalfi-coast.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-como",
+    "title": "Lake Como",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Lake-Como.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-site-story",
+    "title": "Travelers in Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/ipoh-2025-09-12t111554008-68c390d3b76fa.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-0",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/day-5-24.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-1",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Venice.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-2",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Italy-Getaways-Vacation-Packages-Tours.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-3",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/colliseum-1.png",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-4",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Self-Drive-3-1024x585.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-5",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Chauffeur-Driven-2-1024x585.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-6",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Coach-Tours-1024x585.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-7",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Rome-1024x576.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-8",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/01/Venice-1-1024x576.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-home-bg-9",
+    "title": "Italy",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2024/11/Florence-1024x576.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-tommy",
+    "title": "Tommy, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/05/untitled-design-6a0ec85ada805.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-adam",
+    "title": "Adam, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/Bearded-Travel-Guide-in-Tuscany.png",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-abbi",
+    "title": "Abbi, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/Go-Italia-Trips-Tuscan-Portrait.webp",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  },
+  {
+    "slug": "it-team-ciara",
+    "title": "Ciara, Go Italia Trips",
+    "page": "https://goitaliatrips.com/wp-content/uploads/2026/10/Tuscan-Countryside-Travel-Guide-Portrait.png",
+    "artist": "Go Italia Trips (goitaliatrips.com)",
+    "license": "Used by permission [CONFIRM]",
+    "license_url": "https://goitaliatrips.com/"
+  }
 ]

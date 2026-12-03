@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-@include('partials.page-header', ['title' => 'Frequently asked questions', 'lead' => 'Quick answers about our tours, quotes and planning.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['FAQs', null]]])
+@include('partials.page-header', ['quiz' => true, 'title' => 'Frequently asked questions', 'lead' => 'Quick answers about our tours, quotes and planning.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['FAQs', null]]])
 
 <section class="py-14 sm:py-20" aria-label="Frequently asked questions">
     <div class="container-x max-w-3xl">

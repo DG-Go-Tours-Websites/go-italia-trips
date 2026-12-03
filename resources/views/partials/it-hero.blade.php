@@ -1,0 +1,28 @@
+{{-- Inner-page hero as on goitaliatrips.com: centred headline over a photo, red highlight box, quiz underneath.
+     Params: $title (page h1), optional $highlight (red box), $lead, $heroImage (media path), $crumbs ([label, url|null]), $quiz (default true). --}}
+@php
+    $heroImage = ($heroImage ?? null) ?: \App\Models\Media::byStem('it-site-venice')?->path;
+    $quiz = $quiz ?? true;
+@endphp
+<section class="relative isolate overflow-hidden bg-brand-navy-dark text-center text-white">
+    @if($heroImage)<x-picture :path="$heroImage" priority sizes="100vw" class="absolute inset-0 -z-20 h-full w-full object-cover"/>@endif
+    <div class="absolute inset-0 -z-10 bg-black/50" aria-hidden="true"></div>
+    <div class="container-x pt-28 pb-12 sm:pt-36 sm:pb-16">
+        @if(!empty($crumbs))
+            <nav aria-label="Breadcrumb" class="mb-4 text-xs text-white/85">
+                <ol class="flex flex-wrap justify-center gap-x-2">
+                    @foreach($crumbs as [$label, $url])
+                        <li>@if($url)<a class="underline underline-offset-2 hover:text-brand-gold" href="{{ $url }}">{{ $label }}</a> <span aria-hidden="true">/</span>@else<span aria-current="page">{{ $label }}</span>@endif</li>
+                    @endforeach
+                </ol>
+            </nav>
+        @endif
+        <h1 class="mx-auto max-w-4xl !font-sans text-3xl !font-black uppercase sm:text-[2.5rem]">{{ $title }}
+            @if(!empty($highlight))<span class="mx-auto mt-3 block w-fit rounded-md bg-brand-red px-4 py-1.5 text-2xl sm:text-3xl">{{ $highlight }}</span>@endif</h1>
+        @if(!empty($lead))<p class="mx-auto mt-4 max-w-2xl text-lg font-semibold">{{ $lead }}</p>@endif
+        @if($quiz)
+            <p class="mx-auto mt-5 max-w-xl font-bold leading-snug">Complete The Survey Below For<br>Exclusive Access To Our Top Package Deals</p>
+            <div class="quiz-light mx-auto mt-4 max-w-2xl text-left"><x-hero-quiz/></div>
+        @endif
+    </div>
+</section>

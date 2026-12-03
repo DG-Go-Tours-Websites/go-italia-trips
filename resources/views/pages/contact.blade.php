@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-@include('partials.page-header', ['title' => $page->title, 'crumbs' => [['Home', route('home')], [$page->title, null]]])
+@include('partials.page-header', ['quiz' => true, 'title' => $page->title, 'crumbs' => [['Home', route('home')], [$page->title, null]]])
 @php
     $tel = preg_replace('/[^+\d]/', '', $site['phone'] ?? '');
     $phoneShown = $tel ? ($site['phone_display'] ?: $site['phone']) : '+00 000 000 0000 [PLACEHOLDER]';
@@ -13,7 +13,7 @@
         <p class="eyebrow text-brand-red-dark">Get in touch</p>
         <h2 class="mt-4">We're here to help you explore Italy</h2>
         <span class="flag-rule mx-auto" aria-hidden="true"></span>
-        <p class="mt-5 text-base sm:text-lg text-ink-soft">Have a question about a package or need help planning your trip? Our team of Italy travel experts is here to help every step of the way. [PLACEHOLDER: replace this intro]</p>
+        <p class="mt-5 text-base sm:text-lg text-ink-soft">Have a question about a package or need help planning your trip? Our team of Italy travel experts is here to help every step of the way.</p>
     </div>
 
     <div class="mt-12 grid gap-10 lg:grid-cols-[24rem_1fr] lg:items-start">
@@ -26,7 +26,7 @@
                     <ul class="text-ink-soft">
                         <li>Monday to Friday: 9:00 AM to 6:00 PM</li>
                         <li>Saturday: 10:00 AM to 4:00 PM</li>
-                        <li>Sunday: Closed (reply by email) [PLACEHOLDER: hours and time zone]</li>
+                        <li>Sunday: Closed (reply by email) (NZT)</li>
                     </ul></div></li>
             </ul>
             @if(!empty($site['facebook_url']) || !empty($site['instagram_url']))
@@ -40,7 +40,7 @@
         <div>
             <div class="card border-4 border-brand-tangerine p-5 sm:p-7">
                 <h3 class="text-2xl">Send us a message</h3>
-                <p class="mt-2 mb-5 text-ink-soft">A travel expert will reply within 24 hours. [PLACEHOLDER: confirm reply time]</p>
+                <p class="mt-2 mb-5 text-ink-soft">A travel expert will reply within 24 hours.</p>
                 @if(trim(strip_tags($content ?? '')) !== '')<div class="prose-ggt mb-5">{!! $content !!}</div>@endif
                 <x-enquiry-form form-id="contact" form-name="contact" :extras="true" submit-label="Send My Enquiry"/>
             </div>

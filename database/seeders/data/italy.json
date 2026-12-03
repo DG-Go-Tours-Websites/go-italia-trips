@@ -3156,19 +3156,19 @@
    "name": "Tommy",
    "role": "Manager",
    "bio": "I’m the Manager at Go Italia Trips, with over 15 years of experience in tourism and creating tailor-made itineraries for clients travelling to Italy from around the world.\n\nI’m passionate about designing personalised journeys that showcase the very best of Italy — from the historic streets of Rome and Florence to the breathtaking beauty of the Amalfi Coast.\n\nWhether it’s discovering hidden gems, experiencing authentic Italian culture, or enjoying incredible food and wine, I love helping travellers experience the true spirit of Italy.",
-   "image": null
+   "image": "it-team-tommy"
   },
   {
    "name": "Adam",
    "role": "Travel Consultant",
    "bio": "I’m Adam, a Travel Consultant at Go Italia Trips. I’m passionate about creating unforgettable journeys through Italy, from iconic cities and stunning coastlines to hidden gems and authentic local experiences. Whether you’re dreaming of a romantic escape, a family holiday, or a tailor-made adventure, I’m here to help bring your perfect Italian getaway to life.",
-   "image": null
+   "image": "it-team-adam"
   },
   {
    "name": "Abbi",
    "role": "Travel Consultant",
    "bio": "I’m Abbi, your Travel Consultant at Go Italia Trips. I’m passionate about Italy’s landscapes and scenic routes, from rolling vineyards to dramatic coastlines. If breathtaking views and beautifully planned journeys are what you’re after, I’ll make sure your trip delivers both.",
-   "image": null
+   "image": "it-team-abbi"
   },
   {
    "name": "Philip",
@@ -3192,7 +3192,7 @@
    "name": "Ciara",
    "role": "Travel Consultant",
    "bio": "I’m Ciara a Travel Consultant with a real passion for helping people plan their perfect trip to Italy. I love getting to know my clients, hearing what they’re excited about, and turning their ideas into an itinerary that feels like it was made just for them.\n\nI help with everything from choosing the best places to visit and finding the right hotels to arranging transfers, trains, and experiences. I’m here to make the planning process easy, exciting, and stress-free, while making sure my clients get the most out of their time in Italy.\n\nFor me, the best part is seeing everything come together and knowing I’ve helped create a trip they’ll remember for years to come.",
-   "image": null
+   "image": "it-team-ciara"
   }
  ],
  "terms": "<h2>Terms &amp; Conditions</h2><h2>Terms and Conditions</h2><p>Welcome to Go Italia Trips . These Terms and Conditions (“Terms”) govern your use of our website, services, and tour packages. By booking a tour or using our services, you agree to be bound by these Terms. Please read them carefully before proceeding.</p><h2>1. Definitions</h2><ul><li>“Company,” “we,” “our,” “us” refers to Go Italia Trips.</li><li>“Customer,” “traveler,” “you,” “your” refers to the person booking or participating in our services.</li><li>“Services” refers to tours, itineraries, accommodations, transportation, activities, and related travel experiences provided by us.</li></ul><h2>2. Booking and Payments</h2><ul><li>A booking is confirmed only after we receive a completed booking form and the required deposit.</li><li>Final payment must be made by the deadline stated in your confirmation invoice. Failure to do so may result in cancellation of your booking.</li><li>Prices are quoted in the currency specified at the time of booking and may be subject to change due to currency fluctuations, government taxes, or supplier cost changes.</li></ul><h2>3. Cancellations and Refunds</h2><h2>Customer Cancellations</h2><p>If you cancel your booking, cancellation fees may apply depending on how far in advance the cancellation is made. Refund eligibility and amounts are governed by the cancellation policy provided at the time of booking.</p><h2>Company Cancellations</h2><p>We reserve the right to cancel or reschedule tours due to unforeseen circumstances, including but not limited to weather conditions, safety concerns, or supplier issues. In such cases, we will offer a full refund or a suitable alternative.</p><ul><li>No refunds are provided for unused services, early departures, or no-shows.</li></ul><h2>4. Travel Insurance</h2><p>We strongly recommend that all travelers purchase comprehensive travel insurance covering trip cancellation, medical expenses, baggage loss, and other unforeseen events. Go Italia Trips is not responsible for costs incurred due to insufficient or lack of insurance.</p><h2>5. Passports, Visas, and Health Requirements</h2><ul><li>Travelers are responsible for ensuring they hold valid passports, visas, and any required health documentation.</li><li>Go Italia Trips is not responsible for denied entry or travel disruptions due to incomplete or incorrect documentation.</li><li>Any general guidance provided does not replace official government requirements.</li></ul><h2>6. Tour Inclusions and Exclusions</h2><h2>Inclusions</h2><p>Accommodation, transportation, activities, and meals as specified in your confirmed itinerary.</p><h2>Exclusions</h2><p>International flights, visa fees, travel insurance, personal expenses, optional activities, and gratuities unless explicitly stated otherwise.</p><h2>7. Changes to Itineraries</h2><ul><li>We reserve the right to adjust itineraries due to operational, safety, or weather-related reasons.</li><li>Reasonable efforts will be made to provide alternatives of equal value.</li><li>No refunds will be issued for itinerary changes beyond our control.</li></ul><h2>8. Traveler Responsibilities</h2><p>By booking with Go Italia Trips, you agree to:</p><ul><li>Provide accurate and complete personal information.</li><li>Comply with local laws, customs, and regulations during your travels.</li><li>Follow the instructions of guides, drivers, and tour leaders.</li><li>Accept responsibility for any damage caused by your actions.</li></ul><h2>9. Health and Fitness</h2><ul><li>Some tours involve physical activity. You are responsible for ensuring you are medically fit to participate.</li><li>Any medical conditions, disabilities, or dietary requirements must be disclosed at the time of booking.</li><li>We reserve the right to refuse participation if a traveler’s condition poses a safety risk.</li></ul><h2>10. Liability Disclaimer</h2><ul><li>Go Italia Trips acts as an agent for hotels, transportation providers, and activity operators. We are not liable for their acts, omissions, or negligence.</li><li>We are not responsible for delays, cancellations, injuries, losses, or events beyond our reasonable control.</li><li>To the fullest extent permitted by law, our liability is limited to the amount paid for the service in question.</li></ul><h2>11. Force Majeure</h2><p>We are not liable for delays, changes, or cancellations caused by events beyond our reasonable control, including but not limited to natural disasters, pandemics, strikes, political unrest, or government actions.</p><h2>12. Intellectual Property</h2><p>All website content, including text, images, graphics, and logos, is the property of Go Italia Trips and may not be copied, reproduced, or distributed without prior written consent.</p><h2>13. Privacy Policy</h2><p>Personal data is collected and processed in accordance with our Privacy Policy . By using our services, you consent to the handling of your information as outlined therein.</p><h2>14. Governing Law</h2><p>These Terms and Conditions are governed by applicable international travel regulations and relevant governing laws. Any disputes shall be subject to the appropriate legal jurisdiction.</p><h2>15. Contact Us</h2><p>If you have any questions regarding these Terms and Conditions, please contact us:</p><p>Go Italia Trips</p><p>Email: info@goitaliatrips.com</p><p>Phone: 180 0686 5645</p>",
@@ -3597,6 +3597,22 @@
   "it-home-bg-9": {
    "alt": "Italy",
    "source": "https://goitaliatrips.com/wp-content/uploads/2024/11/Florence-1024x576.webp"
+  },
+  "it-team-tommy": {
+   "alt": "Tommy, Go Italia Trips",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/05/untitled-design-6a0ec85ada805.webp"
+  },
+  "it-team-adam": {
+   "alt": "Adam, Go Italia Trips",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Bearded-Travel-Guide-in-Tuscany.png"
+  },
+  "it-team-abbi": {
+   "alt": "Abbi, Go Italia Trips",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Go-Italia-Trips-Tuscan-Portrait.webp"
+  },
+  "it-team-ciara": {
+   "alt": "Ciara, Go Italia Trips",
+   "source": "https://goitaliatrips.com/wp-content/uploads/2026/10/Tuscan-Countryside-Travel-Guide-Portrait.png"
   }
  },
  "site": {

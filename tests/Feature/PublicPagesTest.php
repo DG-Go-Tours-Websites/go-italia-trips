@@ -21,8 +21,8 @@ class PublicPagesTest extends TestCase
         $this->seed(\Database\Seeders\TourTypeFaqSeeder::class);
 
         $this->get('/tours/self-drive')->assertOk()
-            ->assertSee('About Self Drive tours')->assertSee('Why travelers choose us')
-            ->assertSee('How it works')->assertSee('How does a self drive tour work?')->assertSee('"@type":"FAQPage"', false)
+            ->assertSee('About Self Drive tours')->assertSee('Why Choose Go Italia Trips?')
+            ->assertSee('Stress-Free Planning')->assertSee('How does a self drive tour work?')->assertSee('"@type":"FAQPage"', false)
             ->assertDontSee('How big are the coach groups?');
         $this->get('/')->assertOk()->assertDontSee('How does a self drive tour work?');
     }

@@ -44,20 +44,7 @@
 </section>
 
 {{-- 2. FOUR PROMISES --}}
-<section class="bg-brand-cream py-14 sm:py-20" aria-label="Why travel with us">
-    <ul class="container-x grid gap-10 text-center sm:grid-cols-2 lg:grid-cols-4">
-        @foreach([['pizza', 'Authentic & Local Experience', 'Handcrafted Italian journeys designed by locals — real places, real food, real Italy.'],
-            ['car', 'Flexibility, Freedom & Best Value', 'Italy your way: flexible, expertly curated trips that deliver exceptional value without unnecessary extras.'],
-            ['glass', 'Food, Culture & Immersion', 'More than sightseeing — taste, drive, and live Italy through immersive local experiences.'],
-            ['clock', 'Stress-Free Planning', 'Every detail planned for you, from routes to stays, so you can simply enjoy Italy at its finest.']] as [$ic, $t, $d])
-            <li>
-                <span class="mx-auto grid size-24 place-items-center rounded-full bg-brand-red text-white" aria-hidden="true"><x-icon :name="$ic" class="h-11 w-11"/></span>
-                <h2 class="mt-5 !font-sans !text-lg !font-bold text-black">{{ $t }}</h2>
-                <p class="mx-auto mt-3 max-w-60 text-sm">{{ $d }}</p>
-            </li>
-        @endforeach
-    </ul>
-</section>
+@include('partials.sections.how')
 
 {{-- 3. INTRO --}}
 <section class="py-16 sm:py-24" aria-labelledby="intro-title">
@@ -123,26 +110,7 @@
 </section>
 
 {{-- 6. WHY CHOOSE --}}
-<section class="bg-brand-navy-dark py-16 text-center text-white sm:py-24" aria-labelledby="why-title">
-    <div class="container-x">
-        <h2 id="why-title" class="!font-sans !font-bold text-white">Why Choose Go Italia Trips?</h2>
-        <ul class="mt-14 flex flex-wrap justify-center gap-y-12">
-            @foreach([['7', 'Curated Journeys', 'Every tour is thoughtfully designed to showcase Italy’s highlights and lesser-known gems, creating well-balanced itineraries that combine iconic sights with authentic local experiences.'],
-                ['6', 'Local Insights', 'Our Italian experts share genuine cultural knowledge, local tips, and regional insights that help you experience Italy beyond the typical tourist perspective.'],
-                ['5', 'Tailored For You', 'Each itinerary is customized to match your travel style, pace, and preferences, whether you choose a self-drive adventure, guided tour, private journey, or coach experience.'],
-                ['4', 'Exceptional Value', 'We offer affordable, mid-range, and premium tour options that deliver outstanding value while maintaining quality, comfort, and carefully selected experiences.'],
-                ['1', 'Hassle-Free Travel', 'From accommodations and transportation to routes and activities, every detail is organized in advance to ensure a smooth, stress-free travel experience.'],
-                ['2', 'Memories That Last', 'Explore Italy’s diverse landscapes, historic cities, and cultural treasures while creating meaningful moments you’ll remember long after your journey ends.'],
-                ['3', '24/7 Support', 'Our dedicated team is available around the clock to assist you before and during your trip, providing confidence and peace of mind throughout your travels.']] as [$icon, $t, $d])
-                <li class="w-full px-4 sm:w-1/2 lg:w-1/4">
-                    <img src="{{ asset('images/why/icon-'.$icon.'.png') }}" alt="" width="64" height="64" loading="lazy" class="mx-auto h-16 w-16 object-contain opacity-80">
-                    <h3 class="mt-5 !font-sans !text-lg !font-bold">{{ $t }}</h3>
-                    <p class="mx-auto mt-3 max-w-64 text-sm text-white/75">{{ $d }}</p>
-                </li>
-            @endforeach
-        </ul>
-    </div>
-</section>
+@include('partials.sections.why')
 
 {{-- 7. PACKAGE ROWS: side photo + card carousel, alternating sides --}}
 <section class="py-16 sm:py-24" aria-labelledby="loved-title">
@@ -189,20 +157,8 @@
     </div>
 </section>
 
-{{-- 8. COUNTERS (figures as published on the source site: confirm) --}}
-<section class="relative isolate overflow-hidden py-20 text-center text-white" aria-labelledby="adv-title">
-    @if($img = $m('it-site-como'))<x-picture :path="$img->path" sizes="100vw" class="absolute inset-0 -z-20 h-full w-full object-cover"/>@endif
-    <div class="absolute inset-0 -z-10 bg-brand-navy-dark/60" aria-hidden="true"></div>
-    <div class="container-x">
-        <h2 id="adv-title" class="mx-auto max-w-2xl !font-sans !text-3xl !font-normal text-white">Embark on Your Next Adventure – Book Your Dream Tour Today!</h2>
-        <dl class="mx-auto mt-10 grid max-w-2xl grid-cols-2 gap-4 sm:grid-cols-4">
-            @foreach([[214, 'Italy Locations'], [149, 'Private Tours'], [12, 'Personal Advisors'], [7, 'Days Support']] as [$n, $l])
-                <div class="flex flex-col-reverse rounded-lg border border-white px-2 py-5"><dt class="mt-2 text-xs uppercase">{{ $l }}</dt><dd class="text-4xl font-bold" data-count-to="{{ $n }}">{{ $n }}</dd></div>
-            @endforeach
-        </dl>
-        <x-button class="mt-8 min-w-60" @click="$store.modal.show()">Get Quote Now!</x-button>
-    </div>
-</section>
+{{-- 8. COUNTERS --}}
+@include('partials.sections.banner')
 
 {{-- 9. REVIEWS: only testimonials switched on in the admin are shown --}}
 @if($testimonials->isNotEmpty())
