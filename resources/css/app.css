@@ -219,8 +219,15 @@ p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
 .quiz-light #quote .quiz-tiles > * { min-height: 7.6rem; border: 1px solid #ccc; font-weight: 400; }
 .quiz-light #quote .quiz-tiles > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
 .quiz-light #quote .font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
-header.bg-brand-cream nav [aria-current='page'] { color: var(--color-brand-red) !important; }
+    /* Top menu: gold for the current / open item over the photo, red once the bar is solid */
+    .main-nav > a:hover, .main-nav > div > span > a:hover, .main-nav > div > button:hover,
+    .main-nav [aria-current='page'], .main-nav .is-open { color: var(--color-brand-gold); }
+    header.is-solid .main-nav > a:hover, header.is-solid .main-nav > div > span > a:hover, header.is-solid .main-nav > div > button:hover,
+    header.is-solid .main-nav [aria-current='page'], header.is-solid .main-nav .is-open, header.sticky .main-nav .is-open { color: var(--color-brand-red); }
 /* Quiz answer tiles only (not the form fields): centred, also when a question has fewer than four options */
 .quiz-light #quote .quiz-tiles { display: flex; flex-wrap: wrap; justify-content: center; }
 .quiz-light #quote .quiz-tiles > * { width: calc((100% - 0.75rem) / 2); }
 @media (min-width: 40rem) { .quiz-light #quote .quiz-tiles > * { width: calc((100% - 2.25rem) / 4); } }
+/* Mega menu: the source shows Arial body copy with Playfair headings */
+.mega-panel.mega-panel p { font-family: var(--font-sans); font-weight: 400; }
+.mega-panel.mega-panel p.font-display { font-family: var(--font-display); font-weight: 500; }

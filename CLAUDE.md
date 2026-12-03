@@ -95,3 +95,7 @@ Live site (Hostinger) is updated with `GGT_SSH_PASSWORD=... bash scripts/deploy.
 - `public/robots.txt` must not exist (robots is a route).
 - PHP 8.5 needs `\Pdo\Mysql::ATTR_SSL_CA` (patched in `config/database.php`).
 - Git was not installed when this was generated: install Git for Windows, then `git init` and commit (`.gitignore` is ready).
+
+## Mega menu (copied from goitaliatrips.com, measured at 1920px)
+`partials/header.blade.php`: full-width cream panels on a 1380px grid; the home header stays see-through while a menu is open (`is-solid` only after scrolling or on mobile). Menu artwork is static in `public/images/it/menu-*` (panel photos, six city photos named `menu-city-<slug>.webp`, which take priority over the city's admin photo; delete the file to use the admin photo; About Us cards, traveler type icons). The "First-Times Italy Visitor" label is the source's wording, menu only.
+

@@ -25,8 +25,7 @@ class MainMenuTest extends TestCase
         $this->assertMatchesRegularExpression('#id="mobile-menu".*?>Home</a>#s', $html);
         $this->assertDoesNotMatchRegularExpression('#py-3\.5 text-sm uppercase tracking-wider" href="[^"]*/packages">Packages</a>#', $html);
 
-        // the packages page is linked from inside the Tours menu (desktop bar and mobile list)
+        // the packages page is linked from the mobile list (the desktop "Services" label itself links to it)
         $this->assertStringContainsString(route('packages.index'), substr($html, strpos($html, 'id="m-tours"'), 6000));
-        $this->assertStringContainsString(route('packages.index'), substr($html, strpos($html, 'id="mega-tours"'), 9000));
     }
 }
