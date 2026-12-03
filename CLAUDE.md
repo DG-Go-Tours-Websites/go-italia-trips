@@ -1,8 +1,12 @@
 # CLAUDE.md: Go Italia Trips
 
-> **Status (2026-12-03): foundation only.** Copied from the Go Germany Tours codebase and re-branded (name, colors, fonts,
-> logo, partners). **All page copy, tours, destinations, images and videos are still the German ones** and must be
-> replaced before any launch. The sections below describe the shared platform; read "Germany" as "to be changed".
+> **Status (2026-12-03): content and home page copied from https://goitaliatrips.com/.** `ItalySeeder` loads 3 tour types, 30 cities
+> (Destinations), 6 traveler types (Travel styles), 23 tours, FAQs, team, contact details and pages from
+> `database/seeders/data/italy.json` + `database/seed-images/it-*.jpg` (importer used: `scripts/import-from-goitaliatrips.py.txt`).
+> `DatabaseSeeder` runs only Pages, Quiz and Italy seeders; the German seeders/images remain because tests use them.
+> Home = `resources/views/home.blade.php` (section-by-section copy). Inner pages still use the shared platform layouts.
+> Reviews are imported hidden. Not launch-ready: see `docs/reference/CONTENT_TO_CONFIRM.md`. The text below describes the
+> shared platform; ignore Germany-specific details.
 
 - Design source: https://goitaliatrips.com/ (fonts Inter, Playfair Display, Montserrat (nav), Poppins (buttons); deep green, red #c83d24, gold #efc16d, cream #f7f2eb). The color token is still called `brand-navy` but holds the deep green.
 - Local: database `go_italia_trips`, run with `php artisan serve --port=8010` (APP_URL matches).

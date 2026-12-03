@@ -87,7 +87,7 @@ class ItalySeeder extends Seeder
             $main = $p['cities'][0] ?? 'rome';
             $id = $this->row('packages', [
                 'tour_type_id' => $types[$p['type']], 'destination_id' => $cities[$main], 'title' => $p['title'], 'slug' => $p['slug'], 'nights' => $p['nights'],
-                'price_from' => $p['price'], 'price_was' => $p['was'], 'currency' => 'USD', 'summary' => mb_substr($p['intro'], 0, 300), 'description' => '<p>'.e($p['intro']).'</p>',
+                'price_from' => $p['price'], 'price_was' => $p['was'], 'currency' => 'USD', 'summary' => \Illuminate\Support\Str::limit($p['intro'], 180, '...', true), 'description' => '<p>'.e($p['intro']).'</p>',
                 'highlights' => json_encode($p['highlights']), 'itinerary' => json_encode($p['days']),
                 'inclusions' => json_encode($p['inclusions']), 'exclusions' => json_encode([]),
                 'is_published' => true, 'is_featured' => $i < 6, 'is_sample' => false, 'sort' => $i + 1,
