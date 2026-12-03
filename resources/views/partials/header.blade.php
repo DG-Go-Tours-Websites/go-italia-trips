@@ -16,7 +16,8 @@
     })->get();
     $logo = \App\Models\Media::forPath($site['logo'] ?? null);
     // Pages that start on a light background keep a solid bar (@section('solid_header', '1'))
-    $solid = \Illuminate\Support\Facades\View::hasSection('solid_header');
+    // as on the source site: only the home page header is see-through
+    $solid = ! request()->routeIs('home') || \Illuminate\Support\Facades\View::hasSection('solid_header');
 @endphp
 <header class="{{ $solid ? 'sticky' : 'fixed inset-x-0' }} top-0 z-40 border-b transition-colors duration-300"
         x-data="{ mobile: false, menu: null, scrolled: {{ $solid ? 'true' : 'false' }},

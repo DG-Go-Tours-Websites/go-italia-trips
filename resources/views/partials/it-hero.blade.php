@@ -8,7 +8,7 @@
 <section class="relative isolate overflow-hidden bg-brand-navy-dark text-center text-white">
     @if($heroImage)<x-picture :path="$heroImage" priority sizes="100vw" class="absolute inset-0 -z-20 h-full w-full object-cover"/>@endif
     <div class="absolute inset-0 -z-10 {{ $green ? 'bg-brand-navy/80' : 'bg-black/45' }}" aria-hidden="true"></div>
-    <div class="container-x pt-28 pb-12 sm:pt-36 sm:pb-16">
+    <div class="container-x py-10 sm:py-14">
         @if(!empty($crumbs))
             <nav aria-label="Breadcrumb" class="mb-4 text-xs text-white/85">
                 <ol class="flex flex-wrap justify-center gap-x-2">
