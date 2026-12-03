@@ -221,3 +221,7 @@ p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
 .quiz-light #quote .grid > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
 .quiz-light #quote .font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
 header.bg-brand-cream nav [aria-current='page'] { color: var(--color-brand-red) !important; }
+/* Quiz tiles are centred, also when a question has fewer than four options */
+.quiz-light #quote .grid.grid-cols-2 { display: flex; flex-wrap: wrap; justify-content: center; }
+.quiz-light #quote .grid.grid-cols-2 > * { width: calc((100% - 0.75rem) / 2); }
+@media (min-width: 40rem) { .quiz-light #quote .grid.grid-cols-2 > * { width: calc((100% - 2.25rem) / 4); } }
