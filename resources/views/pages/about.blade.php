@@ -46,7 +46,6 @@
                             @else
                                 <span class="grid h-full w-full place-items-center text-brand-gold/70" aria-hidden="true"><x-icon name="users" class="h-20 w-20"/></span>
                             @endif
-                            <span class="absolute inset-x-0 bottom-0 flex h-1" aria-hidden="true"><span class="flex-1 bg-brand-navy"></span><span class="flex-1 bg-brand-red"></span><span class="flex-1 bg-brand-gold"></span></span>
                         </div>
                         <div class="flex flex-1 flex-col p-6">
                             <h3 class="text-xl">{{ $m->name }}</h3>
