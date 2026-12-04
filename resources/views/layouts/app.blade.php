@@ -62,14 +62,23 @@
 {!! \App\Support\Snippets::render('body_start') !!}
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:bg-white focus:p-3 focus:m-2 focus:rounded">Skip to content</a>
 
-@include('partials.header')
+{{-- Ads landing pages (landing/show) have their own slim header and footer, as on goitaliatrips.com --}}
+@hasSection('landing')
+    @include('landing.header')
+@else
+    @include('partials.header')
+@endif
 
 <main id="main" class="flex-1">
     @yield('content')
 </main>
 
-@include('partials.footer')
+@hasSection('landing')
+    @include('landing.footer')
+@else
+    @include('partials.footer')
     @include('partials.it.sticky-bar')
+@endif
 @include('partials.modal')
 
 @stack('scripts')

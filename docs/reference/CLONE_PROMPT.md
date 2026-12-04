@@ -39,7 +39,7 @@ You are building **<<BRAND NAME, e.g. Go Greece Tours>>**, a Google Ads landing-
 ### 1. Stack and conventions
 - Laravel 12 (PHP 8.2+), server-rendered Blade, Tailwind CSS v4 via Vite, Alpine.js, MySQL (SQLite only for tests). No SPA, keep JavaScript small. Develop on XAMPP (Windows). Keep it conventional: a skeleton the team will iterate on.
 - Keep a `CLAUDE.md` in the repo root with the folder map, the business rules below and the gotchas. **Update it whenever you change anything it describes.**
-- Design tokens live only in `resources/css/app.css` (`@theme`): `brand-*` colours, `--font-sans` (text) and `--font-display` (headings), self-hosted variable fonts via `@fontsource-variable` (latin subset, `font-display: swap`, preloaded). Accent colour only behind dark text or as a border. WCAG AA. CTA buttons are one red (`.btn-primary`).
+- Design tokens live only in `resources/css/base.css` (`@theme`): `brand-*` colours, `--font-sans` (text) and `--font-display` (headings), self-hosted variable fonts via `@fontsource-variable` (latin subset, `font-display: swap`, preloaded). Accent colour only behind dark text or as a border. WCAG AA. CTA buttons are one red (`.btn-primary`).
 - Public pages: one `<h1>` per page, SEO through one `Seo::make()` helper (title, description, canonical, Open Graph, JSON-LD). Images through `<x-picture>` (WebP, srcset, width/height, lazy unless `priority`, `fetchpriority="low"` below the fold, `?v=<updated_at>` cache-busting on every URL).
 - Section headings: eyebrow, plain `<h2>`, a short flag-style rule, intro text. Never override heading sizes on section titles.
 - Write files UTF-8 **without BOM**. Write PHPUnit tests (SQLite) for every feature and keep the suite green.
@@ -107,7 +107,7 @@ You are building **<<BRAND NAME, e.g. Go Greece Tours>>**, a Google Ads landing-
 ## Checklist for Option A (copying this repo)
 
 - Rename `config/gogermany.php` and every `gogermany.` reference to the new brand; brand name, legal company name, domain; `.env` (`APP_NAME`, `APP_URL`, new database, new `APP_KEY` via `php artisan key:generate`).
-- Logo mark and wordmark, favicon, colours and fonts in `resources/css/app.css` (and the font preload list in `Seo::fontPreloads()`).
+- Logo mark and wordmark, favicon, colours and fonts in `resources/css/base.css` (and the font preload list in `Seo::fontPreloads()`).
 - The decorative `germany-map` component: new outline and route for the new country.
 - Seeders, migrations that add data, and seed images: tour types, destinations, packages, posts, FAQs, quiz options (budget currency), team, partners, how-it-works, reasons-why, `credits.json`, `ImageSeeder::ALT`.
 - Hero and band photos/videos in `public/videos/` and `database/seed-images/`.

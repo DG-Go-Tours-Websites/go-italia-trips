@@ -40,6 +40,29 @@ class Media extends Model
         return null;
     }
 
+    private static ?array $byOriginal = null;
+
+    /** The photo stored from a given file name (original_name), e.g. src/venice-6abd111082cf0.webp for the images copied from goitaliatrips.com. */
+    public static function byOriginal(string $name): ?self
+    {
+        self::$byOriginal ??= static::query()->whereNotNull('original_name')->get()->keyBy('original_name')->all();
+
+        return self::$byOriginal[$name] ?? null;
+    }
+
+    /** The path of a photo copied from goitaliatrips.com, by its file name there (see database/seed-images/src). */
+    public static function src(?string $file): ?string
+    {
+        return $file ? self::byOriginal('src/'.basename($file))?->path : null;
+    }
+
+    /** Drop the per-request lookups (after new rows were added in the same process). */
+    public static function forgetCache(): void
+    {
+        self::$byPath = null;
+        self::$byOriginal = null;
+    }
+
     public function url(?int $width = null): string
     {
         $width ??= max($this->widths);

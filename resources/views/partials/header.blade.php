@@ -26,7 +26,7 @@
         @keydown.escape="mobile = false; menu = null" @click.outside="menu = null"
         x-init="scrolled = window.scrollY > 24" @scroll.window.passive="scrolled = window.scrollY > 24"
         @if($solid) :class="scrolled && 'is-shrunk shadow-[0_2px_10px_rgb(0_0_0/0.08)]'"
-        @else :class="[scrolled && 'is-shrunk shadow-[0_2px_10px_rgb(0_0_0/0.08)]', scrolled || mobile ? 'is-solid bg-brand-cream text-brand-navy' : 'bg-transparent text-white']" @endif>
+        @else :class="[scrolled && 'is-shrunk shadow-[0_2px_10px_rgb(0_0_0/0.08)]', scrolled || mobile ? 'is-solid bg-brand-cream text-brand-navy' : 'bg-gradient-to-b from-black/35 to-transparent text-white']" @endif>
     <div class="site-bar container-x flex items-center justify-between gap-4">
         <a href="{{ route('home') }}" class="flex items-center gap-2.5 font-display font-extrabold text-xl leading-none" aria-label="{{ $site['brand_name'] }}">
             @if($logo)
@@ -261,7 +261,24 @@
             </div>
 
             <a class="block border-b border-brand-custard py-3.5 text-sm uppercase tracking-wider" href="{{ route('contact') }}">Contact Us</a>
-            <button type="button" class="btn btn-primary mt-4 w-full" @click="mobile = false; $store.modal.show()">Get a Free Quote</button>
+            {{-- as in the goitaliatrips.com mobile drawer: featured tour, contact details, two buttons --}}
+            @php $drawerTour = \App\Models\Package::published()->where('slug', 'grand-sicily')->first(); @endphp
+            @if($drawerTour)
+                <a href="{{ route('packages.show', $drawerTour->slug) }}" class="mt-4 flex items-center gap-4 rounded-xl border border-brand-custard p-2.5" @click="mobile = false">
+                    <span class="block size-20 shrink-0 overflow-hidden rounded-lg bg-brand-custard">@if($drawerTour->coverPath())<x-picture :path="$drawerTour->coverPath()" sizes="6rem" class="h-full w-full object-cover"/>@endif</span>
+                    <span class="min-w-0">
+                        <span class="block text-base leading-tight">{{ $drawerTour->title }}</span>
+                        <span class="mt-1 block text-sm font-normal">From @if($drawerTour->price_was)<s>${{ number_format((float) $drawerTour->price_was) }}</s>@endif ${{ number_format((float) $drawerTour->price_from) }}</span>
+                        <span class="mt-1 block text-xs uppercase text-brand-red-dark">More Info...</span>
+                    </span>
+                </a>
+            @endif
+            <div class="mt-4 space-y-2 text-sm font-normal">
+                @if($site['email'] ?? null)<a class="flex items-center gap-2" href="mailto:{{ $site['email'] }}"><x-icon name="mail" class="size-4"/>{{ $site['email'] }}</a>@endif
+                @if($site['phone'] ?? null)<a class="flex items-center gap-2" href="tel:{{ $site['phone'] }}"><x-icon name="phone" class="size-4"/>{{ ($site['phone_display'] ?? '') ?: $site['phone'] }}</a>@endif
+            </div>
+            <button type="button" class="btn btn-primary mt-4 w-full" @click="mobile = false; $store.modal.show({form:'package_quote', title:'Get Instant Quote'})">Get Instant Quote</button>
+            <button type="button" class="btn btn-outline mt-2 w-full" @click="mobile = false; $store.modal.show({form:'package_question', title:'Ask Us A Question'})">Ask Us A Question</button>
         </div>
     </nav>
 </header>

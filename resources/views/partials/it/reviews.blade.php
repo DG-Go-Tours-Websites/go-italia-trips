@@ -13,7 +13,7 @@
                     <p class="mt-5 text-lg text-brand-navy">{{ $r->name }}</p>
                     @if($r->location)<p class="mt-1 text-xs text-brand-navy">{{ $r->location }}</p>@endif
                     <p class="mx-auto mt-7 max-w-80 text-sm text-black">&ldquo;{{ $r->quote }}&rdquo;</p>
-                    @if($r->source)<p class="mt-7 text-xs text-[#4285f4]">{{ $r->source }}</p>@endif
+                    @if($r->source)<p class="mt-7 flex items-center justify-center gap-2 text-xs text-[#1765cc]"><img src="{{ asset('images/it/google-g-small.png') }}" alt="" width="15" height="15" loading="lazy">{{ $r->source }}</p>@endif
                 </li>
             @endforeach
         </ul>

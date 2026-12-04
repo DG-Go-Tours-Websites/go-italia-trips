@@ -27,7 +27,7 @@ class GoogleRatingBadgeTest extends TestCase
         $this->get('/')->assertOk()->assertDontSee('Traveler Rating');
 
         Setting::put('google_rating_enabled', '1');   // switched on but no rating: still hidden
-        $this->get('/')->assertDontSee('Traveler Rating');
+        $this->get('/')->assertDontSee('Rated 4.8 out of 5 on Google');
     }
 
     public function test_admin_can_show_the_badge_with_their_rating_and_it_links_to_the_reviews(): void
@@ -36,7 +36,7 @@ class GoogleRatingBadgeTest extends TestCase
             ->put('/admin/settings', ['google_rating_enabled' => '1', 'google_rating' => '4.8', 'google_reviews_url' => 'https://g.page/r/example'])
             ->assertRedirect('/admin/settings');
 
-        $this->get('/')->assertOk()->assertSee('4.8/5')->assertSee('Traveler Rating')->assertSee('Google')
+        $this->get('/')->assertOk()->assertSee('Rated 4.8 out of 5 on Google')->assertSee('images/it/google-logo.png')
             ->assertSee('href="https://g.page/r/example"', false);
 
         $this->put('/admin/settings', ['google_rating_enabled' => '0', 'google_rating' => '4.8']);

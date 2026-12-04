@@ -30,13 +30,14 @@
         <p class="mx-auto mt-6 max-w-xl text-lg font-semibold leading-snug sm:text-[1.375rem]">Complete The Survey Below For<br>Exclusive Access To Our Top Package Deals</p>
         <div class="quiz-light mx-auto mt-6 max-w-[676px] text-left"><x-hero-quiz/></div>
         <p class="mt-9 font-bold uppercase text-2xl sm:text-[1.6875rem]">Compare 100s of Packages Now</p>
-        <x-google-rating class="mt-4 justify-center"/>
+        <x-google-rating class="mt-5"/>
     </div>
     {{-- scrolling tour names --}}
     <div class="marquee mt-16 pb-14" aria-hidden="true">
         <div class="marquee-track gap-8 pr-8 text-xl font-bold" style="animation-duration: 50s">
             @foreach([1, 2] as $dup)
-                @foreach($packages->take(8) as $p)<span class="flex items-center gap-8 whitespace-nowrap">{{ $p->title }}<span class="size-3 rounded-full bg-white"></span></span>@endforeach
+                {{-- the same names as the source ticker --}}
+                @foreach(['Timeless Tuscany: Art, Vineyards & Medieval Hill Towns', 'Timeless Tuscany: Art, Vineyards & Medieval Hill Towns', 'Rome & Tuscany Highlights', 'Grand Sicily', 'Discover Sardinia’s Finest'] as $name)<span class="flex items-center gap-8 whitespace-nowrap">{{ $name }}<span class="size-3 rounded-full bg-white"></span></span>@endforeach
             @endforeach
         </div>
     </div>
@@ -47,20 +48,8 @@
 
 @include('partials.it.intro')
 
-{{-- 4. SAVINGS BANNER (offer copied from the source site: confirm before launch) --}}
-<section class="pb-16 lg:pb-24" aria-labelledby="offer-title">
-    <div class="container-x">
-        <div class="grid overflow-hidden rounded-xl bg-[#06360b] text-white lg:grid-cols-[626px_1fr] lg:min-h-[320px]">
-            <div class="relative"><img src="{{ asset('images/it/offer.png') }}" alt="Italian harbour town" width="552" height="274" loading="lazy" class="h-full w-full object-cover object-right">
-                <img src="{{ asset('images/it/offer-badge.png') }}" alt="Get $1000 off" width="165" height="165" loading="lazy" class="absolute right-0 top-1/2 size-28 -translate-y-1/2 lg:size-40"></div>
-            <div class="p-8 lg:py-14 lg:pl-14 lg:pr-12">
-                <h2 id="offer-title" class="it-h2 text-brand-cream">Limited-Time Italy Tour Savings</h2>
-                <p class="mt-5 max-w-[660px] !font-sans !font-normal text-lg leading-snug">Save up to €1,000 on selected 2027 Italy tours when you reserve by February 20th. Secure outstanding value on a personalized Italian journey—self-drive, guided, or coach—designed around how you want to travel.</p>
-                <button type="button" class="btn mt-8 min-w-72 bg-white !text-xl !font-bold text-brand-navy hover:bg-brand-gold" @click="$store.modal.show()">Get Offer Now!</button>
-            </div>
-        </div>
-    </div>
-</section>
+{{-- 4. SAVINGS BANNER --}}
+@include('partials.it.offer')
 
 {{-- 5. CHOOSE A CATEGORY --}}
 <section class="bg-[#f5f5f5] py-16 lg:pb-28 lg:pt-32" aria-labelledby="cat-title">
@@ -78,11 +67,12 @@
                     <div class="flex flex-1 flex-col p-5">
                         <h3 class="!font-sans !text-2xl !font-bold text-brand-navy">{{ $title }}</h3>
                         <p class="mt-2 flex items-center gap-2 !font-sans !font-normal text-lg text-brand-navy"><x-icon name="document" class="h-4 w-4"/>Custom Built Itinerary</p>
+                        <p class="mt-2 flex items-center gap-2 text-sm"><img src="{{ asset('images/it/star-icons.webp') }}" alt="5 stars" width="83" height="14" loading="lazy">{{ ['self-drive' => 24, 'coach-tours' => 28, 'chauffeur-driven' => 25][$slug] }} reviews</p>
                         <div class="it-text mt-5 flex-1 border-t border-black/20 pt-6 text-base font-light leading-normal">{!! $t->description !!}</div>
-                        <a href="{{ route('tours.show', $t->slug) }}" class="mt-6 self-start border-b-2 border-brand-navy pb-4 text-base font-bold text-brand-navy">More Info</a>
+                        <a href="{{ route('tours.show', $t->slug) }}" class="mt-6 self-start border-b-2 border-brand-navy pb-4 text-base font-bold text-brand-navy">More Info<span class="sr-only"> about {{ $t->name }} tours</span></a>
                         <button type="button" class="btn btn-primary mt-6 w-full !text-xl" data-title="Get a quote: {{ $t->name }}" data-prefill="Interested in: {{ $t->name }} tours."
                                 @click="$store.modal.show({form:'package_quote', ...$el.dataset})">Get a Quote</button>
-                        <button type="button" class="btn mt-4 w-full bg-brand-gold !text-xl text-white hover:bg-brand-gold-dark" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
+                        <button type="button" class="btn mt-4 w-full bg-brand-gold !text-xl text-[#001C25] hover:bg-brand-gold-dark" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
                                 @click="$store.modal.show({form:'package_question', ...$el.dataset})">Ask Us A Question</button>
                     </div>
                 </article>
@@ -95,7 +85,8 @@
 @include('partials.sections.why')
 
 {{-- 7. PACKAGE ROWS: side photo + two cards with round arrows, alternating sides --}}
-<section class="py-16 lg:py-24" aria-labelledby="loved-title">
+{{-- .cv-auto: below the fold, laid out only when near the screen (mobile TBT) --}}
+<div class="cv-auto"><section class="py-16 lg:py-24" aria-labelledby="loved-title">
     <div class="container-x">
         <h2 id="loved-title" class="it-h2 text-black">Our Most Loved All-Inclusive Tours</h2>
         <p class="mt-6 max-w-[780px] !font-sans !font-normal text-lg leading-snug">From carefully selected accommodations to meals, transfers, and immersive experiences, these guest-favorite tours are designed to deliver seamless comfort and truly rewarding journeys across Italy.</p>
@@ -116,12 +107,13 @@
                     <div x-ref="t" @scroll.passive.debounce.80ms="measure()" data-drag-scroll class="relative flex snap-x snap-mandatory gap-[30px] overflow-x-auto px-1 pb-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                         @foreach($list as $package)
                             <article class="flex w-[85%] shrink-0 snap-start flex-col bg-white shadow-card sm:w-[calc((100%-30px)/2)]">
-                                <a href="{{ $package->url() }}" class="block aspect-[4/3] overflow-hidden" tabindex="-1" aria-hidden="true"><x-picture :path="$package->coverPath()" sizes="(min-width: 1024px) 28rem, 85vw" class="h-full w-full object-cover"/></a>
+                                <a href="{{ $package->url() }}" class="relative block aspect-[4/3] overflow-hidden" tabindex="-1" aria-hidden="true"><x-picture :path="$package->coverPath()" sizes="(min-width: 1024px) 28rem, 85vw" class="h-full w-full object-cover"/><x-package-badges :package="$package" :booked="$slug === 'coach-tours'"/></a>
                                 <div class="flex flex-1 flex-col p-5">
                                     <h3 class="min-h-[3.5rem] !font-sans !text-[1.3125rem] !font-bold leading-snug text-brand-navy"><a href="{{ $package->url() }}">{{ $package->title }}</a></h3>
                                     <p class="mt-6 !font-sans !font-normal text-base">({{ $package->nights + 1 }} Days / {{ $package->nights }} Nights Tour)</p>
+                                    @if($package->review_count)<p class="mt-2 flex items-center gap-2 text-sm"><img src="{{ asset('images/it/star-icons.webp') }}" alt="5 stars" width="83" height="14" loading="lazy">{{ $package->review_count }} reviews</p>@endif
                                     <p class="mt-5 flex items-baseline justify-between gap-3 !font-sans !font-normal">
-                                        <s class="text-lg text-black/40">@if($package->hasSale())${{ number_format((float) $package->price_was) }}/pp @endif</s>
+                                        <s class="text-lg text-black/60">@if($package->hasSale())${{ number_format((float) $package->price_was) }}/pp @endif</s>
                                         @if($package->price_from)<span class="text-lg text-brand-navy">From <strong class="text-[1.625rem]">${{ number_format((float) $package->price_from) }}/pp</strong></span>@endif
                                     </p>
                                     <p class="mt-5 !font-sans text-base font-bold text-brand-navy">Package Inclusions:</p>
@@ -147,15 +139,15 @@
             </div>
         @endforeach
     </div>
-</section>
+</section></div>
 
 {{-- 8. COUNTERS --}}
-@include('partials.sections.banner')
+<div class="cv-auto">@include('partials.sections.banner')</div>
 
-@include('partials.it.reviews')
+<div class="cv-auto">@include('partials.it.reviews')</div>
 
 {{-- 10. GALLERY --}}
-<section class="py-16 text-center lg:py-28" aria-labelledby="gal-title">
+<div class="cv-auto"><section class="py-16 text-center lg:py-28" aria-labelledby="gal-title">
     <div class="container-x">
         <h2 id="gal-title" class="!font-sans !text-4xl !font-extrabold text-brand-navy-soft lg:!text-[3.125rem]">Gallery</h2>
         <p class="mx-auto mt-5 max-w-[780px] !font-sans !font-normal text-lg leading-snug">Step into the beauty of Italy through our gallery. Each image captures stunning landscapes, rich culture, iconic cities, and the unforgettable moments that define an Italian journey.</p>
@@ -168,15 +160,15 @@
             @endforeach
         </ul>
     </div>
-</section>
+</section></div>
 
 {{-- 11. PAYMENTS --}}
-@include('partials.it.payments')
+<div class="cv-auto">@include('partials.it.payments')</div>
 
 {{-- 12. PARTNERS --}}
-@include('partials.sections.partners', ['bg' => 'bg-brand-navy-dark'])
+<div class="cv-auto">@include('partials.sections.partners', ['bg' => 'bg-brand-navy-dark'])</div>
 
-@include('partials.it.guide')
+<div class="cv-auto">@include('partials.it.guide')</div>
 
 @include('partials.it.cta')
 

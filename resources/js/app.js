@@ -266,9 +266,12 @@ function initCarousels() {
             const left = to === count - 1 ? max : count === items.length ? items[to].offsetLeft - (track.clientWidth - items[to].offsetWidth) / 2 : to * step();
             track.scrollTo({ left: Math.max(0, Math.min(max, left)), behavior: 'smooth' });
         });
-        track.addEventListener('scroll', () => requestAnimationFrame(paint), { passive: true });
-        let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (positions() !== count) build(); else paint(); }, 150); });
-        build();
+        track.addEventListener('scroll', () => count && requestAnimationFrame(paint), { passive: true });
+        let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (count && positions() !== count) build(); else if (count) paint(); }, 150); });
+        // measure only when the row comes near the screen: measuring every row on load forced a full layout (mobile TBT)
+        if (!('IntersectionObserver' in window)) return build();
+        const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { io.disconnect(); build(); } }, { rootMargin: '400px 0px' });
+        io.observe(track);
     });
 }
 document.addEventListener('DOMContentLoaded', initCarousels);

@@ -16,15 +16,28 @@ class PublicPagesTest extends TestCase
         $this->seedContent();
     }
 
-    public function test_tour_type_pages_show_about_shared_sections_and_their_own_faqs(): void
+    public function test_tour_type_pages_follow_the_source_layout(): void
     {
-        $this->seed(\Database\Seeders\TourTypeFaqSeeder::class);
-
+        // goitaliatrips.com/self-drive/ has no FAQ or "why" section
         $this->get('/tours/self-drive')->assertOk()
-            ->assertSee('Find the Best Value Self Drive')->assertSee('Why Choose Go Italia Trips?')
-            ->assertSee('Stress-Free Planning')->assertSee('How does a self drive tour work?')->assertSee('"@type":"FAQPage"', false)
-            ->assertDontSee('How big are the coach groups?');
-        $this->get('/')->assertOk()->assertDontSee('How does a self drive tour work?');
+            ->assertSee('Find the Best Value Self Drive')->assertSee('Self-Drive Vacations with Round-The-Clock Back Up')
+            ->assertDontSee('"@type":"FAQPage"', false);
+    }
+
+    public function test_ads_landing_pages_render_from_the_copied_data(): void
+    {
+        foreach (\App\Http\Controllers\LandingController::SLUGS as $slug) {
+            $this->get('/'.$slug)->assertOk()->assertSee(\App\Http\Controllers\LandingController::data()[$slug]['hero']['title'])
+                ->assertSee('All rights reserved.');
+        }
+        $this->get('/not-a-landing-page')->assertNotFound();
+    }
+
+    public function test_source_site_urls_redirect_permanently(): void
+    {
+        $this->get('/about-us')->assertStatus(301)->assertRedirect('/about');
+        $this->get('/package/grand-sicily')->assertStatus(301)->assertRedirect('/packages/grand-sicily');
+        $this->get('/city/rome')->assertStatus(301)->assertRedirect('/destinations/rome');
     }
 
     public function test_sitemap_lists_public_pages_and_excludes_private_ones(): void

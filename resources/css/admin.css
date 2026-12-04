@@ -1,0 +1,5 @@
+/* Admin and login screens: the same styles as the public site plus the classes used only in resources/views/admin. */
+@import 'tailwindcss';
+@import './base.css';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../**/*.js';

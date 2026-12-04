@@ -5,48 +5,59 @@
 - Unique `<title>` and meta description per page (edit in Admin), canonical URL, Open Graph + Twitter cards, per-page `noindex` toggle.
 - JSON-LD: `TravelAgency` (all pages), `BreadcrumbList`, `FAQPage` (tour type pages, `/faqs` and packages with FAQs; the home page shows no FAQs so it has none), `TouristTrip` (packages; **no price Offer is emitted while a package is flagged Sample**), `Article` (guides).
 - `/sitemap.xml` auto-generated (excludes drafts, noindex, thank-you, admin); `/robots.txt` blocks `/admin`, `/thank-you`, `/enquiry` and lists the sitemap. Filtered package listings (`?type=`/`?destination=`) are `noindex`.
-- Images: WebP, `srcset`, width/height set (no layout shift), lazy below the fold, hero preloaded, alt text mandatory in admin. Fonts self-hosted, `font-display: swap`, preloaded. About 30 KB gzipped JS and 15 KB CSS (brotli) on public pages. reCAPTCHA loads only when a form is used.
+- Images: WebP, `srcset`, width/height set (no layout shift), lazy below the fold, hero preloaded, alt text mandatory in admin. Fonts self-hosted, `font-display: swap`, preloaded. About 30 KB gzipped JS; the public CSS (91 KB, 16 KB gzipped) is inlined in each page. reCAPTCHA loads only when a form is used.
 - Security headers, HTTPS HSTS header when served over HTTPS, `.htaccess` compression and long caching for `/build`.
 
-## Lighthouse (latest run 2026-11-25, Lighthouse 13, Chrome headless)
-**2026-11-25 run (after the Königssee hero photo + video swap, the package-row carousels, the white About partners strip and the per-country phone check): nothing below 90, no fixes needed.** Home mobile 100 (LCP 1.2 s, TBT 30 ms, CLS 0.012, Speed Index 1.5 s), home desktop 100 (CLS 0.018), package mobile 98 (LCP 2.5 s, CLS 0.001), package desktop 100; accessibility 100 and SEO 100 on all four; best practices 96 (proxy artefact, see below).
+## Lighthouse (latest run 2026-12-04, Lighthouse 13.7, Chrome headless)
+Pages: the home page `/` and one package page `/packages/grand-sicily`, each at **mobile** (412x823, simulated slow 4G, 4x CPU) and **desktop**.
+Run after the second goitaliatrips.com copy pass (urgency badges, landing pages, reviews). **Nothing is below 90 after the fixes below.**
 
-**Latest run (after the font change to Manrope/Bodoni Moda, the AI photo refresh, the swapped hero/adventure videos, the 90/60px section padding and the hero overlay change): nothing below 90.** Home mobile 100 (LCP 1.2 s, TBT 10 ms, CLS 0), home desktop 100, package mobile 97 (LCP 2.5 s), package desktop 100; accessibility 100 and SEO 100 on all four; best practices 96 (proxy artefact, see below). No fixes were needed. The detailed table below is from the earlier run the same day.
+| Page | Size | Perf | A11y | Best practices | SEO | Agentic | LCP | TBT |
+|---|---|---|---|---|---|---|---|---|
+| `/` | Mobile | 96 (93-98 over 6 runs) | 100 | 100 | 100 | 100 | 1.2 s | 170-240 ms |
+| `/` | Desktop | 100 | 100 | 100 | 100 | 100 | 0.5 s | 30 ms |
+| `/packages/grand-sicily` | Mobile | 97 | 100 | 100 | 100 | 100 | 2.3 s | 150 ms |
+| `/packages/grand-sicily` | Desktop | 99 | 100 | 100 | 100 | 100 | 0.9 s | 10 ms |
 
-Pages: the home page `/` and one package page `/packages/germany-fairytale-towns-coach-tour`, each at **mobile** (412x823, simulated slow 4G, 4x CPU) and **desktop**. Run after the Bavarian video hero, the bright home sections, the blog section, the count-up numbers and the fixed-background adventure band. **Nothing is below 90 after one fix (below).**
+CLS 0 everywhere. Before the fixes: home accessibility **89**, home SEO 92, home "Agentic browsing" **50**, best practices 96, home mobile performance 88-94 (TBT up to 470 ms); package accessibility 97.
+The only audit still under 0.9 is home mobile **Total Blocking Time** (0.87, 220 ms): about 230 ms is Alpine starting on a ~2,100-element page
+(the header mega menus alone are ~450 elements / 100 KB of HTML). Next step if it matters: render the mega menu panels on first open.
 
-| Page | Size | Perf | A11y | Best practices | SEO | LCP |
-|---|---|---|---|---|---|---|
-| `/` | Mobile | 97 (93-97) | 100 | 96* | 100 | 1.3 s |
-| `/` | Desktop | 100 | 100 | 96* | 100 | 0.4 s |
-| `/packages/germany-fairytale-towns-coach-tour` | Mobile | 97 | 100 | 96* | 100 | 2.4 s |
-| `/packages/germany-fairytale-towns-coach-tour` | Desktop | 100 | 100 | 96* | 100 | 0.7 s |
+**What was fixed (2026-12-04):**
+- Agentic browsing 50 + accessibility: the Google rating badge put `aria-label` on a plain `<div>` (prohibited). `<x-google-rating>` now adds `role="img"` when it is not a link.
+- Contrast (all WCAG AA now): white on gold "Ask us a question" buttons -> dark text `#001C25`; crossed-out prices `black/40` -> `black/60`;
+  "See it on Google" `#4285f4` -> `#1765cc`; coral "N people booked today" bar `#EF725E` -> `#BA5949` (4.55:1, was 2.9:1).
+  The gold active menu link over the hero was measured against the white page body (the header is fixed and transparent): the transparent
+  header now has a faint `from-black/35` gradient, so axe sees a photo background (and white menu text reads better on light photos).
+- "Our team of Italian locals" link in body text was colour-only: now underlined.
+- SEO link text: the three home "More Info" tour-type links read "More Info about X tours" for screen readers (`sr-only`; these cards are not in a carousel, see the gotcha below).
+- Best practices: the colour logo had `width/height` of the white logo (975x256 vs the file's 923x236): wrong aspect ratio. `<x-logo-mark>` now sets each file's size.
+- Package page: the trust-row faces image is 44x20 on the source too (low resolution on phones): served from a 2x copy, `public/images/it/trust-faces@2x.png`.
+- Performance (home mobile TBT 290-470 ms -> 170-240 ms):
+  - **Public CSS 134 KB -> 91 KB** (it is inlined in every page). Tailwind used to scan the admin views and the compiled-view cache, so every public page
+    carried the admin's classes. Now `resources/css/base.css` holds fonts, tokens and all styles; `app.css` (public) = Tailwind + base, minus the admin
+    views and the unused old home designs; `admin.css` (admin + login layouts) = Tailwind + base with everything. **Edit styles in `base.css`.**
+  - Home sections below the fold are wrapped in `.cv-auto` (`content-visibility: auto`): A/B over 3 runs each, TBT 230-330 -> 170-210 ms, Speed Index 2.7 -> 2.2 s.
+    Do not put `position: fixed` / parallax backgrounds inside a `.cv-auto` block (paint containment breaks them).
+  - Carousels (`data-carousel`) measure their cards only when the row comes within 400px of the screen (IntersectionObserver), not on page load (forced layout).
 
-CLS 0 on mobile, 0.038 on the home page desktop (green); TBT 0-180 ms. Mobile Speed Index varies between runs (a run straight after editing a Blade file showed 5.9 s and a score of 93; re-run it).
-\* Best practices reads 96 through the proxy (see below): Chrome logging CORS errors for assets linked to `APP_URL` (:8000) from the :8001 proxy, not a site problem.
-
-**What was below 90 and the fix (2026-11-24).** The home page scored **63 mobile / 64 desktop** (TBT 10 s): the "Start your Germany adventure" band got a `position: fixed` (parallax) background, and the lazy video loader (`x-video-bg`) uses an IntersectionObserver, which treats a fixed element as always on screen, so the 1080p `adventure.mp4` started downloading and decoding at page load next to the hero video. Fix: the band carries `data-video-root` and `x-video-bg` watches that section instead of the video itself. Rule: **any `x-video-bg` that is `position: fixed` needs `data-video-root` on its section.** Blocking either video individually also restored 99, which is how it was traced.
-
-After the **bright "fairytale" home hero** (2026-11-20, later the same day): home mobile 96-97 (LCP 2.6 s, Speed Index 1.2-1.3 s), home desktop 99 (CLS 0.03), accessibility/SEO 100. The hero photo is deliberately served from the 480w (phones) / 1280w (desktop) files via `sizes`, because the full-width variants of that photo are large; keep that in mind if the hero image is changed.
-
-Earlier run, 2026-11-19 (before the later changes above): home mobile 99-100, package mobile 95-97, desktop 100, and the fixes listed under "What was fixed" below.
-**How it was measured.** The live host (Hostinger CDN) answers Lighthouse with `403`, so the live site cannot be audited with it (use PageSpeed Insights or Chrome DevTools on the live site instead). The numbers above are from a local copy behind `scripts/lighthouse-proxy.mjs`, which serves `public/` files directly with brotli and the production cache headers (`php artisan serve` alone is single-threaded and uncompressed: it scored 77 and 86 on mobile purely because of that). Best practices reads 96 if you test through the proxy because assets are linked to `APP_URL` (:8000) and Chrome logs CORS errors; test `php artisan serve` directly for that category, or set `APP_URL=http://127.0.0.1:8001`.
+**How it was measured.** The live host (Hostinger CDN) answers Lighthouse with `403`, so audit a local copy behind `scripts/lighthouse-proxy.mjs`,
+which serves `public/` files directly with brotli and the production cache headers. The proxy now **keeps the browser's Host header**, so
+`asset()`/`url()` links point at the proxy too (before, they went to :8000, bypassing it; best practices read 96 because of that).
 ```
-php artisan serve                      # terminal 1
-node scripts/lighthouse-proxy.mjs      # terminal 2 (project root)
-npx lighthouse http://127.0.0.1:8001/ --preset=desktop --view      # or omit --preset for mobile
+APP_URL=http://127.0.0.1:8001 APP_DEBUG=false PHP_CLI_SERVER_WORKERS=4 php artisan serve --port=8000   # terminal 1
+node scripts/lighthouse-proxy.mjs                                                                    # terminal 2 (project root)
+curl -s -o /dev/null http://127.0.0.1:8001/                     # warm-up: the first request after a Blade edit / view:clear recompiles views
+npx lighthouse http://127.0.0.1:8001/ --preset=desktop --view    # or omit --preset for mobile
 ```
-MySQL must be running (XAMPP) for the local copy to render. Run each mobile test a couple of times and ignore a first run straight after editing a Blade file (view recompile makes FCP spike to about 4.5 s).
+MySQL must be running (XAMPP). Run each mobile test 2-3 times: a run straight after `view:clear` showed TTFB 7.3 s, LCP 6.8 s and a score of 63
+(the server compiling templates), which never happens after a deploy (`php artisan optimize` caches views).
 
-**What was fixed (everything that scored under 90 or lost points):**
-- Accessibility (home 96): the "Itineraries" and counter blocks were `<dl>`s with the `<dd>` before the `<dt>`. Now `<dt>` then `<dd>`, shown value-over-label with `flex-col-reverse`.
-- SEO (home 92): 21 "More info" links had no descriptive text. They now read "Explore Self Drive" (tour types) and "View details" (packages).
-- Header logo link: `aria-label` ("Go Germany Tours home") did not contain the visible text; it is now the plain brand name.
-- Signature cards: image `sizes` match the new mobile carousel width.
-- Package page: preload for the first gallery photo.
-- Gotcha found on the way: do **not** put `sr-only` (absolutely positioned) text inside the home page carousels. It made Chrome report an off-screen card photo as the LCP element and the mobile score fell to 61-88. Use visible descriptive text or `aria-label` for names instead (but Lighthouse `link-text` only reads visible text).
+**Rules carried over from Go Germany Tours (still apply):**
+- Any `x-video-bg` that is `position: fixed` needs `data-video-root` on its section, or its video loads at page load (home fell to 63 once).
+- Do **not** put `sr-only` (absolutely positioned) text inside the home page carousels: Chrome then reports an off-screen card photo as the LCP element.
 
-**Not covered:** other pages (about, contact, guides, tour types) were not re-run this time; the 2026-11-11 results were 97-98 for `/contact` and 95-96 for `/packages`. The photos are served with 7-day cache headers (`/build` is immutable for a year); long-lived caching for `/storage` is a possible later gain.
+**Not covered:** other pages (landing pages, tour types, cities, contact) were not audited this time.
 
 ## Before launch
 - [ ] Replace every `[CONFIRM: ...]`, SAMPLE and PLACEHOLDER item (CONTENT_TO_CONFIRM.md).

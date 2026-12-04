@@ -67,6 +67,10 @@
             <x-admin.field name="rating" label="Guest rating, 0 to 5 (REAL ratings only; blank = no stars)" type="number" step="0.1" min="0" max="5" :value="$package->rating"/>
             <x-admin.field name="review_count" label="Number of reviews (optional)" type="number" :value="$package->review_count"/>
         </div>
+        <div class="grid grid-cols-2 gap-3">
+            <x-admin.field name="booked_today" label="People booked today (card badge and the people going figure; blank = hidden)" type="number" min="0" :value="$package->booked_today"/>
+            <x-admin.field name="time_left" label="Time left (card badge, e.g. 18 hours or 2 days; blank = hidden)" :value="$package->time_left" maxlength="40"/>
+        </div>
         <x-admin.field name="summary" label="Short summary (shown on cards, max 500 characters)" type="textarea" :rows="2" :value="$package->summary" class="sm:col-span-2" maxlength="500"/>
         <div class="sm:col-span-2 flex flex-wrap gap-x-8 gap-y-2">
             <x-admin.field name="is_published" label="Published (visible on the site)" type="checkbox" :value="$package->is_published"/>
@@ -77,9 +81,10 @@
 
     <section class="bg-white rounded-xl shadow p-5 space-y-4">
         <h2 class="text-xl">Content</h2>
-        <x-admin.rich name="description" label="Full description" :value="$package->description"/>
+        <x-admin.rich name="description" label="Full description (shown under the title at the top of the tour page)" :value="$package->description"/>
+        <x-admin.rich name="accommodations" label="Accommodations (the Overnights tab)" :value="$package->accommodations"/>
         <div class="grid gap-4 sm:grid-cols-2">
-            <x-admin.field name="inclusions" label="Included (one per line)" type="textarea" :rows="5" :value="implode(PHP_EOL, $package->inclusions ?? [])"/>
+            <x-admin.field name="inclusions" label="Included (one per line; start a line with ## for a sub-heading, e.g. ## Experiences and Activities)" type="textarea" :rows="5" :value="implode(PHP_EOL, $package->inclusions ?? [])"/>
             <x-admin.field name="exclusions" label="Not included (one per line)" type="textarea" :rows="5" :value="implode(PHP_EOL, $package->exclusions ?? [])"/>
         </div>
     </section>
@@ -98,7 +103,7 @@
                         <button type="button" class="btn btn-outline btn-sm" @click="down(i)" aria-label="Move down">&darr;</button>
                         <button type="button" class="btn btn-outline btn-sm" @click="remove(i)">Remove</button>
                     </div>
-                    <div><label class="field-label" :for="'hl-x-' + i">Short text</label><input :id="'hl-x-' + i" class="field-input" :name="'highlights[' + i + '][text]'" x-model="h.text" maxlength="500"></div>
+                    <div><label class="field-label" :for="'hl-x-' + i">Short text</label><textarea :id="'hl-x-' + i" class="field-input" rows="4" :name="'highlights[' + i + '][text]'" x-model="h.text" maxlength="2000"></textarea></div>
                     <div><label class="field-label" :for="'hl-i-' + i">Photo</label>
                         <select :id="'hl-i-' + i" class="field-input" :name="'highlights[' + i + '][image]'" x-model="h.image">
                             <option value="">No photo</option>

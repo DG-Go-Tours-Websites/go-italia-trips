@@ -1,0 +1,3288 @@
+{
+ "group-tours": {
+  "slug": "group-tours",
+  "title": "Group Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/hero-image-3-scaled.webp",
+   "eyebrow": "· GROUP TOURS · ITALY ·",
+   "title": "ITALY GROUP TOURS CRAFTED FOR UNFORGETTABLE JOURNEYS.",
+   "lead": "Explore Rome, Florence, Venice, Tuscany, and the Amalfi Coast together with your group. Expert local guides, boutique stays, dedicated transport, and every detail of your custom Italian itinerary seamlessly managed for an effortless experience.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "GROUP ESCAPES",
+   "title": "Unforgettable Italy Group Tours, Built for Shared Discovery",
+   "text": [
+    "Go Italia Trips is an independent, local tour specialist dedicated entirely to Italy. We take your group beyond the typical crowded bus routes and bring you straight to charming cobblestone alleys, private vineyard routes, and authentic family-owned trattorias—the real Italy, paced so your group actually enjoys every moment together."
+   ],
+   "features": [
+    {
+     "title": "Dedicated Local Expertise",
+     "text": "Insider guides unlocking real Italian hospitality and culture."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALY TOURS DIFFERENCE",
+   "title": "Why Choose a Group Tour of Italy With Us",
+   "text": "Our group itineraries combine expertly crafted Italian travel with personal, effortless execution. Enjoy authentic local encounters, deeper connections, and a perfectly balanced pace as your group explores the best of Italy together.",
+   "items": [
+    {
+     "title": "Your Group, Your Way",
+     "text": "Travel seamlessly with your favorite people exploring Italy together, skipping the rigid schedules and massive crowds of big-coach tours.",
+     "img": null
+    },
+    {
+     "title": "Zero Driving, Zero Stress",
+     "text": "Sit back and take in Italy’s scenic coastal drives and historic hill towns while professional drivers handle every road, toll, and parking spot.",
+     "img": null
+    },
+    {
+     "title": "Handpicked Boutique Stays",
+     "text": "Relax in charming, character-rich hotels and country estates across Tuscany, Amalfi, and beyond—never a generic chain hotel.",
+     "img": null
+    },
+    {
+     "title": "Dedicated Local Tour Leaders",
+     "text": "Every step of the journey is supported by an expert local guide who shares authentic history, hidden gems, and insider recommendations.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Italy Guided Journeys",
+   "text": "Every detail handled. Expertly guided. Experience Italy alongside your favorite group at a perfectly balanced pace.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/senior-group-travel-6abd0e757bea5-1-scaled.webp",
+     "title": "Senior Group Travel",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Travel in total comfort with relaxed pacing, accessible routes, and dedicated support—exploring iconic sites from Rome’s ancient monuments to Tuscany’s gentle rolling hills.",
+     "bullets": [
+      "Expert Local Guides",
+      "Comfortable, Accessible Pacing",
+      "Handpicked Boutique Hotels"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/family-friends-6abd0e75810d6-1-scaled.webp",
+     "title": "Family & Friends",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Share the trip of a lifetime with all generations, featuring interactive experiences—from pizza making in Naples to private boat tours along Cinque Terre and Amalfi.",
+     "bullets": [
+      "Curated Fun for All Ages",
+      "Private & Seamless Transfers",
+      "Authentic Local Experiences"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/special-interest-groups-6abd0e7711125-1-scaled.webp",
+     "title": "Special Interest Groups",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Designed for wine enthusiasts, history clubs, or wellness retreats looking for tailored itineraries packed with specialized tastings, private museum access, and regional highlights.",
+     "bullets": [
+      "100% Customized Focus",
+      "Exclusive VIP & Wine Access",
+      "Dedicated Travel Concierge"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "FEATURED PACKAGES",
+   "title": "Explore Our Featured Italy Group Packages",
+   "text": "Every detail handled. Expertly guided. Experience Italy alongside fellow travelers at a perfectly balanced pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Chauffeur-Guided",
+    "Exclusive Tours",
+    "3-4 Star Hotels",
+    "Curated Activity"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Italy Group Tour?",
+   "text": "We craft fully customized Italian journeys tailored to your group’s exact style, interests, and preferred pace. Whether you want boutique villa stays, private wine tastings in Tuscan villages, or hidden culinary stops, our local Italy experts will build the ideal itinerary for your group.",
+   "ticks": [
+    "Tailored Itineraries",
+    "Local Expert",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it. The guides were incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips delivered an unforgettable Italian escape for our group. Having a dedicated local expert handle the driving, reservations, and logistics meant all of us could just sit back, relax, and soak in every moment.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes Travel With Us So Easy",
+   "text": "Travel Italy without the worry. Go Italy Trips handles the details so your personal, seamless journey unfolds at your own pace — no confusion, no logistics stress, just the moments that matter.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Italy Routes",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "Seamless Group Logistics",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Tailored Group Travel Experience",
+    "text": "Travel comfortably with your group, enjoying shared adventures and seamless execution every step of the way."
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I have to do any driving?",
+     "a": "Not a bit. On our fully guided Italy tours, an expert local driver-guide handles every mile — from Rome’s city traffic to the Amalfi Coast’s cliffside curves — so you can just take in the scenery."
+    },
+    {
+     "q": "How physically demanding are these tours?",
+     "a": "Most of our Italy group tours involve moderate walking on cobblestones, hills, and stairs (think Cinque Terre trails or Florence’s Duomo climb). We’ll always flag more demanding days so you can plan ahead."
+    },
+    {
+     "q": "What type of vehicles do you use?",
+     "a": "We travel in comfortable, air-conditioned small vehicles suited to Italy’s narrower town streets and countryside roads — never a giant tour bus."
+    },
+    {
+     "q": "How far in advance should we book?",
+     "a": "Popular routes like the Amalfi Coast and Tuscany fill up quickly, especially in spring and summer. We recommend booking 4–6 months ahead for peak season travel."
+    },
+    {
+     "q": "Are flights included in the package?",
+     "a": "International flights aren’t included, but once you land in Italy, everything — transport, hotels, guides, and activities — is fully arranged for you."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Exclusive-Private-Getaways-Private-Escorted-Tours.webp",
+   "eyebrow": "Exclusive Offer for Italy Group Organizers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a trip to Italy with friends or family? Group Organizers travel with 50% off their own spot when they book 6 or more travelers. It’s a simple way to reward the person who brought everyone together to explore Italy.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Italy Group Tour Guests Love",
+   "text": "An inside look at the landscapes, culture, and unforgettable experiences that await your group on every expertly tailored Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-coastal-hike-6abd1b992f265.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "Transparent, upfront pricing for your entire Italy itinerary — no surprise local fees",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully collected payment processing for your booking",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your Italy trip confirmation the moment your booking is complete",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for your Italian getaway",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "private-tours": {
+  "slug": "private-tours",
+  "title": "Private Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Private-Tours-Banner.webp",
+   "eyebrow": "· Private Tours · ITALY ·",
+   "title": "ITALY PRIVATE TOURS, YOUR DRIVER, YOUR PACE",
+   "lead": "Explore Rome, Florence, Tuscany and the Amalfi Coast in a fully private car with your own dedicated driver-guide — sit back, relax, and let Italy come to you.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "PRIVATE TOUR FREEDOM",
+   "title": "Bespoke Private Journeys Through Italy, Crafted Around Your Vision",
+   "text": [
+    "Go Italia Trips is a premier, locally run travel provider specializing in private tours. Every journey features an executive Mercedes vehicle and personal chauffeur tailored entirely to your pace."
+   ],
+   "features": [
+    {
+     "title": "An Exclusive Way to Travel",
+     "text": "Your personal driver handles every transfer with seamless, door-to-door comfort and complete flexibility."
+    },
+    {
+     "title": "Private Local Experts",
+     "text": "Dedicated guides join you at key sights for insider commentary and priority skip-the-line access."
+    },
+    {
+     "title": "Tailored Private Itineraries",
+     "text": "Handcrafted days built around your wishes — from private wine tastings to boutique private stays."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALIA TOURS DIFFERENCE",
+   "title": "Why Choose a Private Tour of Italy With Us",
+   "text": "Our private tours combine expert planning with your own personal chauffeur — ultimate comfort, tailormade itineraries, an effortless pace, none of the hassle.",
+   "items": [
+    {
+     "title": "Your Dedicated Chauffeur",
+     "text": "Your private driver stays with you throughout your journey — ensuring total privacy and effortless transfers.",
+     "img": null
+    },
+    {
+     "title": "Private Mercedes Comfort",
+     "text": "Sit back in top-tier executive vehicles while your driver navigates every route, parking zone, and scenic turn.",
+     "img": null
+    },
+    {
+     "title": "Handpicked Private Stays",
+     "text": "Relax in exquisite, high-end properties and boutique hotels selected to match your personal style.",
+     "img": null
+    },
+    {
+     "title": "Tailored VIP Access",
+     "text": "Bespoke recommendations, private guide arrangements, and exclusive entry — crafted entirely around your itinerary.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Signature Italy Private Experience",
+   "text": "Every detail handled. Fully personalized. Experience Italy at your exact pace with a private vehicle and chauffeur dedicated entirely to you.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/private-couples-honeymoon-tours-6abe30a109353-scaled.webp",
+     "title": "Private Couples & Honeymoon Tours",
+     "subtitle": "Bespoke Romantic Itinerary",
+     "text": "Romantic getaways, wine tastings, and scenic coastal drives tailored for two, complete with total privacy and effortless travel.",
+     "bullets": [
+      "Dedicated Chauffeur & Vehicle",
+      "Intimate Private Accommodations",
+      "Flexible & Unhurried Pace"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/private-family-multi-gen-tours-6abe30a903f5f-scaled.webp",
+     "title": "Private Family & Multi-Gen Tours",
+     "subtitle": "Seamless Custom Itinerary",
+     "text": "Spacious private vans, family-friendly pacing, and stress-free door-to-door transfers designed to keep all generations relaxed and engaged.",
+     "bullets": [
+      "Spacious Executive Mercedes",
+      "Kid- & Senior-Friendly Pacing",
+      "Private Skip-the-Line Guides"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/private-executive-corporate-tours-6abe30a31dcab-scaled.webp",
+     "title": "Private Executive & Corporate Tours",
+     "subtitle": "Tailored VIP Itinerary",
+     "text": "Executive transfers, exclusive private venues, and high-end group experiences crafted for corporate retreats, incentives, and VIP clients.",
+     "bullets": [
+      "Premium Fleet & Chauffeur Logistics",
+      "Dedicated Travel Concierge",
+      "Exclusive VIP Venue Access"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Why Choose a Private Tour of Italy With Us",
+   "text": "Every detail handled. Exclusively tailored. Experience Italy at your own personalized pace in complete privacy.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Private Tour?",
+   "text": "We create 100% customized private experiences tailored to your travel style, interests, and pace — authentic village stops, wine tasting tours, or scenic coastal drives, all shaped around your personal driver’s local knowledge.",
+   "ticks": [
+    "Locally Run",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it. The guides were incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "Go Italia Trips gave us an experience we’ll never forget! Traveling by private vehicle made all the difference. If you want an authentic and seamless private trip, this is it.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "Eric Wilson",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Private Tour With Us So Easy",
+   "text": "Drive-free travel without the worry. Go Italia Trips handles the route, the stays, and the logistics — no missed turns, no stress, just the freedom of the open road.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Route Days",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "Your Hotel Car Ready & Waiting on Arrival",
+     "text": "Vehicle transfers, chauffeured pickups and door-to-door handling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "All-inclusive quotes with no hidden costs"
+    }
+   ],
+   "box": {
+    "title": "Personal Small Group Experience",
+    "text": "Private cars, flexible pace, tailored entirely to you"
+   },
+   "button": "START OUR HONEYMOON NOW",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Route Planning",
+     "text": "Hours spent researching, second-guessing directions"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Stuck behind tour buses and slow queues"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar roads with unclear signage"
+    },
+    {
+     "title": "Limited Local Knowledge",
+     "text": "Missing authentic, harder-to-find experiences"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I need an International Driving Permit to tour Italy?",
+     "a": "No — with a private tour, your professional driver-guide handles all the driving, so you won’t need an International Driving Permit or any driving documentation at all."
+    },
+    {
+     "q": "How difficult is driving in Italy?",
+     "a": "None of that applies here — our private driver-guides know Italy’s roads, restricted city zones (ZTLs), tolls and parking inside out, so you can simply enjoy the scenery."
+    },
+    {
+     "q": "What type of vehicle will I get?",
+     "a": "Vehicles range from comfortable private sedans to spacious vans for families or small groups, always matched to your party size and itinerary."
+    },
+    {
+     "q": "How far in advance should I book?",
+     "a": "We recommend booking 3–6 months ahead for peak season (May–September) to secure your preferred driver-guide and accommodations."
+    },
+    {
+     "q": "Are tolls and fuel included in the package?",
+     "a": "Yes — all tolls, fuel, parking and driver costs are included in your quoted price, with no hidden surcharges along the way."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Exclusive-Private-Getaways-Private-Escorted-Tours.webp",
+   "eyebrow": "Exclusive Offer for Italy Private Tour Travelers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a trip to Italy with friends or family? Group organizers travel with 50% off their own spot when booking 8 or more guests. It’s a simple way to make private touring even more rewarding.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Private Tour Guests Love",
+   "text": "An inside look at the landscapes, culture and unforgettable moments waiting for you on your well-paced Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Route Headaches",
+     "text": "Transportable daily driving plan, no research required.",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Every step fully vetted, confirmed before your booking.",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your trip confirmation instantly after booking.",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Unlimited standard interest-free payment plans available.",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "honeymoon-tours": {
+  "slug": "honeymoon-tours",
+  "title": "Honeymoon Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/hero-image-70-scaled.webp",
+   "eyebrow": "· ROMANCE ESCAPES · ITALY ·",
+   "title": "UNFORGETTABLE ITALIAN HONEYMOONS, TAILORED FOR ROMANCE.",
+   "lead": "Explore Venice, Florence, the Amalfi Coast, and Tuscany with expert planners guiding every step. No planning stress, no logistical worries — just pure Italian romance, seamlessly crafted for two.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "HONEYMOON ESCAPES",
+   "title": "Romantic Honeymoon Journeys Through Italy, Curated Detail by Detail",
+   "text": [
+    "Go Italia Trips is a luxury, locally run romance travel specialist. Every honeymoon is handcrafted for seamless privacy, authentic magic, and effortless romance."
+   ],
+   "features": [
+    {
+     "title": "A More Intimate Way to Explore",
+     "text": "Private gondolas, cliffside tables, and personal transfers designed exclusively around your unique love story."
+    },
+    {
+     "title": "Dedicated Romance Specialists",
+     "text": "Your planner handles VIP reservations, hidden gems, and logistics—keeping your entire journey completely stress-free."
+    },
+    {
+     "title": "Unforgettably Tailored Itineraries",
+     "text": "Every stop is chosen for romance: sunset Tuscan vineyards, private Amalfi boats, and timeless Venetian canals."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALIA HONEYMOON DIFFERENCE",
+   "title": "Why Choose a Honeymoon Tour of Italy With Us",
+   "text": "Our honeymoon itineraries combine expert planning with dedicated local support — intimate moments, authentic romance, a relaxed pace, none of the stress.",
+   "items": [
+    {
+     "title": "Tailored for Romance",
+     "text": "Your honeymoon is uniquely customized to your love story — not a generic, off-the-shelf group tour.",
+     "img": null
+    },
+    {
+     "title": "No Driving, No Stress",
+     "text": "Sit back while we seamlessly handle transfers, private boats, and timing across every romantic region.",
+     "img": null
+    },
+    {
+     "title": "Handpicked Romantic Stays",
+     "text": "Sleep in intimate boutique hotels, historic villas, and luxury cliffside retreats vetted for unforgettable atmosphere.",
+     "img": null
+    },
+    {
+     "title": "Dedicated Local Expertise",
+     "text": "Real recommendations, VIP access, and local support — from specialists who live and breathe Italy.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Italy Honeymoon Journeys",
+   "text": "Every detail handled. Thoughtfully curated. Experience Italy at a perfectly romantic pace with local expertise from arrival to departure.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Honeymoon-private.webp",
+     "title": "Classic Italian Romance",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Discover Italy’s most iconic highlights—Venice’s canals, Florence’s art, and Rome’s ancient grandeur—crafted into an effortless journey for two.",
+     "bullets": [
+      "Private Gondola & Sightseeing",
+      "Smooth & Stress-Free Travel",
+      "Flexible & Relaxed Pace"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Honeymoon-amalfi-coast.webp",
+     "title": "Coastal & Island Escapes",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Indulge in cliffside luxury along the Amalfi Coast, sunset boat trips, and seaside dining—designed for couples seeking sun-soaked romance.",
+     "bullets": [
+      "Boutique & Cliffside Stays",
+      "Private Boat & Scenic Transfers",
+      "Authentic Local Experiences"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Honeymoon-custom.webp",
+     "title": "Custom Honeymoon Tours",
+     "subtitle": "Custom Built Itinerary",
+     "text": "A completely bespoke itinerary—from private Tuscan wine estates to hidden luxury retreats—crafted entirely around your dream honeymoon vision.",
+     "bullets": [
+      "100% Customizable",
+      "Personal Travel Specialist",
+      "Seamless Logistics & Support"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Why Choose a Honeymoon Tour of Italy With Us",
+   "text": "Every detail handled. Expertly guided. Experience Italy together, at a perfectly romantic pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Italy Honeymoon?",
+   "text": "We create fully customized Italy honeymoons tailored to your love story, budget, and dream itinerary. Whether you prefer boutique villas, wine-country hideaways, or discovering hidden corner gems, our local experts craft the perfect journey for two.",
+   "ticks": [
+    "Italian Founded",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it. The guides were incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips gave us a honeymoon experience we’ll never forget! The romantic hotel selections and seamless private transfers made all the difference. Truly a dream trip.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Our Newlyweds Say",
+   "text": "Travel Italy without the worry. Go Italy Trips handles the details so your personal, seamless journey unfolds at your own pace — no confusion, no logistics stress, just the moments that matter.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Italy Routes",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "One Dedicated Escort, Start to Finish",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Exclusive Private Experience",
+    "text": "Travel comfortably as just the two of you, enjoying complete privacy rather than being rushed with a group"
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I have to do any driving?",
+     "a": "Not a bit. On our fully guided Italy tours, an expert local driver-guide handles every mile — from Rome’s city traffic to the Amalfi Coast’s cliffside curves — so you can just take in the scenery."
+    },
+    {
+     "q": "How physically demanding are these tours?",
+     "a": "Most of our Italy group tours involve moderate walking on cobblestones, hills, and stairs (think Cinque Terre trails or Florence’s Duomo climb). We’ll always flag more demanding days so you can plan ahead."
+    },
+    {
+     "q": "What type of vehicles do you use?",
+     "a": "We travel in comfortable, air-conditioned small vehicles suited to Italy’s narrower town streets and countryside roads — never a giant tour bus."
+    },
+    {
+     "q": "How far in advance should we book?",
+     "a": "Popular routes like the Amalfi Coast and Tuscany fill up quickly, especially in spring and summer. We recommend booking 4–6 months ahead for peak season travel."
+    },
+    {
+     "q": "Are flights included in the package?",
+     "a": "International flights aren’t included, but once you land in Italy, everything — transport, hotels, guides, and activities — is fully arranged for you."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Exclusive-Private-Getaways-Private-Escorted-Tours.webp",
+   "eyebrow": "Exclusive Offer for Italy Group Organizers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a trip to Italy with friends or family? Group Organizers travel with 50% off their own spot when they book 6 or more travelers. It’s a simple way to reward the person who brought everyone together to explore Italy.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Italy Tour Guests Love",
+   "text": "An inside look at the landscapes, culture, and unforgettable experiences that await you on every expertly tailored Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "Transparent, upfront pricing for your entire Italy itinerary — no surprise local fees",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully collected payment processing for your booking",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your Italy trip confirmation the moment your booking is complete",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for your Italian getaway",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "small-group-tours": {
+  "slug": "small-group-tours",
+  "title": "Small Group Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/hero-image-71.webp",
+   "eyebrow": "· Small Group Tours · Italy ·",
+   "title": "ITALY SMALL GROUP TOURS, SHARED MOMENTS, UNFORGETTABLE JOURNEYS",
+   "lead": "Explore Rome, Florence, Tuscany, and the Amalfi Coast together with intimate group itineraries — handpicked stays, expert local guides, and seamless full-service planning.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "Small Group Journey",
+   "title": "Premium Small Group Journeys, Crafted Moment by Moment",
+   "text": [
+    "Go Italia Trips is proudly independent, locally run small group travel specialists. Every itinerary is a thoughtfully designed journey with dedicated travel experts handling every detail of your trip — ensuring effortless comfort and shared connection."
+   ],
+   "features": [
+    {
+     "title": "An Intimate Itinerary to Experience Together",
+     "text": "A beautifully paced itinerary designed for genuine connection across Italy's highlights."
+    },
+    {
+     "title": "Handpicked Stays & Premium V-Class Transport",
+     "text": "Unwind in boutique stays and travel seamlessly in luxury Mercedes V-Class vehicles."
+    },
+    {
+     "title": "Perfectly Curated Small Group Experiences",
+     "text": "Handcrafted stops chosen for rich culture — from Tuscan estates to Amalfi coastal vistas."
+    }
+   ],
+   "button": "Get Instant Quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALY Trips DIFFERENCE",
+   "title": "Why Choose a Small Group Tour With Us",
+   "text": "Every detail curated. Fully relaxed. Experience Italy at an effortless pace, with none of the big-bus crowds.",
+   "items": [
+    {
+     "title": "Luxury V-Class Comfort",
+     "text": "Travel in style aboard premium Mercedes V-Class vehicles — spacious seating, climate-controlled comfort, and smooth transfers between destinations.",
+     "img": null
+    },
+    {
+     "title": "No Guesswork, No Stress",
+     "text": "Seamless logistics, insider entry, and handpicked local experiences arranged in advance — so you can simply enjoy the ride.",
+     "img": null
+    },
+    {
+     "title": "Handpicked Boutique Stays",
+     "text": "Sleep in independently vetted hotels and authentic agriturismi, selected for elegance and character at every turn.",
+     "img": null
+    },
+    {
+     "title": "7 Days Support",
+     "text": "Real assistance whenever you need it — from itinerary adjustments to instant local recommendations, we are always a phone call away.",
+     "img": null
+    }
+   ],
+   "button": "Get Instant Quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Italy Small Group Journeys",
+   "text": "Every detail curated. Fully relaxed. Experience Italy at a perfectly balanced pace with like-minded travelers.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Private-Escorted-Tours-scaled-1.webp",
+     "title": "Tuscan Wine & Culinary Escape",
+     "subtitle": "Handcrafted Small Group Itinerary",
+     "text": "An immersive journey through Tuscany’s rolling vineyards, historic wine estates, and authentic farm-to-table dining experiences.",
+     "bullets": [
+      "Private Vineyard Tastings",
+      "Boutique Agriturismo Stays",
+      "Luxury V-Class Transport"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Small-Group-Escorted-scaled-1.webp",
+     "title": "Amalfi & Southern Highlights",
+     "subtitle": "Handcrafted Small Group Itinerary",
+     "text": "A breathtaking coastal journey from Sorrento to Ravello, featuring cliffside stays, boat excursions, and authentic local seafood.",
+     "bullets": [
+      "Coastal Scenic Drives",
+      "Boutique Seaside Stays",
+      "Skip-the-Line Access"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Custom-Private-Tours-scaled-1.webp",
+     "title": "Tailored Small Group Journey",
+     "subtitle": "Handcrafted Small Group Itinerary",
+     "text": "A completely tailored itinerary designed around your group’s exact passions — every stay, experience, and route customized.",
+     "bullets": [
+      "Fully Customizable Route",
+      "Dedicated Travel Concierge",
+      "Seamless Logistics & Support"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Explore Our Handcrafted Small Group Packages",
+   "text": "Every journey thoughtfully planned. Fully effortless. Experience Italy together at a perfectly balanced pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Small Group Tour?",
+   "text": "We create fully customized small group itineraries tailored to your travel style — boutique lodging, relaxed pacing, and every detail planned around local insider knowledge.",
+   "ticks": [
+    "Italian Specialists",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. The travel consultant experience was a game changer, and it made the trip completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The whole trip was so well-organized! We got to see both the famous spots and hidden gems, and I loved every minute of it. The guides were incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips gave us an experience we will never forget! The small group format really made all the difference on the road. If you want an authentic Italian journey, this is it.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "Robert Chen",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Small Group Tour With Us So Easy",
+   "text": "Explore Italy without the worry. Go Italia Trips handles the route, the stays, and all logistics — no schedules to stress over, no hassle, just effortless small group travel.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Routes",
+     "text": "Kiwi-crafted itineraries with iconic highlights and hidden gems."
+    },
+    {
+     "title": "Seamless Group Logistics",
+     "text": "Premium entries, scheduled activities, and hotel bookings are fully managed for you."
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "Fast, upfront quotes with no hidden surprises or extra fees."
+    }
+   ],
+   "box": {
+    "title": "Personal Small Group Experience",
+    "text": "Travel comfortably with like-minded explorers on a relaxed, immersive journey."
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent planning routes, drives, and stays across two islands."
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top scenic flights and fiord cruises."
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving narrow left-side roads with schedule stress."
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Maori culture and hidden local gems."
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "How many people are in a small group tour?",
+     "a": "Our small groups are kept intimate, typically averaging 6 to 12 travelers for a relaxed, personal experience."
+    },
+    {
+     "q": "What type of vehicle is used for transportation?",
+     "a": "You travel in Mercedes V-Class vehicles, ensuring high-end comfort, air conditioning, and ample luggage space."
+    },
+    {
+     "q": "What style of accommodations do you select?",
+     "a": "We handpick boutique hotels, historic manors, and charming agriturismi chosen for authentic character and luxury."
+    },
+    {
+     "q": "How far in advance should I book?",
+     "a": "We recommend booking 4 to 6 months ahead to secure ideal dates and prime boutique accommodations."
+    },
+    {
+     "q": "Are luggage transfers and logistics included?",
+     "a": "Yes, all transport, luggage handling, and scheduled transfers are fully managed for a completely seamless trip."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/Exclusive-Offer-1-scaled.webp",
+   "eyebrow": "Exclusive Offer for Italy Small Group Travelers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a trip to Italy with friends or family? Group Organizers travel with 50% off their own spot when they book 6 or more travelers for a small group tour. It’s a simple way to reward the person who brought everyone together to explore Italy.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Small Group Guests Love",
+   "text": "An inside look at the landscapes, culture, and unforgettable moments waiting for you on every curated Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Payments Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "No complicated payment processes, book with ease and confidence.",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully protected payment processing every step of the way.",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your booking confirmation the moment payment is completed.",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for you, with secure and flexible options.",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "senior-tours": {
+  "slug": "senior-tours",
+  "title": "Senior Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/hero-image-72.webp",
+   "eyebrow": "· SENIOR ESCORTED TOURS · ITALY ·",
+   "title": "ITALY SENIOR TOURS, EFFORTLESSTRAVEL, ZERO HASSLE.",
+   "lead": "Explore Rome, Florence, Tuscany, and the Amalfi Coast with itineraries thoughtfully tailored for senior travelers. No heavy walking, no transit stress — just a relaxed pace and total comfort from start to finish.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "SENIOR Journey",
+   "title": "Seamless Senior Travel Through Italy, Crafted Step by Step",
+   "text": [
+    "Go Italia Trips is a proudly independent, locally run travel specialist. Every journey is designed for senior travelers with dedicated support to ensure ultimate comfort."
+   ],
+   "features": [
+    {
+     "title": "A More Relaxed Way to Explore",
+     "text": "Door-to-door comfort and zero logistics stress — enjoy Italy at an easy, unhurried pace."
+    },
+    {
+     "title": "Dedicated Local Support",
+     "text": "Your escort handles luggage, mobility needs, and transfers, leaving you free to relax."
+    },
+    {
+     "title": "Thoughtfully Paced Itineraries",
+     "text": "Gentle sightseeing, iconic highlights, and restful moments designed specifically for your comfort."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALIA Trips DIFFERENCE",
+   "title": "Why Seniors Choose to Travel Italy With Us",
+   "text": "Our senior tours combine expert local care with complete peace of mind — comfortable travel, zero stress, and a perfectly effortless pace.",
+   "items": [
+    {
+     "title": "Dedicated Personal Care",
+     "text": "A friendly escort travels with you every step of the way to assist with any need and ensure total peace of mind.",
+     "img": null
+    },
+    {
+     "title": "No Driving, No Stress",
+     "text": "Relax in comfortable private transport while we handle all routes, transfers, and luggage logistics for you.",
+     "img": null
+    },
+    {
+     "title": "Accessible Boutique Stays",
+     "text": "Enjoy charming, handpicked hotels selected for easy access, modern comfort, and authentic Italian warmth.",
+     "img": null
+    },
+    {
+     "title": "Tailored Local Expertise",
+     "text": "Enjoy insider knowledge, gentle recommendations, and personalized attention from locals who truly care.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Senior Italy Journey",
+   "text": "Every detail handled with care. Experience Italy at a comfortable, leisurely pace with complete support from arrival to departure.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/senior-heritage-ancestry-tours-6abe3d2b8dc73-1.webp",
+     "title": "Senior Heritage & Ancestry Tours",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Trace your Italian roots or dive deep into classic history without the exhaustion — carefully paced visits, accessible historic sites, and zero rush.",
+     "bullets": [
+      "Tailored Family & Root Search",
+      "Minimal Walking & Easy Acces",
+      "Flexible Daily Schedule"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/slow-pace-lakes-countryside-6abe3d2c608a0.webp",
+     "title": "Slow Pace Lakes & Countryside",
+     "subtitle": "Built Itinerary",
+     "text": "Soak in the tranquil charm of Lake Como and Tuscan hillsides with relaxed drives, scenic lake cruises, and serene, flat-walking village stops.",
+     "bullets": [
+      "Unhurried Scenic Drives",
+      "Ground-Floor & Elevator Stays",
+      "Gentle Lake Cruises"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/gentle-grand-tour-of-italy-6abe3d2b8d9cb.webp",
+     "title": "Gentle Grand Tour of Italy",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Experience Rome, Florence, and Venice seamlessly with comfortable high-speed trains, priority skip-the-line entry, and full luggage assistance.",
+     "bullets": [
+      "Full Luggage & Station Support",
+      "Priority Skip-the-Line Entry",
+      "Private Door-to-Door Transfers"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Why Choose a Senior Tour of Italy With Us",
+   "text": "Every detail handled with care. Thoughtfully paced itineraries. Experience Italy in total comfort at an easy, relaxing pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Senior Tour You?",
+   "text": "We create fully customized experiences tailored to your preferred pace and mobility — accessible lodging, relaxed village stops, and effortless travel, all shaped around your comfort and interests.",
+   "ticks": [
+    "Italian Owned",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Travelling through Italy was completely effortless from start to finish. Having our private driver handle all the routes, luggage, and timing made the whole journey stress-free. Highly recommend Go Italia Trips!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The pace of the trip was perfectly suited for us. We saw all the iconic sights of Florence and Tuscany without ever feeling rushed or exhausted. Our escort was incredible!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "Go Italia Trips gave us a dream vacation we’ll never forget. Door-to-door comfort, zero logistics hassle, and wonderful local insights every single day. Truly an exceptional experience.",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Senior Tour With Us So Easy",
+   "text": "Travel Italy without the worry — a personal, seamless journey unfolds at your own pace, no confusion, no logistics stress, just the moments that matter.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Italy Routes",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "One Dedicated Escort, Start to Finish",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Dedicated 7-Day Customer Support",
+    "text": "Enjoy total peace of mind with continuous, responsive assistance available throughout your trip whenever you need it"
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I have to do any driving?",
+     "a": "No. All transport is handled by professional drivers in private, air-conditioned vehicles."
+    },
+    {
+     "q": "How physically demanding are these tours?",
+     "a": "Not demanding at all. Routes are custom-paced with minimal walking, elevator access, and zero stairs pressure."
+    },
+    {
+     "q": "What type of vehicles do you use?",
+     "a": "Spacious, modern Mercedes-Benz vans and luxury sedans designed for maximum comfort and easy entry."
+    },
+    {
+     "q": "How far in advance should we book?",
+     "a": "We recommend booking 3 to 6 months in advance to secure the best boutique hotels and flexible schedules."
+    },
+    {
+     "q": "Are flights included in the package?",
+     "a": "No, flights are not included, but we handle all ground transfers from the moment you land."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Exclusive-Private-Getaways-Private-Escorted-Tours.webp",
+   "eyebrow": "Exclusive Offer for Italy Senior Tour Organizers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a comfortable Italian getaway for your group, friends, or family? Group Organizers travel at 50% off their own spot when booking for 6 or more senior travelers. It’s our way of thanking the person who brings everyone together for an effortless trip.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Senior Tour Guests Love",
+   "text": "An inside look at the breathtaking landscapes, rich culture, and effortlessly comfortable experiences that await you on every thoughtfully paced Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "Transparent, upfront pricing for your entire Italy itinerary — no surprise local fees",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully collected payment processing for your booking",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your Italy trip confirmation the moment your booking is complete",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for your Italian getaway",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "luxury-tours": {
+  "slug": "luxury-tours",
+  "title": "Luxury Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/Hero-Image-73-scaled.webp",
+   "eyebrow": "· LUXURY TOURS · ITALY ·",
+   "title": "ITALY LUXURY TOURS, EFFORTLESSLY CURATED, EXTRAORDINARY EXPERIENCES.",
+   "lead": "Indulge in Rome, Florence, Tuscany, and the Amalfi Coast with a private concierge by your side. No logistical stress, no compromises—just Italy, beautifully refined.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "SIGNATURE ESCAPES",
+   "title": "Bespoke Luxury Journeys Through Italy, Tailored Step by Step",
+   "text": [
+    "Go Italia Trips is an elite, locally rooted luxury tour provider. Every journey is curated with private transfers, 5-star stays, and dedicated personal service."
+   ],
+   "features": [
+    {
+     "title": "An Unrivaled Personal Touch",
+     "text": "A dedicated luxury concierge for every town, transfer, and reservation—tailored entirely to you."
+    },
+    {
+     "title": "Exclusive Local Access",
+     "text": "Your host handles all logistics, translation, and VIP access—never just appearing for museum stops."
+    },
+    {
+     "title": "Exquisitely Tailored Itineraries",
+     "text": "Every stop is chosen for prestige—exclusive estate access, Michelin dining, and private coastal cruises."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE DIFFERENCE",
+   "title": "Why Choose a Luxury Tour of Italy With Us",
+   "text": "Our luxury tours combine bespoke curation with dedicated personal service — exclusive experiences, five-star comfort, and zero hassle.",
+   "items": [
+    {
+     "title": "Dedicated Private Concierge",
+     "text": "Your personal host accompanies you throughout the journey — not a rotating cast of standard guides.",
+     "img": null
+    },
+    {
+     "title": "Chauffeur-Driven Luxury",
+     "text": "Relax in private Mercedes vehicles while your driver manages every route, transfer, and schedule.",
+     "img": null
+    },
+    {
+     "title": "Handpicked 5-Star Stays",
+     "text": "Unwind in prestigious, luxury boutique hotels and historic estates hand-selected for world-class elegance.",
+     "img": null
+    },
+    {
+     "title": "Insider VIP Access",
+     "text": "Bespoke entry, top-tier reservations, and private tours — managed by an expert who knows Italy intimately.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": "OUR MOST REQUESTED PRIVATE JOURNEYS",
+   "title": "Our Most-Loved Luxury Italy Experiences",
+   "text": "Every detail handled. Fully personalized. Experience Italy at an effortless pace with dedicated concierge service from arrival to departure.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/private-villa-stays-6abe2698b1038-scaled.webp",
+     "title": "Private Villa Stays",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Your own private villa stay from Tuscany’s rolling hills to the Amalfi Coast, paired with bespoke daily itineraries and full concierge support.",
+     "bullets": [
+      "Dedicated Villa Concierge",
+      "Private Chef & Tastings",
+      "Tailored Daily Schedule"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/luxury-yacht-cruises-6abe2697402b3-scaled.webp",
+     "title": "Luxury Yacht Cruises",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Charter private yachts along Sardinia, Capri, and the Riviera with a dedicated skipper managing every harbor, reservation, and coastal transfer.",
+     "bullets": [
+      "Private Yacht Charters",
+      "Five-Star Coastal Stays",
+      "Tailored Island Routes"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/bespoke-luxury-journeys-6abe269735606-scaled.webp",
+     "title": "Bespoke Luxury Journeys",
+     "subtitle": "Custom Built Itinerary",
+     "text": "A fully tailored luxury itinerary — from Rome’s private museum access to exclusive wine estates — with a personal host by your side at every stage.",
+     "bullets": [
+      "100% Customizable",
+      "Private VIP Access",
+      "Seamless Private Transfers"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "SIGNATURE PRIVATE ITINERARIES",
+   "title": "WHY TRAVEL ITALY PRIVATELY, WITH US",
+   "text": "Every detail handled. Bespoke curation. Experience Italy with private elegance at an effortless pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Luxury Tour?",
+   "text": "We create fully customized luxury experiences tailored to your style, interests, and pace — 5-star accommodations, private yacht charters, or exclusive vineyard access, all shaped around your concierge’s insider knowledge.",
+   "ticks": [
+    "Italy-Based Experts",
+    "5-Star Hospitality",
+    "7 Days Support",
+    "100% Bespoke Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. The private concierge service was a game changer, and it made our Italian luxury tour completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The entire journey was flawless! We experienced private palace viewings and five-star stays along the Amalfi Coast. Our local host was incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips gave us an extraordinary luxury experience we’ll never forget! The private transfers and exclusive access made all the difference.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Luxury Trip With Us So Effortless",
+   "text": "Experience Italy in total comfort and distinction. Go Italia Trips handles every detail behind the scenes so your tailored journey unfolds with complete ease — no logistical concerns, no compromises, just pure luxury at your own pace.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Tours",
+   "items": [
+    {
+     "title": "Expertly Planned Italy Routes",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "Seamless Group Logistics",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Personalized Luxury Experience",
+    "text": "Travel in complete exclusivity with intimate private groups, tailored entirely to your preferences rather than following a crowd."
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I have to do any driving?",
+     "a": "Not at all. On our luxury Italy tours, a private professional chauffeur handles every mile — from Rome’s city centers to the Amalfi Coast’s winding coastal roads — ensuring total comfort and peace of mind."
+    },
+    {
+     "q": "How physically demanding are these tours?",
+     "a": "Our luxury itineraries are completely tailored to your personal pace and comfort. Whether you prefer leisure walking through historic piazzas or guided strolls along scenic views, your concierge adjusts every activity to your preference."
+    },
+    {
+     "q": "What type of vehicles do you use?",
+     "a": "You will travel in high-end, executive luxury vehicles such as premium Mercedes-Benz sedans and class-leading minivans, fully climate-controlled and built for maximum comfort on both narrow historic streets and long country drives."
+    },
+    {
+     "q": "How far in advance should we book?",
+     "a": "Popular routes like the Amalfi Coast and Tuscany fill up quickly, especially in spring and summer. We recommend booking 4–6 months ahead for peak season travel."
+    },
+    {
+     "q": "Are flights included in the package?",
+     "a": "International flights are not included, but from the moment you step off the plane in Italy, every luxury detail — private chauffeur transfers, 5-star stays, dedicated concierges, and VIP tours — is seamlessly arranged."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Luxury-Tours-Exclusive.webp",
+   "eyebrow": "Exclusive Offer for Italy Luxury Tour Organizers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning an luxury trip to Italy with friends or family? Group Organizers travel with 50% off their own spot when they book 6 or more travelers. It’s an effortless way to reward the person who brought everyone together for an extraordinary Italian journey.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Luxury Tour Guests Love",
+   "text": "An inside look at the landscapes, culture, and exclusive experiences that await you on every bespoke Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "Transparent, upfront pricing for your entire Italy itinerary — no surprise local fees",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully collected payment processing for your booking",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your Italy trip confirmation the moment your booking is complete",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for your Italian getaway",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "escorted-tours": {
+  "slug": "escorted-tours",
+  "title": "Escorted Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/Hero-image-69-scaled.webp",
+   "eyebrow": "· ESCORTED TOURS · ITALY ·",
+   "title": "PRIVATE ESCORTED TOURS, EFFORTLESS TRAVEL.",
+   "lead": "Explore Rome, Florence, Tuscany, and Amalfi with your dedicated tour escort and private driver — seamless connections, zero hassle, pure Italian comfort.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "ESCORTED ESCAPES",
+   "title": "Chauffeur-Driven Italian Journeys, Curated for You",
+   "text": [
+    "Go Italia Trips is a proudly independent, locally run escort company. Every trip combines a private driver with a dedicated escort the entire way."
+   ],
+   "features": [
+    {
+     "title": "A More Personal Way to Explore",
+     "text": "One dedicated escort alongside your private driver — guiding transfers, meals, and every city you visit."
+    },
+    {
+     "title": "Seamless Local Expertise",
+     "text": "Your escort and driver manage luggage, routes, translation, and dining — keeping your travel smooth from start to finish."
+    },
+    {
+     "title": "Thoughtfully Crafted Itineraries",
+     "text": "Discover iconic landmarks and scenic backroads without stress — private transport and expert guidance combined in one itinerary."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALIA TOURS DIFFERENCE",
+   "title": "Why Choose an Escorted Tour of Italy With Us",
+   "text": "Our escorted tours combine expert planning with a dedicated tour escort and private driver by your side — seamless travel, authentic experiences, and complete peace of mind.",
+   "items": [
+    {
+     "title": "One Escort, Every Step",
+     "text": "Your dedicated tour escort travels with you throughout the entire journey — providing consistent, familiar care without switching guides.",
+     "img": null
+    },
+    {
+     "title": "Private Driver, Zero Stress",
+     "text": "Relax in comfort while your personal driver handles Italian traffic, routes, parking, and transfers between every city.",
+     "img": null
+    },
+    {
+     "title": "Handpicked Boutique Stays",
+     "text": "Relax in character-rich, charm-filled properties carefully selected by our local team for authentic Italian warmth.",
+     "img": null
+    },
+    {
+     "title": "Insider Local Knowledge",
+     "text": "Enjoy genuine recommendations, hidden culinary spots, and effortless entry to top sights with a host who lives and breathes Italy.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Italy Escorted Journeys",
+   "text": "Every detail handled. Fully escorted with private driver transport. Experience Italy at a comfortable pace with your dedicated tour escort from arrival to departure.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/senior-escorted-tours-6abe1ab2ecd48-scaled.webp",
+     "title": "Senior Escorted Tours",
+     "subtitle": "Comfort & Ease",
+     "text": "Explore Italy at a relaxed, comfortable pace with door-to-door private transport, minimal walking stress, and a dedicated escort taking care of every detail.",
+     "bullets": [
+      "Easy-Paced Itinerary",
+      "Private Chauffeur Transfers",
+      "Dedicated On-Hand Support"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/family-escorted-tours-6abe1ab1988f1-scaled.webp",
+     "title": "Family Escorted Tours",
+     "subtitle": "All-Ages Travel",
+     "text": "Enjoy a stress-free family vacation across Italy with private vehicle transfers, spacious arrangements, and a dedicated escort managing all timing and logistics.",
+     "bullets": [
+      "Seamless Group Logistics",
+      "Private Driver Comfort",
+      "Stress-Free Planning"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/custom-escorted-tours-6abe1ab18c68a-scaled.webp",
+     "title": "Custom Escorted Tours",
+     "subtitle": "Bespoke Itineraries",
+     "text": "A fully tailored journey combining private driver transport and a dedicated escort, crafted entirely around your preferred regions, timing, and interests.",
+     "bullets": [
+      "100% Tailored Schedule",
+      "Private Chauffeur Service",
+      "Dedicated Local Escort"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Why Choose Our Escorted Tours of Italy",
+   "text": "Every detail handled. Private driver comfort. Experience Italy with expert guidance at a perfectly balanced pace.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find the Perfect Escorted Tour?",
+   "text": "We create custom escorted journeys tailored to your style, interests, and preferred pace — private drivers, handpicked boutique stays, and seamless guidance every step of the way.",
+   "ticks": [
+    "Italy Specialists",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Everything was taken care of from start to finish. Having a private driver and dedicated escort was a complete game changer, making our trip through Tuscany and Rome completely stress-free. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "David Miller",
+     "location": "Chicago, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The whole trip was so well-organized! We got to see both the famous sights in Florence and hidden gems in the countryside without worrying about parking or navigation. Our escort was incredible.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Sarah Jenkins",
+     "location": "Vancouver, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips gave us an experience we’ll never forget! The private transfer comfort paired with an attentive tour escort made every stop seamless. If you want an authentic Italy trip, this is it.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "Robert Harrison",
+     "location": "Sydney, Australia",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes an Escorted Trip With Us So Easy",
+   "text": "Travel Italy without the worry. Go Italy Tours handles the details so your personal, seamless journey unfolds at your own pace — no confusion, no logistics stress, just the moments that matter.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Tours",
+   "items": [
+    {
+     "title": "Expertly Planned Italy Routes",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "One Dedicated Escort, Start to Finish",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Dedicated Escorted Experience",
+    "text": "Travel comfortably with your dedicated tour escort and private chauffeur — enjoying a personalized journey without the crowds."
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Logistics",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Connections",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I have to do any driving?",
+     "a": "Not a bit. On our fully guided Italy tours, an expert local driver-guide handles every mile — from Rome’s city traffic to the Amalfi Coast’s cliffside curves — so you can just take in the scenery."
+    },
+    {
+     "q": "How physically demanding are these tours?",
+     "a": "Most of our Italy group tours involve moderate walking on cobblestones, hills, and stairs (think Cinque Terre trails or Florence’s Duomo climb). We’ll always flag more demanding days so you can plan ahead."
+    },
+    {
+     "q": "What type of vehicles do you use?",
+     "a": "We travel in comfortable, air-conditioned small vehicles suited to Italy’s narrower town streets and countryside roads — never a giant tour bus."
+    },
+    {
+     "q": "How far in advance should we book?",
+     "a": "Popular routes like the Amalfi Coast and Tuscany fill up quickly, especially in spring and summer. We recommend booking 4–6 months ahead for peak season travel."
+    },
+    {
+     "q": "Are flights included in the package?",
+     "a": "International flights aren’t included, but once you land in Italy, everything — transport, hotels, guides, and activities — is fully arranged for you."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Exclusive-Private-Getaways-Private-Escorted-Tours.webp",
+   "eyebrow": "Exclusive Offer for Italy Escorted Tour Organizers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a trip to Italy with friends or family? Group Organizers travel with 50% off their own spot when they book 6 or more travelers. It’s a simple way to reward the person who brought everyone together to explore Italy.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Escorted Tour Guests Love",
+   "text": "An inside look at the landscapes, culture, and unforgettable experiences that await you on every expertly tailored Italian journey.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Payment Headaches",
+     "text": "Transparent, upfront pricing for your entire Italy itinerary — no surprise local fees",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Fast, safe, and fully collected payment processing for your booking",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your Italy trip confirmation the moment your booking is complete",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose the payment method that works best for your Italian getaway",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "women-tours": {
+  "slug": "women-tours",
+  "title": "Women Tours - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/Hero-Image-4.webp",
+   "eyebrow": "· WOMEN'S TOURS · ITALY ·",
+   "title": "ITALY WOMEN'S TOURS CURATED FOR INSPIRED DISCOVERY AND EASE",
+   "lead": "Savor private vineyard lunches, artisanal workshops, high-fashion boutiques, and scenic coastal retreats. We handle every detail so you can immerse yourself in style, culture, and effortless relaxation.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "WOMEN'S ESCAPES",
+   "title": "Bespoke Women's Tours Through Italy, Crafted Moment by Moment",
+   "text": [
+    "Go Italia Trips designs tailored Italian journeys centered on rich culture, total comfort, and seamless ease. Every trip is supported by dedicated local experts who look after every detail from start to finish."
+   ],
+   "features": [
+    {
+     "title": "Designed Around How You Love to Travel",
+     "text": "Itineraries shaped around authentic wine tastings, boutique shopping, and serene coastal retreats."
+    },
+    {
+     "title": "Seamless Support and Total Peace of Mind",
+     "text": "Your dedicated host handles every reservation and detail so you can unwind completely."
+    },
+    {
+     "title": "Intentionally Curated Itineraries",
+     "text": "Balancing famous sights with slow, scenic stops, charm, and authentic local flavor."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE DIFFERENCE",
+   "title": "Why Choose a Women's Tour of Italy With Us",
+   "text": "Every detail considered. Every woman welcomed exactly as she is.",
+   "items": [
+    {
+     "title": "Solo-Friendly, Never Lonely",
+     "text": "No single supplement guilt trips — join solo and leave with a group chat full of new friends.",
+     "img": null
+    },
+    {
+     "title": "Zero Planning, Zero Stress",
+     "text": "We handle logistics, transport, and reservations so you can just show up and be present.",
+     "img": null
+    },
+    {
+     "title": "Handpicked, Women-Approved Stays",
+     "text": "Boutique hotels and agriturismi vetted by past travelers for comfort and safety.",
+     "img": null
+    },
+    {
+     "title": "24/7 On-The-Ground Support",
+     "text": "A real person you can call any hour of your trip — never just an app or a hotline.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Women's Journeys Through Italy",
+   "text": "Every detail seamlessly arranged. Experience Italy at an unhurried, luxurious pace with dedicated local support from arrival to departure.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/Culinary-Wine-Escapes-scaled.webp",
+     "title": "Culinary & Wine Escapes",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Indulge in private vineyard lunches, hands-on cooking masterclasses with local chefs, and truffle hunting across Italy’s finest food regions.",
+     "bullets": [
+      "Private Sommelier Tastings",
+      "Farm-to-Table Dining",
+      "Leisurely Gourmet Schedule"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/Culture-Wellness-Retreats.webp",
+     "title": "Culture & Wellness Retreats",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Balance iconic art galleries and historic walking tours with tranquil coastal stays, thermal spa days, and sunset aperitifs.",
+     "bullets": [
+      "Boutique Thermal Spas",
+      "Expert Local Art Guides",
+      "Scenic Coastal Relaxation"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/Fashion-Artisan-Journeys.webp",
+     "title": "Fashion & Artisan Journeys",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Discover high-fashion ateliers in Milan, private leathercraft workshops in Florence, and curated boutique shopping away from the crowds.",
+     "bullets": [
+      "VIP Shopping Access",
+      "Private Artisan Workshops",
+      "Luxury City Concierge"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "Why Choose Us",
+   "title": "Why Choose a Women's Route of Italy With Us",
+   "text": "Every route women-guided, every stay comfort-checked, every trip paced for connection, not exhaustion.",
+   "packages": [
+    "italys-historic-cities-lakes-by-chauffeur",
+    "italy-in-style-milan-to-venice-by-chauffeur",
+    "the-italian-wine-route-by-chauffeur",
+    "chauffeured-rome-amalfi-coast",
+    "the-grand-puglia-tour-by-chauffeur",
+    "sardinias-finest-by-chauffeur"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Can't Find Your Perfect Women's Trip?",
+   "text": "We create fully customized Italian journeys tailored to your group’s style, interests, and pace — boutique lodging, private vineyard lunches, wellness retreats, or artisanal workshops, all curated by our local Italian experts.",
+   "ticks": [
+    "Italian Owned",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "From our private Tuscan cooking class to the boutique hotels, everything was pure perfection. Having local experts organize every detail made our girls’ trip completely stress-free!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The ultimate Italian getaway! We got to experience private vineyard lunches and local artisan shops without worrying about logistics or driving once. Highly recommend!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips created an unforgettable experience for our mother-daughter trip. The personalized touches and seamless travel arrangements made all the difference.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Women's Tour With Us So Easy",
+   "text": "Travel Italy without the worry. Go Italia Trips handles every detail so your personal, seamless journey unfolds at your own pace — no logistics stress, no navigation hassle, just the moments that matter.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned, Women-First Route Days",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "Vetted Hotels & Safe Solo Rooms",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Local Women Guides & 24/7 Support",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "Dedicated 7-Days Customer Support",
+    "text": "Enjoy complete peace of mind with continuous, hands-on assistance every step of the way, ensuring a smooth and stress-free journey throughout Italy."
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Solo Route Planning",
+     "text": "Hours spent researching routes, drivers, and stays across every region"
+    },
+    {
+     "title": "Uncertainty Around Safety & Neighborhoods",
+     "text": "Long lines or missing top Rome, Florence, and Venice hotspots"
+    },
+    {
+     "title": "Booking Alone, Worrying Alone",
+     "text": "Driving unfamiliar Italian roads with unfamiliar signage"
+    },
+    {
+     "title": "Limited Local Knowledge",
+     "text": "Missing authentic Italian culture and hidden local gems"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Is this trip really okay for solo women travelers?",
+     "a": "Yes — most of our travelers join solo. You’ll be part of a small women’s group from day one, and many leave with lifelong friends."
+    },
+    {
+     "q": "Is Italy safe for a women's group trip?",
+     "a": "Every hotel, neighborhood, and route is vetted specifically with women’s safety and comfort in mind, and our guides are on call throughout your trip."
+    },
+    {
+     "q": "Do I need to share a room if I book solo?",
+     "a": "No — flexible solo and shared room options are available on every tour, with no forced pairing."
+    },
+    {
+     "q": "How big are the groups?",
+     "a": "Our women’s tours stay intentionally small, so it always feels personal — never like a crowded bus tour."
+    },
+    {
+     "q": "What's included in the package?",
+     "a": "Accommodations, local transport, guided activities, and daily support are included — full details vary by tour and are listed at booking."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Women-Tour-Exclusive.webp",
+   "eyebrow": "Exclusive Offer for Women's Italy Tour Travelers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning a getaway with your closest friends, family, or women’s group? Trip organizers enjoy 50% off their own spot when booking for 6 or more travelers. It’s our way of rewarding the person who brings everyone together for an unforgettable Italian journey.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Women Travelers Love",
+   "text": "An inside look at the landscapes, culture, and unforgettable moments that await you on every bespoke Italian getaway.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/vatican-museums-private-access-6abd1b9a30d22.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Women's Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Solo Planning Stress",
+     "text": "We handle logistics so you don't have to plan alone.",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Every step vetted with women travelers' comfort front of mind.",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your trip confirmation immediately after booking.",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Interest-free payment plans available on every trip.",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ },
+ "selfdrive-tours": {
+  "slug": "selfdrive-tours",
+  "title": "Selfdrive - Go Italia Trips",
+  "hero": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/10/Hero-Image-74.webp",
+   "eyebrow": "· SELF DRIVE TOURS · ITALY ·",
+   "title": "FREEDOM TO EXPLORE ITALY AT YOUR OWN PACE",
+   "lead": "Discover Rome, Tuscany, and beyond with custom-mapped routes, boutique hotels, and seamless local support—your ultimate Italian road trip simplified.",
+   "compare": "Compare 100s of Packages Now",
+   "rating": "Excellent • 182+ reviews"
+  },
+  "stats": [
+   [
+    "15000+",
+    "Satisfied Travelers to Italy"
+   ],
+   [
+    "100%",
+    "Customizable Itineraries"
+   ],
+   [
+    "4.9/5.0",
+    "Average Rating"
+   ],
+   [
+    "98%",
+    "Would Recommend"
+   ]
+  ],
+  "intro": {
+   "bg": null,
+   "eyebrow": "SELF DRIVE FREEDOM",
+   "title": "Unforgettable Self Drive Journeys, Tailored to You",
+   "text": [
+    "Go Italia Trips delivers stress-free road trips crafted by local experts. Enjoy total independence with custom-designed routes, pre-booked stays, and full support at every turn—so you can drive with confidence."
+   ],
+   "features": [
+    {
+     "title": "A Fully Mapped Route to Follow",
+     "text": "Detailed daily directions designed to help you avoid traffic, navigate tricky ZTL zones, and easily locate convenient parking."
+    },
+    {
+     "title": "7 Days Customer Support",
+     "text": "Your personal travel specialist provides insider advice, restaurant reservations, and real-time assistance whenever you need it on the road."
+    },
+    {
+     "title": "Handpicked Boutique Accommodations",
+     "text": "Stay in authentic Tuscan estates, charming coastal retreats, and historic city centers curated specifically for high comfort and character."
+    }
+   ],
+   "button": "get instant quote"
+  },
+  "difference": {
+   "eyebrow": "THE GO ITALIA TRIPS DIFFERENCE",
+   "title": "Why Choose a Self Drive Tour of Italy With Us",
+   "text": "Flawlessly planned, 100% personalized. Discover authentic Italy at your pace without fixed group schedules.",
+   "items": [
+    {
+     "title": "Total Freedom & Flexibility",
+     "text": "Depart whenever you choose and linger longer—no rigid group schedules or rushing back to tour buses.",
+     "img": null
+    },
+    {
+     "title": "No Guesswork, No Stress",
+     "text": "Custom GPS routes, ZTL zone permits, and prepaid parking arrangements pre-planned before you start the ignition.",
+     "img": null
+    },
+    {
+     "title": "Charming Boutique Stays",
+     "text": "Hand-selected, luxury agriturismos and boutique hotels verified for authentic character, comfort, and prime location.",
+     "img": null
+    },
+    {
+     "title": "7 Days Support On the Road",
+     "text": "Direct 7-day access to your local Italian travel specialist for real-time assistance, route updates, and local advice.",
+     "img": null
+    }
+   ],
+   "button": "Get instant quote"
+  },
+  "journeys": {
+   "overlay": "https://goitaliatrips.com/wp-content/uploads/2026/08/overlay.webp",
+   "eyebrow": null,
+   "title": "Our Most-Loved Italy Self Drive Journeys",
+   "text": "Every route mapped. Fully flexible. Experience Italy at a perfectly balanced pace behind your own wheel.",
+   "cards": [
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Self-Drive-OML1.webp",
+     "title": "Classic Tuscany Self Drive",
+     "subtitle": "Custom Built Itinerary",
+     "text": "Your own route through Tuscany’s rolling hills, medieval towns and vineyard-lined backroads, at whatever pace you choose.",
+     "bullets": [
+      "Fully Mapped Route",
+      "Flexible Departure Days",
+      "Handpicked Stays"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/Self-Drive-OML2.webp",
+     "title": "Amalfi Coast Self Drive",
+     "subtitle": "Custom Built Itinerary",
+     "text": "A scenic coastal route from Sorrento to Positano and beyond, with every hairpin turn and cliffside stop planned in advance.",
+     "bullets": [
+      "Coastal Driving Notes",
+      "Boutique Hotel Stays",
+      "Local Parking Guidance"
+     ],
+     "button": "Get a Quote"
+    },
+    {
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/gemini-generated-image-h7c767h7c767h7c7-6abe36d5f3dbe.webp",
+     "title": "Custom Self Drive Route",
+     "subtitle": "Custom Built Itinerary",
+     "text": "A fully bespoke itinerary built entirely around where you want to go — every stop, stay, and detour planned to your preferences.",
+     "bullets": [
+      "100% Customizable",
+      "Personal Travel Concierge",
+      "Seamless Logistics & Support"
+     ],
+     "button": "Get a Quote"
+    }
+   ]
+  },
+  "featured": {
+   "eyebrow": "FEATURED ITINERARIES",
+   "title": "Explore Our Featured Self Drive Italy Tours",
+   "text": "Browse our handpicked road trip packages—fully customizable routes featuring boutique stays, car rentals, and complete 7-day support.",
+   "packages": [
+    "the-definitive-italian-driving-expedition",
+    "the-grand-northern-central-italy-driving-journey",
+    "the-italian-art-culture-circuit-milan-to-rome",
+    "the-italian-wine-route-itinerary",
+    "la-dolce-vita-drive-rome-capri-the-amalfi-coast",
+    "puglia-self-drive-holiday"
+   ],
+   "inclusions": [
+    "Rental Car",
+    "Flexible Pace",
+    "3–4 Star Hotels",
+    "Curated Activities"
+   ]
+  },
+  "custom": {
+   "title": "Looking for a Tailored Italy Driving Route?",
+   "text": "We design fully customized self drive itineraries tailored to your unique style—curated boutique stays, flexible pacing, and every detail backed by insider Italian expertise.",
+   "ticks": [
+    "Italian Specialists",
+    "Local Experts",
+    "7 Days Support",
+    "100% Flexible Planning"
+   ],
+   "buttons": [
+    "Build my custom tour",
+    "talk to a travel expert"
+   ]
+  },
+  "places": [
+   {
+    "title": "Tuscany",
+    "text": "Vineyard sunsets, historic hilltop towns, and rolling Chianti countryside accompanied by your personal escort and driver.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+   },
+   {
+    "title": "AMALFI COAST",
+    "text": "Dramatic coastal cliffs, picturesque seaside villages, and lemon groves navigated effortlessly with private transport.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-6abd110d5bd7c.webp"
+   },
+   {
+    "title": "ROME & THE VATICAN",
+    "text": "Ancient landmarks, iconic architecture, and vibrant city squares with a dedicated guide managing every queue and transfer.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/rome-the-vatican-6abd110e86bcb.webp"
+   },
+   {
+    "title": "FLORENCE",
+    "text": "Five colorful fishing villages linked by coastal trails and turquoise water.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/florence-6abd110e80e92.webp"
+   },
+   {
+    "title": "CINQUE TERRE",
+    "text": "Colorful cliffside villages and sweeping Mediterranean vistas made easy with smooth private logistics and expert tips.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+   },
+   {
+    "title": "SICILY",
+    "text": "Ancient Greek ruins, Mount Etna views, and rich culinary heritage explored in complete comfort with your dedicated host.",
+    "button": "Ask a Travel expert",
+    "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/sicily-6abd110f815bb.webp"
+   }
+  ],
+  "reviews": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/What-Our-Travelers-Say-scaled-1.webp",
+   "title": "What Our Travelers Say",
+   "rating": "Excellent • 456+ Reviews on Google",
+   "items": [
+    {
+     "quote": "“Driving through Tuscany was completely stress-free thanks to Go Italia Trips! The pre-mapped GPS routes and ZTL navigation tips made driving effortless. Best self-drive trip ever!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Jen-San-Fillippo.webp",
+     "name": "Michael Johnson",
+     "location": "California, USA",
+     "date": "March 2026"
+    },
+    {
+     "quote": "“The road trip itinerary was masterfully crafted! We explored hidden Tuscan villages and Amalfi coastal drives without any guesswork. The boutique stays were unforgettable.”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Cindy-Rigoli.webp",
+     "name": "Emily Davis",
+     "location": "Toronto, Canada",
+     "date": "August 2025"
+    },
+    {
+     "quote": "“Go Italia Trips gave us an authentic Italian road trip we’ll never forget! Having 7-day local support while driving our own route made all the difference. Highly recommended!”",
+     "photo": "https://goitaliatrips.com/wp-content/uploads/2026/08/Brendan-Tolley.webp",
+     "name": "John Smith",
+     "location": "London, UK",
+     "date": "April 2026"
+    }
+   ]
+  },
+  "easy": {
+   "title": "What Makes a Self Drive Trip With Us So Easy",
+   "text": "Drive Italy without the worry. Go Italia Trips handles the routes, the stays, and the logistics—no missed turns, no stress, just total freedom on the open road.",
+   "image": "https://goitaliatrips.com/wp-content/uploads/2026/08/group-tour-photo-683996700c667.webp",
+   "badge": "15,000+ Satisfied Travelers",
+   "badgeSub": "With Go Italy Trips",
+   "items": [
+    {
+     "title": "Expertly Planned Route Days",
+     "text": "Fully curated itineraries with authentic local highlights and hidden gems"
+    },
+    {
+     "title": "Your Rental Car Ready & Waiting on Arrival",
+     "text": "Vehicle transfers, coordinated hotel check-ins, and stress-free scheduling"
+    },
+    {
+     "title": "Transparent Pricing",
+     "text": "No hidden surprises or last-minute add-on costs"
+    }
+   ],
+   "box": {
+    "title": "7 Days On-Road Support",
+    "text": "Direct local assistance before, during, and after your trip"
+   },
+   "button": "Start Your Journey Now",
+   "diyLabel": "Common DIY Challenges",
+   "diyTitle": "Doing it Yourself",
+   "diy": [
+    {
+     "title": "Overwhelming Route Planning",
+     "text": "hours spent searching for the right roads"
+    },
+    {
+     "title": "No Priority Access",
+     "text": "Must book stays and restaurants"
+    },
+    {
+     "title": "Stressful Navigation",
+     "text": "Driving unfamiliar roads with limited signage"
+    },
+    {
+     "title": "Limited Local Knowledge",
+     "text": "Missing authentic Italian culture and local spots"
+    }
+   ],
+   "diyButton": "Let Us Handle It Instead"
+  },
+  "faq": {
+   "title": "Frequently Asked Questions (FAQ)",
+   "items": [
+    {
+     "q": "Do I need an International Driving Permit to self drive in Italy?",
+     "a": "Most visitors need a valid driver’s license along with an International Driving Permit. We’ll walk you through exactly what’s required for your nationality before you travel."
+    },
+    {
+     "q": "How difficult is driving in Italy?",
+     "a": "Highways are excellent and well signed. City centers can be trickier (look out for ZTL restricted zones) — our route notes flag every one so you know exactly where to park instead."
+    },
+    {
+     "q": "What type of vehicle do I get?",
+     "a": "You choose the class that suits your trip — compact, automatic, or premium — and we handle the booking and pickup logistics."
+    },
+    {
+     "q": "How far in advance should I book?",
+     "a": "We recommend booking 3–6 months ahead for peak season (May–September) to guarantee your preferred stays and vehicle class."
+    },
+    {
+     "q": "Are tolls and fuel included in the package?",
+     "a": "Vehicle rental and route planning are included; tolls and fuel are paid as you go, and we provide estimated costs upfront so there are no surprises."
+    }
+   ]
+  },
+  "offer": {
+   "bg": "https://goitaliatrips.com/wp-content/uploads/2026/08/Self-Drive-Exclusive.webp",
+   "eyebrow": "Exclusive Offer for Italy Self Drive Travelers",
+   "title": "Enjoy 50% Off Your Spot When You Book for 6 or More Guests!",
+   "text": "Planning an Italian road trip with family or friends? Group organizers receive 50% off their package rate when booking for 6 or more travelers—our reward to you for bringing everyone together.",
+   "button": "Claim Your Group Savings"
+  },
+  "experiences": {
+   "title": "Experiences Our Self Drive Guests Love",
+   "text": "An inside look at the breathtaking landscapes, authentic culture, and handpicked moments awaiting you along your custom Italian route.",
+   "items": [
+    {
+     "line1": "Amalfi",
+     "line2": "Coast Boat Cruise",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/amalfi-coast-boat-cruise-6abd1b993aadd.webp"
+    },
+    {
+     "line1": "Vatican Museums",
+     "line2": "Private Access",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-coastal-hike-6abd1b992f265.webp"
+    },
+    {
+     "line1": "Tuscan",
+     "line2": "Vineyard & Wine Tasting",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/tuscany-6abd110f888eb.webp"
+    },
+    {
+     "line1": "Venice",
+     "line2": "Gondola Ride",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/venice-gondola-6abd1b9aea45f.webp"
+    },
+    {
+     "line1": "Handmade",
+     "line2": "Pasta Cooking Class",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/handmade-pasta-cooking-class-6abd1b9a23db3.webp"
+    },
+    {
+     "line1": "Cinque Terre",
+     "line2": "Coastal Hike",
+     "image": "https://goitaliatrips.com/wp-content/uploads/2026/10/cinque-terre-6abd110d5784c.webp"
+    }
+   ]
+  },
+  "payments": {
+   "title": "Booking Your Italy Self Drive Trip, Made Simple and Secure",
+   "items": [
+    {
+     "title": "No More Route Headaches",
+     "text": "Transparent daily driving plans, no confusing directions.",
+     "img": null
+    },
+    {
+     "title": "Secure & Convenient",
+     "text": "Safe, easy and fully protected payment processing for your booking.",
+     "img": null
+    },
+    {
+     "title": "Instant Booking Confirmation",
+     "text": "Receive your trip confirmation the moment your booking is complete.",
+     "img": null
+    },
+    {
+     "title": "Flexible Payment Options",
+     "text": "Choose a convenient method that works best for your travel budget.",
+     "img": null
+    }
+   ],
+   "button": "Get Quote Now!"
+  },
+  "footer": "© 2026 Go Italia Trips. All rights reserved."
+ }
+}

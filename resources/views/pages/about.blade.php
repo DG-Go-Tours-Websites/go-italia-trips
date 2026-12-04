@@ -17,11 +17,27 @@
                 <div class="prose-ggt mt-5 text-sm">{!! \Illuminate\Support\Str::before($page->content, '<h2>') !!}</div>
             </div>
         </div>
+        {{-- What Sets Us Apart (copied from goitaliatrips.com/about-us/) --}}
+        <div class="mt-16 bg-brand-navy-dark py-14 text-white">
+            <div class="container-x">
+                <h2 class="text-center !font-sans !text-3xl !font-bold text-white">What Sets Us Apart</h2>
+                <ul class="mt-10 grid gap-6 md:grid-cols-3">
+                    @foreach([['Custom-Tailored Adventures', 'Personalized Italy tours designed around your travel style, pace, and preferences.'],
+                        ['Stress-Free Travel', 'Every detail is planned in advance, allowing you to relax and enjoy Italy with ease.'],
+                        ['A Personal Touch', 'Every traveler is unique, and we tailor each trip to fit your needs.']] as [$t, $d])
+                        <li class="flex flex-col rounded-lg border border-white/20 bg-white/5 p-6 text-center">
+                            <h3 class="!font-sans !text-xl !font-bold text-brand-gold">{{ $t }}</h3>
+                            <p class="mt-3 flex-1 text-sm">{{ $d }}</p>
+                            <button type="button" class="btn btn-primary mt-6 self-center" @click="$store.modal.show()">Get a Quote</button>
+                        </li>
+                    @endforeach
+                </ul>
+            </div>
+        </div>
         <div class="container-x mt-16 grid items-center gap-10 lg:grid-cols-2">
             <div>
                 <h2 class="!font-sans !text-2xl !font-bold text-brand-navy">Our Story</h2>
                 <div class="prose-ggt mt-4 text-sm">{!! \Illuminate\Support\Str::after($page->content, '</h2>') !!}</div>
-                <x-button class="mt-6" @click="$store.modal.show()">Get a Free Quote</x-button>
             </div>
             @if($hero('it-about-story') ?: $hero('it-site-story'))<x-picture :path="$hero('it-about-story') ?: $hero('it-site-story')" sizes="(min-width: 1024px) 40rem, 100vw" class="aspect-[16/9] w-full object-cover shadow-[12px_12px_0_var(--color-brand-navy)]"/>@endif
         </div>
@@ -30,7 +46,7 @@
     @include('partials.it.reviews')
     @include('partials.sections.banner')
     @include('partials.it.payments')
-    @include('partials.sections.partners')
+    @include('partials.sections.partners', ['newsletter' => false])
     @include('partials.it.guide')
     @include('partials.it.cta')
 @elseif(request()->routeIs('team'))
@@ -94,6 +110,7 @@
         @endforeach
     </section>
     @endif
+    @include('partials.it.reviews')
 @else
     <div class="container-x py-12"><div class="prose-ggt text-lg">{!! $content !!}</div>
         <p class="mt-8"><x-button @click="$store.modal.show()">Get a Free Quote</x-button></p>

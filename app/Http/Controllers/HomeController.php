@@ -20,7 +20,8 @@ class HomeController extends Controller
             'posts' => Post::published()->take(6)->get(),
             'testimonials' => Testimonial::active()->get(),
             'tourTypes' => TourType::active()->get(),
-            'packages' => Package::published()->orderByDesc('is_featured')->orderBy('sort')->with(['tourType', 'destination', 'images'])->get(),
+            // the home rows show the tours ticked 'Featured on the home page', in sort order (as on goitaliatrips.com)
+            'packages' => Package::published()->where('is_featured', true)->orderBy('sort')->with(['tourType', 'destination', 'images'])->get(),
             'seo' => Seo::make($page->seo_title, $page->meta_description, [
                 'image' => $page->og_image, 'noindex' => $page->noindex,
             ]),
