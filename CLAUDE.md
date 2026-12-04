@@ -21,7 +21,7 @@
 > shared platform; ignore Germany-specific details.
 
 - **Live (2026-12-03): https://observant-darkturquoise-crab-66.hostingersite.com** (temporary Hostinger site; check Admin > Maintenance mode for its state). App in `domains/<site>/app`, `public_html -> app/public`, DB on 127.0.0.1, sync queue, PHP 8.4 selected by the first line of the server's `public/.htaccess`. Deploy with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh` (direct upload; code is also on the public GitHub repo `xfranzce/go-italia-trips`, branch `main`; never commit secrets). goitaliatrips.com still runs the old WordPress site: do not deploy over it.
-- Design source: https://goitaliatrips.com/ (fonts Inter, Playfair Display, Montserrat (nav), Poppins (buttons); deep green, red #c83d24, gold #efc16d, cream #f7f2eb). The color token is still called `brand-navy` but holds the deep green.
+- Design source: https://goitaliatrips.com/ (fonts Inter, Playfair Display, Montserrat (nav), Poppins (buttons), and Playfair 2.0 (`font-playfair`, weight 600 only) for the By Cities / Traveler Types mega menu card titles; deep green, red #c83d24, gold #efc16d, cream #f7f2eb). The color token is still called `brand-navy` but holds the deep green.
 - Local: database `go_italia_trips`, run with `php artisan serve --port=8010` (APP_URL matches).
 - **Never** deploy this project with the Germany site's host settings.
 - Settings live in `config/brand.php` (was `config/gogermany.php`).
@@ -76,7 +76,7 @@ Google Ads landing-page site for one GoTour brand. Server-rendered Laravel 12 (P
 12. Rich text goes through `Html::clean()` on save (allow-list); output is `{!! !!}` only for that sanitised content.
 
 ## Deploying
-Live site (Hostinger) is updated with `GGT_SSH_PASSWORD=... bash scripts/deploy.sh "message"` (see docs/reference/DEPLOYMENT.md). After any local change, deploy it.
+Live site (Hostinger) is updated with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh "message"` (see docs/reference/DEPLOYMENT.md). After any local change, deploy it.
 
 ## Conventions
 - Logo: `<x-logo-mark>` (premium compass: double ring follows text colour, faceted red north / gold south needle; two-line "Go Germany" + tracked gold-ruled "TOURS" wordmark) + wordmark in the header/footer when no logo is uploaded in Site settings; files in `public/images/logo/` (svg + png, light and white versions) and the favicon is inline in `layouts/app.blade.php`.

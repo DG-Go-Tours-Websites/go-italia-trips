@@ -2,6 +2,7 @@
 @import '@fontsource-variable/inter/wght.css';
 @import '@fontsource-variable/playfair-display/wght.css';
 @import '@fontsource-variable/playfair-display/wght-italic.css';
+@import '@fontsource/playfair/latin-600.css';   /* the source's mega menu card titles use Playfair (2.0), not Playfair Display */
 @import '@fontsource-variable/montserrat/wght.css';
 @import '@fontsource/poppins/latin-400.css';
 @import '@fontsource/poppins/latin-500.css';
@@ -22,6 +23,7 @@
     --font-sans: Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif;
     --font-text: 'Inter Variable', Arial, sans-serif;
     --font-display: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
+    --font-playfair: 'Playfair', Georgia, 'Times New Roman', serif;
     --font-nav: Arial, 'Helvetica Neue', Helvetica, sans-serif;
     --font-ui: Arial, 'Helvetica Neue', Helvetica, sans-serif;
 

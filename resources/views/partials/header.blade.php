@@ -4,6 +4,10 @@
     $navPackages = \App\Models\Package::published()->get(['id', 'title', 'slug', 'nights', 'tour_type_id'])->groupBy('tour_type_id');
     // Destinations and Travel styles mega menus (image cards)
     $navDestinations = \App\Models\Destination::active()->get(['id', 'name', 'slug', 'tagline', 'summary', 'image']);
+    // By Cities menu: the six cities goitaliatrips.com shows, in its order (3 per column: Rome, Venice, Florence | Milan, Naples, Verona)
+    $menuOrder = ['rome', 'venice', 'florence', 'milan', 'naples', 'verona'];
+    $menuCities = $navDestinations->whereIn('slug', $menuOrder)->sortBy(fn ($d) => array_search($d->slug, $menuOrder))
+        ->concat($navDestinations->whereNotIn('slug', $menuOrder))->take(6)->values();
     $navStyles = \App\Models\TravelStyle::active()->get(['id', 'name', 'slug', 'tagline', 'summary', 'image']);
     $aboutLinks = [
         ['about', 'About Us', 'Who we are and how we plan your trip', 'it-site-story'],
@@ -111,7 +115,7 @@
                         </div>
                         <div class="pb-[30px] pl-4 pt-[15px] xl:pl-[31px]">
                             <div class="grid max-w-[867px] grid-flow-col grid-cols-2 grid-rows-3 gap-x-[21px] gap-y-5">
-                                @foreach($navDestinations->take(6) as $d)
+                                @foreach($menuCities as $d)
                                     <a href="{{ route('destinations.show', $d->slug) }}" class="group flex h-[102px] items-center gap-[15px] border border-[#e3d9c8] bg-white" @click="menu = null">
                                         {{-- the source menu uses its own city photos; other cities fall back to their page photo --}}
                                         @if(is_file(public_path('images/it/menu-city-'.$d->slug.'.webp')))
@@ -120,7 +124,7 @@
                                             <x-picture :path="$d->image" sizes="12rem" class="h-[100px] w-[34%] shrink-0 object-cover xl:w-[181px]"/>
                                         @endif
                                         <span class="min-w-0 pr-2">
-                                            <span class="block font-display text-xl font-semibold leading-[30px] text-[#8c121b] group-hover:underline xl:text-[25px]">{{ $d->name }}</span>
+                                            <span class="mt-2 block font-playfair text-xl font-semibold leading-[30px] text-[#8c121b] group-hover:underline xl:text-[25px]">{{ $d->name }}</span>
                                             <span class="mt-[3px] block font-sans text-[13px] leading-[19.5px] text-[#000502]">{{ $d->tagline }}</span>
                                         </span>
                                     </a>
@@ -155,7 +159,7 @@
                                 @endphp
                                 <a href="{{ route('travel-styles.show', $st->slug) }}" class="block min-h-[258px] border-b border-r border-[#e3ddd0] bg-[#f5f1e8] p-5 hover:bg-white" @click="menu = null">
                                     <span class="grid size-[42px] place-items-center rounded-full border border-[#01572a]" aria-hidden="true"><img src="{{ asset('images/it/menu-icon-'.$icon.'.svg') }}" alt="" width="20" height="20" loading="lazy" class="size-5"></span>
-                                    <span class="mt-[15px] block font-display text-lg font-semibold leading-6 text-[#01572a] xl:text-xl">{{ $st->slug === 'first-time-italy-visitors' ? 'First-Times Italy Visitor' : $st->name }}</span>
+                                    <span class="mt-[15px] block font-playfair text-lg font-semibold leading-6 text-[#01572a] xl:text-xl">{{ $st->slug === 'first-time-italy-visitors' ? 'First-Times Italy Visitor' : $st->name }}</span>
                                     <span class="mt-[18px] flex items-center gap-2.5 font-sans text-xs font-medium uppercase leading-tight tracking-[1.2px] text-[#181e2e]/70 before:h-px before:w-10 before:shrink-0 before:bg-linear-to-r before:from-transparent before:to-[#d4af37]">{{ $st->tagline }}</span>
                                     <span class="mt-[27px] block font-sans text-[13px] leading-[1.3] text-[#1f2535]/70">{{ $st->summary }}</span>
                                     <span class="mt-5 inline-flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-[1px] text-brand-red">Explore <x-icon name="arrow-right" class="h-3.5 w-3.5"/></span>
