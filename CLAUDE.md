@@ -13,7 +13,7 @@
 > Reviews are imported hidden. Not launch-ready: see `docs/reference/CONTENT_TO_CONFIRM.md`. The text below describes the
 > shared platform; ignore Germany-specific details.
 
-- **Live (2026-12-03): https://observant-darkturquoise-crab-66.hostingersite.com** (temporary Hostinger site, maintenance mode ON). App in `domains/<site>/app`, `public_html -> app/public`, DB on 127.0.0.1, sync queue, PHP 8.4 selected by the first line of the server's `public/.htaccess`. Deploy with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh` (direct upload; GitHub repo `xfranzce/go-italia-trips` is public and has NOT been pushed to). goitaliatrips.com still runs the old WordPress site: do not deploy over it.
+- **Live (2026-12-03): https://observant-darkturquoise-crab-66.hostingersite.com** (temporary Hostinger site; check Admin > Maintenance mode for its state). App in `domains/<site>/app`, `public_html -> app/public`, DB on 127.0.0.1, sync queue, PHP 8.4 selected by the first line of the server's `public/.htaccess`. Deploy with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh` (direct upload; code is also on the public GitHub repo `xfranzce/go-italia-trips`, branch `main`; never commit secrets). goitaliatrips.com still runs the old WordPress site: do not deploy over it.
 - Design source: https://goitaliatrips.com/ (fonts Inter, Playfair Display, Montserrat (nav), Poppins (buttons); deep green, red #c83d24, gold #efc16d, cream #f7f2eb). The color token is still called `brand-navy` but holds the deep green.
 - Local: database `go_italia_trips`, run with `php artisan serve --port=8010` (APP_URL matches).
 - **Never** deploy this project with the Germany site's host settings.

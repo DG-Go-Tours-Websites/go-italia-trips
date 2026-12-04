@@ -82,12 +82,5 @@ Use the PHP binary path hPanel shows for your PHP version. Enquiry emails and GH
 - Backups: hPanel backups plus a regular MySQL dump.
 - GHL: add the token/location to `.env`, `php artisan config:cache`, `php artisan ghl:setup`, `php artisan ghl:test`.
 
-## Current Hostinger deployment (shared hosting, SSH port 65002)
-- Site: `mediumturquoise-mosquito-631405.hostingersite.com`. App in `~/domains/<site>/app` (git clone of GitHub `main`); `public_html` is a **symlink to `app/public`**. Old folder backup: `~/domains/_old_public_html_mediumturquoise_backup`.
-- DB host on the server is `127.0.0.1` (the `srv*.hstgr.io` host rejects non-whitelisted IPs). `.env` exists only on the server.
-- The server CLI default is PHP 8.2 but the lockfile needs 8.4: use `/opt/alt/php84/usr/bin/php`. The web PHP version is forced by `AddHandler application/x-httpd-alt-php84___lsphp .php` at the top of `public/.htaccess` on the server (marked `skip-worktree`; not committed).
-- No Node on the server: run `npm run build` locally and upload `public/build` (gitignored).
-- Packages use soft deletes (Trash tab + bulk actions in admin, `PackageController::bulk`). Optional `rating` (0-5, REAL only; sample packages show a "sample rating" label) + `review_count`; `price_from` (current price) and optional `price_was` (the crossed-out "From $X pp" price above it, only when higher; admin labels: "From price" = price_was, "Current price" = price_from).
-- Blog posts: featured `image` (cards, home, top of post); `BlogImagesSeeder` fills empty images + a 3rd sample post (safe to re-run).
-- Testimonials have `name`, `location`, `source` (shown on the card); the three seeded ones are dummy and badged PLACEHOLDER.
-- Update: `GGT_SSH_PASSWORD=... bash scripts/deploy.sh "message"` (builds, commits, pushes, uploads build, pulls, migrates; server details in git-ignored `.deploy.env`).
+## Current Hostinger deployment
+Update with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh`: builds assets and uploads the committed files over SSH, then runs composer, migrate and optimize (it does not push to GitHub). Server details live in the git-ignored `.deploy.env`. The server selects PHP 8.4 by a line in its own `public/.htaccess`, which is never overwritten. `.env` exists only on the server.
