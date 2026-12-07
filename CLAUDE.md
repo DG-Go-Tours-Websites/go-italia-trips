@@ -76,7 +76,7 @@ Google Ads landing-page site for one GoTour brand. Server-rendered Laravel 12 (P
 12. Rich text goes through `Html::clean()` on save (allow-list); output is `{!! !!}` only for that sanitised content.
 
 ## Deploying
-Live site (Hostinger) is updated with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh "message"` (see docs/reference/DEPLOYMENT.md). After any local change, deploy it.
+Live site (Hostinger) is updated with `bash scripts/deploy.sh` (logs in with the SSH key `~/.ssh/hostinger_ed25519` on this PC, added in hPanel > SSH Access; `GIT_SSH_PASSWORD=...` still works as a fallback) (see docs/reference/DEPLOYMENT.md). After any local change, deploy it.
 
 ## Conventions
 - Logo: `<x-logo-mark>` (premium compass: double ring follows text colour, faceted red north / gold south needle; two-line "Go Germany" + tracked gold-ruled "TOURS" wordmark) + wordmark in the header/footer when no logo is uploaded in Site settings; files in `public/images/logo/` (svg + png, light and white versions) and the favicon is inline in `layouts/app.blade.php`.
