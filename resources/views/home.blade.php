@@ -55,11 +55,12 @@
 <section class="bg-[#f5f5f5] py-16 lg:pb-28 lg:pt-32" aria-labelledby="cat-title">
     <div class="container-x">
         <h2 id="cat-title" class="it-h2 text-center text-brand-navy">Choose A Category</h2>
-        <div class="mt-14 grid gap-8 lg:mt-20 lg:grid-cols-3 lg:gap-[30px]">
+        {{-- below lg: swipe carousel (one card + a peek on phones, two on tablets) with arrows + dots; 3-column grid on desktop --}}
+        <div class="-mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 pt-2 [scrollbar-width:none] lg:mx-0 lg:mt-20 lg:grid lg:grid-cols-3 lg:gap-[30px] lg:overflow-visible lg:p-0 [&::-webkit-scrollbar]:hidden" data-carousel="lg">
             @foreach(['self-drive' => 'Self Drive Tips', 'coach-tours' => 'Coach Tours', 'chauffeur-driven' => 'Chauffeur Driven'] as $slug => $title)
                 @continue(! isset($types[$slug]))
                 @php $t = $types[$slug]; @endphp
-                <article class="flex flex-col rounded-xl bg-white shadow-card lg:min-h-[742px]">
+                <article class="relative flex w-[86%] shrink-0 snap-center flex-col rounded-xl bg-white shadow-card sm:w-[calc(50%-0.5rem)] lg:min-h-[742px] lg:w-auto">
                     <div class="relative">
                         <img src="{{ asset('images/it/cat-'.$slug.'.webp') }}" alt="{{ $t->name }} in Italy" width="1344" height="768" loading="lazy" class="aspect-[443/220] w-full rounded-t-xl object-cover">
                         <img src="{{ asset('images/it/icon-cat-'.$slug.'.png') }}" alt="" width="114" height="114" loading="lazy" class="absolute -bottom-11 right-6 size-[7rem] rounded-full">
@@ -70,10 +71,13 @@
                         <p class="mt-2 flex items-center gap-2 text-sm"><img src="{{ asset('images/it/star-icons.webp') }}" alt="5 stars" width="83" height="14" loading="lazy">{{ ['self-drive' => 24, 'coach-tours' => 28, 'chauffeur-driven' => 25][$slug] }} reviews</p>
                         <div class="it-text mt-5 flex-1 border-t border-black/20 pt-6 text-base font-light leading-normal">{!! $t->description !!}</div>
                         <a href="{{ route('tours.show', $t->slug) }}" class="mt-6 self-start border-b-2 border-brand-navy pb-4 text-base font-bold text-brand-navy">More Info<span class="sr-only"> about {{ $t->name }} tours</span></a>
-                        <button type="button" class="btn btn-primary mt-6 w-full !text-xl" data-title="Get a quote: {{ $t->name }}" data-prefill="Interested in: {{ $t->name }} tours."
-                                @click="$store.modal.show({form:'package_quote', ...$el.dataset})">Get a Quote</button>
-                        <button type="button" class="btn mt-4 w-full bg-brand-gold !text-xl text-[#001C25] hover:bg-brand-gold-dark" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
-                                @click="$store.modal.show({form:'package_question', ...$el.dataset})">Ask Us A Question</button>
+                        {{-- two buttons side by side below lg, stacked on desktop --}}
+                        <div class="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-4">
+                            <button type="button" class="btn btn-primary w-full !min-h-12 !px-2 !text-[15px] leading-tight sm:!text-lg lg:!min-h-[3.375rem] lg:!text-xl" data-title="Get a quote: {{ $t->name }}" data-prefill="Interested in: {{ $t->name }} tours."
+                                    @click="$store.modal.show({form:'package_quote', ...$el.dataset})">Get a Quote</button>
+                            <button type="button" class="btn w-full bg-brand-gold !min-h-12 !px-2 !text-[15px] leading-tight text-[#001C25] hover:bg-brand-gold-dark sm:!text-lg lg:!min-h-[3.375rem] lg:!text-xl" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
+                                    @click="$store.modal.show({form:'package_question', ...$el.dataset})">Ask Us A Question</button>
+                        </div>
                     </div>
                 </article>
             @endforeach
