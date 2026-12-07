@@ -1,5 +1,5 @@
-{{-- SAVINGS BANNER (offer copied from the source site: confirm before launch) --}}
-<section class="pb-16 lg:pb-24" aria-labelledby="offer-title">
+{{-- SAVINGS BANNER (offer copied from the source site: confirm before launch) Hidden on phones (below md). --}}
+<section class="hidden pb-16 md:block lg:pb-24" aria-labelledby="offer-title">
     <div class="container-x">
         <div class="grid overflow-hidden rounded-xl bg-[#06360b] text-white lg:grid-cols-[626px_1fr] lg:min-h-[320px]">
             <div class="relative"><img src="{{ asset('images/it/offer.png') }}" alt="Italian harbour town" width="552" height="274" loading="lazy" class="h-full w-full object-cover object-right">
