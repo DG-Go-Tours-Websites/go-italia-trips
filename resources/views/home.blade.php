@@ -150,14 +150,14 @@
 
 <div class="cv-auto">@include('partials.it.reviews')</div>
 
-{{-- 10. GALLERY --}}
+{{-- 10. GALLERY (phones: swipe carousel with arrows + dots, data-carousel="sm"; mosaic grid from sm up) --}}
 <div class="cv-auto"><section class="py-16 text-center lg:py-28" aria-labelledby="gal-title">
     <div class="container-x">
         <h2 id="gal-title" class="!font-sans !text-4xl !font-extrabold text-brand-navy-soft lg:!text-[3.125rem]">Gallery</h2>
         <p class="mx-auto mt-5 max-w-[780px] !font-sans !font-normal text-lg leading-snug">Step into the beauty of Italy through our gallery. Each image captures stunning landscapes, rich culture, iconic cities, and the unforgettable moments that define an Italian journey.</p>
-        <ul class="mt-20 grid auto-rows-[270px] gap-5 sm:grid-flow-col sm:grid-cols-3 sm:grid-rows-[270px_270px_270px] sm:auto-rows-auto">
+        <ul class="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:mt-20 sm:grid sm:gap-5 sm:overflow-visible sm:px-0 sm:grid-flow-col sm:grid-cols-3 sm:grid-rows-[270px_270px_270px] [&::-webkit-scrollbar]:hidden" data-carousel="sm">
             @foreach([['rome', 'Rome', ''], ['venice', 'Venice', 'sm:row-span-2'], ['florence', 'Florence', 'sm:row-span-2'], ['amalfi', 'Amalfi Coast', ''], ['tuscany', 'Tuscany', ''], ['como', 'Lake Como', 'sm:row-span-2']] as [$stem, $label, $span])
-                <li class="group relative overflow-hidden {{ $span }}">
+                <li class="group relative h-[340px] w-[85%] shrink-0 snap-center overflow-hidden sm:h-auto sm:w-auto {{ $span }}">
                     @if($img = $m('it-site-'.$stem))<x-picture :path="$img->path" sizes="(min-width: 640px) 33vw, 100vw" class="h-full w-full object-cover transition duration-500 group-hover:scale-105"/>@endif
                     <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 text-left text-2xl text-white">{{ $label }}</span>
                 </li>
