@@ -30,7 +30,10 @@
     @if($faviconMedia)
         <link rel="icon" href="{{ $faviconMedia->url(min($faviconMedia->widths)) }}" type="image/webp">
     @else
-        <link rel="icon" href="{{ asset('images/logo/favicon-italy.png') }}" type="image/png">
+        {{-- copied from goitaliatrips.com (green Colosseum + palms, Group-8.png) --}}
+        <link rel="icon" href="{{ asset('images/logo/favicon-32.png') }}" sizes="32x32" type="image/png">
+        <link rel="icon" href="{{ asset('images/logo/favicon-192.png') }}" sizes="192x192" type="image/png">
+        <link rel="apple-touch-icon" href="{{ asset('images/logo/favicon-192.png') }}">
     @endif
 
     @foreach(\App\Support\Seo::fontPreloads() as $font)
