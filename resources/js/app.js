@@ -384,4 +384,13 @@ function initCounters() {
 }
 document.addEventListener('DOMContentLoaded', initCounters);
 
+// Travel date: a click anywhere on the field opens the calendar, not only the small icon.
+// Delegated, so it also covers the modal form. Compact forms start as type="text" to show a placeholder.
+document.addEventListener('click', (e) => {
+    const el = e.target.closest?.('input[name="travel_date"]');
+    if (!el) return;
+    el.type = 'date';
+    try { el.showPicker(); } catch { /* older browsers keep their own behaviour */ }
+});
+
 Alpine.start();
