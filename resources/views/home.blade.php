@@ -79,10 +79,10 @@
                         <h3 class="!font-sans !text-2xl !font-bold text-brand-navy">{{ $title }}</h3>
                         <p class="mt-2 flex items-center gap-2 !font-sans !font-normal text-lg text-brand-navy"><x-icon name="document" class="h-4 w-4"/>Custom Built Itinerary</p>
                         <div class="it-text mt-5 flex-1 border-t border-black/20 pt-6 text-base font-light leading-normal">{!! $t->description !!}</div>
-                        <a href="{{ route('tours.show', $t->slug) }}" class="mt-6 self-start border-b-2 border-brand-navy pb-4 text-base font-bold text-brand-navy">More Info</a>
+                        <a href="{{ route('tours.show', $t->slug) }}" class="mt-6 self-start border-b-2 border-brand-navy pb-4 text-base font-bold text-brand-navy">Explore {{ $t->name }}</a>
                         <button type="button" class="btn btn-primary mt-6 w-full !text-xl" data-title="Get a quote: {{ $t->name }}" data-prefill="Interested in: {{ $t->name }} tours."
                                 @click="$store.modal.show({form:'package_quote', ...$el.dataset})">Get a Quote</button>
-                        <button type="button" class="btn mt-4 w-full bg-brand-gold !text-xl text-white hover:bg-brand-gold-dark" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
+                        <button type="button" class="btn mt-4 w-full bg-brand-gold !text-xl text-brand-navy hover:bg-brand-gold-dark" data-title="Ask us a question" data-subtitle="{{ $t->name }} tours" data-prefill="Question about {{ $t->name }} tours: "
                                 @click="$store.modal.show({form:'package_question', ...$el.dataset})">Ask Us A Question</button>
                     </div>
                 </article>
@@ -121,7 +121,7 @@
                                     <h3 class="min-h-[3.5rem] !font-sans !text-[1.3125rem] !font-bold leading-snug text-brand-navy"><a href="{{ $package->url() }}">{{ $package->title }}</a></h3>
                                     <p class="mt-6 !font-sans !font-normal text-base">({{ $package->nights + 1 }} Days / {{ $package->nights }} Nights Tour)</p>
                                     <p class="mt-5 flex items-baseline justify-between gap-3 !font-sans !font-normal">
-                                        <s class="text-lg text-black/40">@if($package->hasSale())${{ number_format((float) $package->price_was) }}/pp @endif</s>
+                                        <s class="text-lg text-black/60">@if($package->hasSale())${{ number_format((float) $package->price_was) }}/pp @endif</s>
                                         @if($package->price_from)<span class="text-lg text-brand-navy">From <strong class="text-[1.625rem]">${{ number_format((float) $package->price_from) }}/pp</strong></span>@endif
                                     </p>
                                     <p class="mt-5 !font-sans text-base font-bold text-brand-navy">Package Inclusions:</p>

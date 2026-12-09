@@ -22,7 +22,7 @@ http.createServer((req, res0) => {
       return later(DELAY_STATIC, () => send(req, res, 200, { 'content-type': MIME[path.extname(file)] || 'application/octet-stream', 'content-length': s.size, 'cache-control': 'public, max-age=31536000, immutable' }, fs.createReadStream(file)));
     }
   }
-  const headers = { ...req.headers, host: '127.0.0.1:8000' }; delete headers['accept-encoding'];
+  const headers = { ...req.headers, host: req.headers.host || '127.0.0.1:8000' }; delete headers['accept-encoding'];
   const up = http.request({ host: '127.0.0.1', port: 8000, path: req.url, method: req.method, headers }, (u) => later(DELAY_HTML, () => send(req, res, u.statusCode, { ...u.headers }, u)));
   up.on('error', () => { res.writeHead(502); res.end(); }); req.pipe(up);
 }).listen(8001, '127.0.0.1', () => console.log('proxy up'));

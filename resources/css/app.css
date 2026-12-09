@@ -236,7 +236,7 @@ header.is-inner .main-nav [aria-current='page'] { color: #8c121b; }
 
 /* Header sizes measured on the source: home 103px, inner pages 110px, 75px once scrolled */
 .site-bar { padding-block: 1rem; transition: padding .5s ease-in-out; }
-.site-logo { height: 3rem; transition: height .5s ease-in-out; }
+.site-logo { aspect-ratio: 975 / 256; height: 3rem; transition: height .5s ease-in-out; }
 .site-spacer { height: 5rem; }
 @media (min-width: 64rem) {
     .site-logo { height: 4.75rem; }

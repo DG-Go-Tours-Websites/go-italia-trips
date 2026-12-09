@@ -47,7 +47,7 @@
             <ol class="mt-6">
                 @foreach($days as $day)
                     @php [$prefix, $name] = array_pad(explode(': ', $day['title'] ?? '', 2), 2, null); $body = trim(preg_replace('/Overnight:.*$/m', '', $day['body'] ?? '')); $night = preg_match('/Overnight:\s*(.+)$/m', $day['body'] ?? '', $m) ? trim($m[1]) : null; @endphp
-                    <li class="grid gap-4 pb-6 sm:grid-cols-[5rem_1fr]">
+                    <li class="grid gap-4 pb-6 sm:grid-cols-[5rem_1fr] [content-visibility:auto] [contain-intrinsic-size:auto_26rem]">
                         <p class="text-sm sm:pt-5">Day {{ $loop->iteration }}</p>
                         <div class="grid gap-6 border-brand-navy-dark sm:border-l-2 sm:pl-8 {{ ! empty($day['image']) ? 'lg:grid-cols-[24rem_1fr]' : '' }}">
                             @if(! empty($day['image']))<x-picture :path="$day['image']" sizes="(min-width: 1024px) 24rem, 100vw" class="aspect-[8/5] w-full self-start object-cover"/>@endif

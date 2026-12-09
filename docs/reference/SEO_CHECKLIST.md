@@ -8,7 +8,27 @@
 - Images: WebP, `srcset`, width/height set (no layout shift), lazy below the fold, hero preloaded, alt text mandatory in admin. Fonts self-hosted, `font-display: swap`, preloaded. About 30 KB gzipped JS and 15 KB CSS (brotli) on public pages. reCAPTCHA loads only when a form is used.
 - Security headers, HTTPS HSTS header when served over HTTPS, `.htaccess` compression and long caching for `/build`.
 
-## Lighthouse (latest run 2026-11-25, Lighthouse 13, Chrome headless)
+## Lighthouse (latest run 2026-12-09 on Go Italia Trips, Chrome headless; the runs below this block are the older Germany-era history)
+**2026-12-09 run (Go Italia Trips, local copy through `scripts/lighthouse-proxy.mjs`).** Pages: `/` and `/packages/chauffeured-rome-amalfi-coast`, each at mobile and desktop. **Nothing is below 90 after the fixes below.**
+
+| Page | Size | Perf | A11y | Best practices | SEO | LCP |
+|---|---|---|---|---|---|---|
+| `/` | Mobile | 96 | 100 | 100 | 100 | 1.1 s |
+| `/` | Desktop | 100 | 96 | 100 | 100 | 0.4 s |
+| `/packages/chauffeured-rome-amalfi-coast` | Mobile | 95 | 100 | 100 | 100 | 2.8 s |
+| `/packages/chauffeured-rome-amalfi-coast` | Desktop | 98 | 100 | 100 | 100 | 1.2 s |
+
+**Before the fixes:** package mobile performance **88** (LCP 3.7 s; also 88-91 on repeat runs), home accessibility/best practices/SEO 93/92/92, package best practices 96.
+**What was fixed:**
+- Package page mobile LCP: the itinerary's day photos (about 500 KB) were fetched at page load next to the hero photo, because they sit within Chrome's lazy-load distance. Each day row now has `content-visibility: auto` (+ `contain-intrinsic-size`), so only the rows near the screen load their photo (LCP 3.5 s to 2.8 s, score 88 to 95). Blocking those photos in a test gave the same result, which is how it was traced. Rule: a long list of photos below the hero needs `content-visibility: auto`, or it competes with the hero photo on slow connections.
+- Header logo: `logo-color.png` (117 KB) replaced by `logo-color.webp` (31 KB, 780x205); `.site-logo` carries `aspect-ratio: 975 / 256` (clears Lighthouse's "image aspect ratio" check).
+- Contrast: gold "Ask Us A Question" buttons now use dark text (white on gold was 1.7:1); struck-through "was" prices are `text-black/60` (was 2.8:1).
+- Link text: the home tour cards said "More Info" (3 links); they now read "Explore <tour type>". The "Our team of Italian locals" link in the intro is underlined (a link inside text needs more than colour).
+- Test proxy: `scripts/lighthouse-proxy.mjs` now forwards the visitor's Host header, so asset links stay on :8001 and Chrome no longer logs CORS errors (best practices reads 100, not the old 92-96).
+**Still open (not a score problem):** home desktop accessibility is 96 because of one `color-contrast` item: the active "Home" menu link is gold (#efc16d) while the header is transparent over the photo. Lighthouse reads the background as white; over the dark photo it is readable, but this was not verified in a browser. If it should be fixed, make the active link white with a gold underline on the transparent header (`resources/css/app.css`, `.main-nav [aria-current='page']`). Home mobile TBT is 170-250 ms (green, score 96-98).
+**How to run it for Italia:** MySQL running (XAMPP), then `APP_URL=http://127.0.0.1:8001 php artisan serve --host=127.0.0.1 --port=8000` and `node scripts/lighthouse-proxy.mjs`, then `npx lighthouse http://127.0.0.1:8001/ --preset=desktop` (omit `--preset` for mobile). Mobile package scores move by about 3 points between runs; run it three times. The live temporary host was not audited (the host answers Lighthouse with 403 on the Germany site; check PageSpeed Insights on the live URL instead).
+
+### Older runs (Go Germany Tours, 2026-11)
 **2026-11-25 run (after the Königssee hero photo + video swap, the package-row carousels, the white About partners strip and the per-country phone check): nothing below 90, no fixes needed.** Home mobile 100 (LCP 1.2 s, TBT 30 ms, CLS 0.012, Speed Index 1.5 s), home desktop 100 (CLS 0.018), package mobile 98 (LCP 2.5 s, CLS 0.001), package desktop 100; accessibility 100 and SEO 100 on all four; best practices 96 (proxy artefact, see below).
 
 **Latest run (after the font change to Manrope/Bodoni Moda, the AI photo refresh, the swapped hero/adventure videos, the 90/60px section padding and the hero overlay change): nothing below 90.** Home mobile 100 (LCP 1.2 s, TBT 10 ms, CLS 0), home desktop 100, package mobile 97 (LCP 2.5 s), package desktop 100; accessibility 100 and SEO 100 on all four; best practices 96 (proxy artefact, see below). No fixes were needed. The detailed table below is from the earlier run the same day.
