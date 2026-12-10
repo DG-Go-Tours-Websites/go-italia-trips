@@ -53,6 +53,11 @@ return [
         'instagram_url' => '',
         'youtube_url' => '',
         'notification_emails' => '',
+
+        // Admin brute-force protection (Admin > Login security).
+        'lockout_max_attempts' => '3',
+        'lockout_minutes' => '30',
+        'lockout_alert_emails' => '',
         'gtm_id' => '',
         'google_rating_enabled' => '0',   // Google rating badge in the home hero: OFF until the real rating is entered
         'google_rating' => '',
