@@ -1,16 +1,22 @@
 #!/usr/bin/env bash
-# Upload Go Italia Trips to its Hostinger site. Usage: GIT_SSH_PASSWORD='...' bash scripts/deploy.sh
+# Upload Go Italia Trips to its Hostinger site. Usage: bash scripts/deploy.sh
+# Logs in with the SSH key ~/.ssh/hostinger_ed25519 (or GIT_SSH_KEY); GIT_SSH_PASSWORD='...' still works as a fallback.
 # Files are copied straight to the server over SSH (nothing is pushed to GitHub). Server details come from
-# .deploy.env (git-ignored); the password is never stored. Commit your work first: only committed files are sent.
+# .deploy.env (git-ignored); no key or password is ever stored in the repo. Commit your work first: only committed files are sent.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source .deploy.env   # GIT_SSH_HOST, GIT_SSH_PORT, GIT_SSH_USER, GIT_REMOTE_APP, GIT_URL
-: "${GIT_SSH_PASSWORD:?Set GIT_SSH_PASSWORD}"
 
-ASK="$(mktemp)"; trap 'rm -f "$ASK"' EXIT
-printf '#!/bin/sh\necho "$GIT_SSH_PASSWORD"\n' > "$ASK"; chmod +x "$ASK"
-export SSH_ASKPASS="$ASK" SSH_ASKPASS_REQUIRE=force DISPLAY=x GIT_SSH_PASSWORD
-SSH=(ssh -p "$GIT_SSH_PORT" -o PubkeyAuthentication=no "$GIT_SSH_USER@$GIT_SSH_HOST")
+KEY="${GIT_SSH_KEY:-$HOME/.ssh/hostinger_ed25519}"; ASK=""; trap '[ -n "$ASK" ] && rm -f "$ASK" || true' EXIT
+if [ -n "${GIT_SSH_PASSWORD:-}" ]; then
+  ASK="$(mktemp)"; printf '#!/bin/sh\necho "$GIT_SSH_PASSWORD"\n' > "$ASK"; chmod +x "$ASK"
+  export SSH_ASKPASS="$ASK" SSH_ASKPASS_REQUIRE=force DISPLAY=x GIT_SSH_PASSWORD
+  SSH=(ssh -p "$GIT_SSH_PORT" -o PubkeyAuthentication=no "$GIT_SSH_USER@$GIT_SSH_HOST")
+elif [ -f "$KEY" ]; then
+  SSH=(ssh -p "$GIT_SSH_PORT" -i "$KEY" -o IdentitiesOnly=yes -o BatchMode=yes "$GIT_SSH_USER@$GIT_SSH_HOST")
+else
+  echo "No SSH key at $KEY and no GIT_SSH_PASSWORD set" >&2; exit 1
+fi
 PHP=/opt/alt/php84/usr/bin/php
 
 echo "== build assets"; npm run build >/dev/null

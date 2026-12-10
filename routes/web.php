@@ -38,6 +38,22 @@ Route::get('/guides/{post:slug}', [BlogController::class, 'show'])->name('blog.s
 Route::post('/enquiry', [EnquiryController::class, 'store'])->middleware('throttle:enquiries')->name('enquiry.store');
 Route::get('/thank-you', [EnquiryController::class, 'thankYou'])->name('thank-you');
 
+// goitaliatrips.com (WordPress) URLs -> the pages here, so old links and ads keep working.
+foreach (['/about-us' => '/about', '/contact-us' => '/contact', '/frequently-asked-questions' => '/faqs', '/meet-the-team' => '/meet-our-team', '/blog' => '/guides',
+    '/self-drive' => '/tours/self-drive', '/chauffeur-driven' => '/tours/chauffeur-driven', '/coach-tours' => '/tours/coach-tours', '/new-coach-tours' => '/tours/coach-tours',
+    '/cities' => '/destinations', '/traveler-types' => '/travel-styles',
+    '/winter-wonders-why-iceland-is-the-ultimate-cold-weather-destination-2' => '/guides/10-must-see-destinations-on-your-italian-road-trip',
+    '/discovering-icelands-hidden-gems-beyond-the-tourist-trails' => '/guides/a-taste-of-italy-must-try-dishes-and-regional-food-experiences',
+    '/top-10-must-see-destinations-in-iceland-for-first-time-travelers' => '/guides/how-to-plan-the-perfect-italian-honeymoon-tips-and-top-destinations'] as $from => $to) {
+    Route::permanentRedirect($from, $to);
+}
+Route::get('/city/{slug}', fn (string $slug) => redirect('/destinations/'.$slug, 301))->where('slug', '[a-z0-9-]+');
+Route::get('/traveler-types/{slug}', fn (string $slug) => redirect('/travel-styles/'.$slug, 301))->where('slug', '[a-z0-9-]+');
+Route::get('/package/{slug}', fn (string $slug) => redirect('/packages/'.$slug, 301))->where('slug', '[a-z0-9-]+');
+
+// The Google Ads landing pages copied from goitaliatrips.com (own slim header and footer).
+Route::get('/{slug}', [\App\Http\Controllers\LandingController::class, 'show'])->whereIn('slug', \App\Http\Controllers\LandingController::SLUGS)->name('landing.show');
+
 Route::get('/sitemap.xml', [SitemapController::class, 'sitemap'])->name('sitemap');
 Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
 

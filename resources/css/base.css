@@ -1,0 +1,260 @@
+/* Fonts used by goitaliatrips.com, self-hosted. */
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource-variable/playfair-display/wght.css';
+@import '@fontsource-variable/playfair-display/wght-italic.css';
+@import '@fontsource/playfair/latin-600.css';   /* the source's mega menu card titles use Playfair (2.0), not Playfair Display */
+@import '@fontsource-variable/montserrat/wght.css';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+
+
+/*
+ |----------------------------------------------------------------------
+ | DESIGN TOKENS: the ONLY place to change when re-skinning a brand.
+ | See docs/reference/DESIGN_SYSTEM.md
+ |----------------------------------------------------------------------
+ | Brand palette (Germany): flag red, sunflower gold, deep space blue,
+ | vanilla custard, vivid tangerine.
+ | Contrast notes (WCAG AA): white on red 4.9:1, navy on gold/custard/white
+ | > 9:1. Tangerine is for borders and fills behind NAVY text only.
+ */
+@theme {
+    --font-sans: Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif;
+    --font-text: 'Inter Variable', Arial, sans-serif;
+    --font-display: 'Playfair Display Variable', Georgia, 'Times New Roman', serif;
+    --font-playfair: 'Playfair', Georgia, 'Times New Roman', serif;
+    --font-nav: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    --font-ui: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+
+    --color-brand-custard: #ede3cf;
+    --color-brand-gold: #efc16d;
+    --color-brand-red: #c83d24;
+    --color-brand-navy: #173d1a;   /* the site's deep green (token name kept from the shared codebase) */
+    --color-brand-tangerine: #ef725e;
+
+    /* Derived tones */
+    --color-brand-custard-light: #f7f2eb;
+    --color-brand-cream: #f7f2eb;   /* section background (cards keep custard-light) */
+    --color-brand-navy-dark: #022005;
+    --color-brand-navy-soft: #01572a;
+    --color-brand-red-dark: #a8311c;
+    --color-brand-gold-dark: #dca94f;
+    --color-ink: #333333;
+    --color-ink-soft: #555555;
+
+    --breakpoint-xs: 30rem;
+
+    --radius-card: .5rem;
+    --shadow-card: 0 12px 32px -20px rgb(23 61 26 / 0.35);
+
+    --animate-fade-up: fade-up 0.4s ease-out both;
+    @keyframes fade-up {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: none; }
+    }
+}
+
+@layer base {
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+        font-family: var(--font-sans);
+        color: var(--color-ink);
+        background: #fff;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; letter-spacing: -0.005em; font-weight: 600; }
+    h1 { font-weight: 500; font-size: 2.25rem; }
+    @media (min-width: 40rem) { h1 { font-size: 3rem; } }
+    /* Cormorant runs small: bump the default heading scale so it reads like the reference */
+    h2 { font-size: 2.125rem; } h3 { font-size: 1.5rem; }
+    @media (min-width: 40rem) { h2 { font-size: 2.75rem; } }
+    :focus-visible { outline: 3px solid var(--color-brand-tangerine); outline-offset: 2px; border-radius: 4px; }
+    img { height: auto; }
+    /* Tailwind v4 no longer shows the hand cursor on buttons */
+    button:not(:disabled), [role='button']:not(:disabled), summary { cursor: pointer; }
+    @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+}
+
+@layer components {
+    .container-x { width: 100%; max-width: 1390px; margin-inline: auto; padding-inline: 1rem; }
+    @media (min-width: 40rem) { .container-x { padding-inline: 1.5rem; } }
+
+    .prose-ggt { max-width: 65ch; }
+    .prose-ggt > * + * { margin-top: 1rem; }
+    .prose-ggt h2 { font-size: 1.5rem; margin-top: 2rem; }
+    .prose-ggt h3 { font-size: 1.2rem; margin-top: 1.5rem; }
+    .prose-ggt ul { list-style: disc; padding-left: 1.25rem; }
+    .prose-ggt ol { list-style: decimal; padding-left: 1.25rem; }
+    .prose-ggt a { color: var(--color-brand-red-dark); text-decoration: underline; }
+
+    .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+        font-family: var(--font-ui); font-weight: 500; font-size: .875rem; letter-spacing: .06em;
+        border-radius: 3px; padding: .85rem 1.75rem; min-height: 2.75rem;
+        transition: background-color .2s, color .2s, border-color .2s; cursor: pointer; text-align: center;
+        line-height: 1.2;
+    }
+    .btn-primary { background: var(--color-brand-red); color: #fff; } /* CTA red (chosen by the client) */
+    .btn-primary:hover { background: var(--color-brand-red-dark); }
+    .btn-gold { background: var(--color-brand-gold); color: var(--color-brand-navy); }
+    .btn-gold:hover { background: var(--color-brand-gold-dark); }
+    .btn-outline { border: 2px solid var(--color-brand-navy); color: var(--color-brand-navy); background: transparent; }
+    .btn-outline:hover { background: var(--color-brand-navy); color: #fff; }
+    .btn-outline-light { border: 2px solid #fff; color: #fff; }
+    .btn-outline-light:hover { background: #fff; color: var(--color-brand-navy); }
+    .btn-sm { padding: .6rem 1.1rem; min-height: 2.5rem; font-size: .75rem; }
+    .btn.text-lg { font-size: .875rem; }
+
+    .field-label { display: block; font-weight: 700; font-size: .875rem; margin-bottom: .25rem; }
+    .field-input {
+        width: 100%; border: 2px solid #c9d3d9; border-radius: .5rem; background: #fff; color: var(--color-ink);
+        padding: .6rem .75rem; min-height: 2.75rem; font-size: 1rem; /* 16px stops iOS zoom */
+    }
+    .field-input:focus { border-color: var(--color-brand-tangerine); outline: none; box-shadow: 0 0 0 3px rgb(247 127 0 / .3); }
+    .field-input[aria-invalid='true'] { border-color: var(--color-brand-red); }
+    .field-error { color: var(--color-brand-red-dark); font-size: .875rem; font-weight: 700; margin-top: .25rem; }
+
+    .card { background: #fff; border-radius: var(--radius-card); box-shadow: 0 1px 2px rgb(23 61 26 / .06), 0 12px 32px -20px rgb(23 61 26 / .35); overflow: hidden; }
+    .card img { transition: transform 1s ease; }
+    .card:hover img { transform: scale(1.04); }
+
+    /* Editorial eyebrow: small caps label with a leading rule */
+    .eyebrow { display: inline-flex; align-items: center; gap: .75rem; font-weight: 700; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; }
+    .eyebrow::before { content: ''; width: 1.75rem; height: 1px; background: currentColor; }
+    .eyebrow.centered::after { content: ''; width: 1.75rem; height: 1px; background: currentColor; }
+
+    /* Germany accent: thin black-red-gold flag rule (navy stands in for black) */
+    .flag-rule { display: block; width: 3.5rem; height: 3px; margin-top: 1.25rem; background: linear-gradient(to right, var(--color-brand-navy) 0 33.3%, var(--color-brand-red) 33.3% 66.6%, var(--color-brand-gold) 66.6%); }
+    .flag-rule.centered { margin-inline: auto; }
+
+    /* Large step numerals (01, 02, 03) */
+    .step-num { font-family: var(--font-display); font-weight: 500; font-size: 3.5rem; line-height: 1; color: var(--color-brand-red); }
+    [x-cloak] { display: none !important; }
+}
+
+/* Scrolling destination ticker (pauses on hover, static for reduced motion) */
+@layer components {
+    .marquee { overflow: hidden; }
+    .marquee-track { display: flex; width: max-content; animation: marquee 60s linear infinite; will-change: transform; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } .marquee-track [aria-hidden='true'] { display: none; } }
+}
+
+/* Hand-drawn highlight underline that draws itself in */
+.hl-underline path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: hl-draw 1.1s .5s ease-out forwards; }
+@keyframes hl-draw { to { stroke-dashoffset: 0; } }
+
+/* "Why book" collage: gentle floating second photo */
+@keyframes why-float { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-12px) rotate(1deg); } }
+.why-float { animation: why-float 7s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .why-float { animation: none; } }
+
+/* Alps banner: slow cinematic zoom */
+@keyframes banner-zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+.banner-zoom { animation: banner-zoom 28s ease-in-out infinite alternate; transform-origin: 60% 55%; }
+@media (prefers-reduced-motion: reduce) { .banner-zoom { animation: none; } }
+
+/* Scroll reveal (see initReveal in app.js): hidden state, then the section gets .rv-in when it scrolls into view */
+@media (prefers-reduced-motion: no-preference) {
+    [data-reveal] { overflow-x: clip; }
+    .rv { opacity: 0; transition: opacity .85s cubic-bezier(.22, .7, .2, 1) var(--rv-d, 0ms), transform .85s cubic-bezier(.22, .7, .2, 1) var(--rv-d, 0ms), filter .85s ease var(--rv-d, 0ms); will-change: opacity, transform; }
+    .rv-up { transform: translateY(2.5rem); }
+    .rv-rise { transform: translateY(4rem) scale(.96); }
+    .rv-left { transform: translateX(-2.5rem); }
+    .rv-right { transform: translateX(2.5rem); }
+    .rv-zoom { transform: scale(.92); }
+    .rv-blur { transform: translateY(1.5rem); filter: blur(10px); }
+    .rv-pop { transform: scale(.6) rotate(-8deg); transition-timing-function: cubic-bezier(.34, 1.56, .64, 1); }
+    .rv-in .rv { opacity: 1; transform: none; filter: none; }
+}
+
+/* Hero sparkles: small gold four-point stars that fade in and out (home fairytale hero) */
+.sparkle { position: absolute; width: 1rem; height: 1rem; background: var(--color-brand-gold-dark); opacity: 0;
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+@media (prefers-reduced-motion: no-preference) { .sparkle { animation: twinkle 4.8s ease-in-out infinite; } }
+@media (prefers-reduced-motion: reduce) { .sparkle { opacity: .55; } }
+@keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(.4) rotate(0deg); } 45%, 55% { opacity: .9; transform: scale(1) rotate(20deg); } }
+
+/* Home page sections (not the hero): 90px top/bottom, 60px left/right from tablet width up (unlayered so it wins over py-* utilities) */
+@media (min-width: 40rem) { .home-sec, .home-secs > section { padding: 90px 60px; } }
+@media (min-width: 40rem) { .home-sec.home-sec-flush { padding-inline: 0; } }
+
+/* Home hero quiz as on goitaliatrips.com: white card with a thick red frame (unlayered so it beats the component's utilities) */
+.quiz-light #quote { background: #fff; border: 6px solid var(--color-brand-red); border-radius: 4px; color: #222; backdrop-filter: none; }
+.quiz-light #quote #quiz-title, .quiz-light #quote #quiz-title ~ p { display: none; }
+.quiz-light #quote .text-white, .quiz-light #quote [class*='text-white/'], .quiz-light #quote .text-brand-gold { color: #222; }
+.quiz-light #quote .btn { color: #fff; }
+.quiz-light #quote, .quiz-light #quote [x-ref], .quiz-light #quote > div { min-height: 0 !important; }
+.quiz-light #quote [role='progressbar'] { background: #eee; }
+.quiz-light #quote .bg-white\/10 { background: #fff; border-color: #d8d8d8; }
+
+/* goitaliatrips.com has no flag rule under headings and no ruled eyebrow labels */
+.flag-rule { display: none; }
+.eyebrow::before, .eyebrow.centered::after { display: none; }
+/* goitaliatrips.com exact measurements (unlayered so they beat the shared component styles) */
+.container-x { max-width: calc(1390px + 3rem); }
+p, .it-text { font-family: var(--font-text); }
+p:not([class*='font-bold']):not([class*='font-semibold']) { font-weight: 300; }
+.btn { font-family: var(--font-ui); font-weight: 400; letter-spacing: 0; border-radius: 4px; font-size: 1.0625rem; min-height: 3.375rem; padding: .75rem 1.75rem; }
+.btn-sm { font-size: .875rem; min-height: 2.5rem; padding: .5rem 1rem; }
+.it-h2 { font-family: var(--font-sans) !important; font-size: 1.75rem !important; font-weight: 700 !important; line-height: 1.2; }
+@media (min-width: 64rem) { .it-h2 { font-size: 2.5rem !important; } }
+
+/* Quiz box: white with a thick red frame, question centred, square tiles, no progress bar */
+.quiz-light #quote { border: 7px solid var(--color-brand-red); border-radius: 0; box-shadow: none; min-height: 0 !important; }
+.quiz-light #quote > div { padding: 1rem 1.5rem 2.25rem; }
+.quiz-light #quote [role='progressbar'], .quiz-light #quote p[class*='tracking'] { display: none; }
+.quiz-light #quote .mt-6 { margin-top: .25rem; }
+.quiz-light #quote p.font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
+.quiz-light #quote .rounded-2xl { border-radius: 0; }
+.quiz-light #quote .quiz-tiles > * { min-height: 7.6rem; border: 1px solid #ccc; font-weight: 400; }
+.quiz-light #quote .quiz-tiles > * span:last-child { font-weight: 400; font-size: 1.0625rem; }
+.quiz-light #quote .font-display { font-family: var(--font-text); font-size: 1.125rem; font-weight: 700; text-align: center; }
+    /* Top menu: gold for the current / open item over the photo, red once the bar is solid */
+    .main-nav > a:hover, .main-nav > div > span > a:hover, .main-nav > div > button:hover,
+    .main-nav [aria-current='page'], .main-nav .is-open { color: var(--color-brand-gold); }
+    header.is-solid .main-nav > a:hover, header.is-solid .main-nav > div > span > a:hover, header.is-solid .main-nav > div > button:hover,
+    header.is-solid .main-nav [aria-current='page'], header.is-solid .main-nav .is-open { color: var(--color-brand-red); }
+/* Quiz answer tiles only (not the form fields): centred, also when a question has fewer than four options */
+.quiz-light #quote .quiz-tiles { display: flex; flex-wrap: wrap; justify-content: center; }
+.quiz-light #quote .quiz-tiles > * { width: calc((100% - 0.75rem) / 2); }
+@media (min-width: 40rem) { .quiz-light #quote .quiz-tiles > * { width: calc((100% - 2.25rem) / 4); } }
+/* Mega menu: the source shows Arial body copy with Playfair headings */
+.mega-panel.mega-panel p { font-family: var(--font-sans); font-weight: 400; }
+.mega-panel.mega-panel p.font-display { font-family: var(--font-display); font-weight: 500; }
+header.is-solid .main-nav > a[data-home][aria-current='page']:not(:hover) { color: inherit; } /* Home stays green, as on the source */
+header.is-inner .main-nav [aria-current='page'] { color: #8c121b; }
+
+/* Header sizes measured on the source: home 103px, inner pages 110px, 75px once scrolled */
+.site-bar { padding-block: 1rem; transition: padding .5s ease-in-out; }
+.site-logo { aspect-ratio: 975 / 256; height: 3rem; transition: height .5s ease-in-out; }
+.site-spacer { height: 5rem; }
+@media (min-width: 64rem) {
+    .site-logo { height: 4.75rem; }
+    .site-spacer { height: 6.75rem; }
+    .is-shrunk .site-logo { height: 41px; }
+    .is-shrunk .site-bar { padding-block: 17px; }
+}
+@media (min-width: 80rem) {
+    .site-bar { padding-block: 5px; }
+    .site-logo { height: 92px; }
+    .is-inner .site-bar { padding-block: 12.5px; }
+    .is-inner .site-logo { height: 85px; }
+    .is-shrunk .site-bar, .is-shrunk.is-inner .site-bar { padding-block: 17px; }
+    .is-shrunk .site-logo, .is-shrunk.is-inner .site-logo { height: 41px; }
+    .site-spacer { height: 110px; }
+    .main-nav { gap: 30px; padding-right: 15px; }
+    .is-inner .main-nav { gap: 20px; padding-right: 10px; }
+}
+.is-inner .main-nav [data-caret]::after { content: ''; display: inline-block; margin-left: 6px; margin-right: 5px; vertical-align: middle; border: 5px solid transparent; border-top-color: currentColor; border-bottom-width: 0; }
+
+
+/* Below-the-fold home blocks: the browser skips their style/layout work until they are near the screen
+   (cut mobile Total Blocking Time; see docs/reference/SEO_CHECKLIST.md). `auto` remembers the real height once shown. */
+.cv-auto { content-visibility: auto; contain-intrinsic-size: auto 900px; }

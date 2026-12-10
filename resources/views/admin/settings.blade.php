@@ -34,6 +34,7 @@
         <p class="text-sm text-ink-soft sm:col-span-2">Only enter your <strong>real</strong> Google rating, as shown on your Google Business Profile. The badge stays hidden until you tick the box and enter a rating.</p>
         <x-admin.field name="google_rating_enabled" label="Show the Google rating badge" type="checkbox" :value="($site['google_rating_enabled'] ?? '0') === '1'" class="sm:col-span-2"/>
         <x-admin.field name="google_rating" label="Rating out of 5" type="number" step="0.1" :value="$site['google_rating']" placeholder="e.g. 4.9"/>
+        <x-admin.field name="google_reviews_count" label="Number of Google reviews (shown as Excellent • N+ reviews)" type="number" :value="$site['google_reviews_count'] ?? ''" placeholder="e.g. 182"/>
         <x-admin.field name="google_reviews_url" label="Link to your Google reviews (optional)" :value="$site['google_reviews_url']" placeholder="https://g.page/..." help="If set, the badge links there."/>
     </section>
 

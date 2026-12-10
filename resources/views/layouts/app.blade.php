@@ -30,7 +30,10 @@
     @if($faviconMedia)
         <link rel="icon" href="{{ $faviconMedia->url(min($faviconMedia->widths)) }}" type="image/webp">
     @else
-        <link rel="icon" href="{{ asset('images/logo/favicon-italy.png') }}" type="image/png">
+        {{-- copied from goitaliatrips.com (green Colosseum + palms, Group-8.png) --}}
+        <link rel="icon" href="{{ asset('images/logo/favicon-32.png') }}" sizes="32x32" type="image/png">
+        <link rel="icon" href="{{ asset('images/logo/favicon-192.png') }}" sizes="192x192" type="image/png">
+        <link rel="apple-touch-icon" href="{{ asset('images/logo/favicon-192.png') }}">
     @endif
 
     @foreach(\App\Support\Seo::fontPreloads() as $font)
@@ -62,14 +65,23 @@
 {!! \App\Support\Snippets::render('body_start') !!}
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:bg-white focus:p-3 focus:m-2 focus:rounded">Skip to content</a>
 
-@include('partials.header')
+{{-- Ads landing pages (landing/show) have their own slim header and footer, as on goitaliatrips.com --}}
+@hasSection('landing')
+    @include('landing.header')
+@else
+    @include('partials.header')
+@endif
 
 <main id="main" class="flex-1">
     @yield('content')
 </main>
 
-@include('partials.footer')
+@hasSection('landing')
+    @include('landing.footer')
+@else
+    @include('partials.footer')
     @include('partials.it.sticky-bar')
+@endif
 @include('partials.modal')
 
 @stack('scripts')

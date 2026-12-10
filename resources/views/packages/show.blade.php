@@ -11,15 +11,17 @@
 @section('flush_footer', '1')
 @section('content')
 {{-- Tour page, laid out like goitaliatrips.com/package/{tour}/ --}}
-@include('partials.it-hero', ['heroImage' => $package->coverPath(), 'title' => $package->title, 'lead' => $package->summary, 'highlight' => null, 'variant' => 'tour',
+@include('partials.it-hero', ['heroImage' => $package->coverPath(), 'title' => $package->title, 'lead' => trim(strip_tags(html_entity_decode((string) $package->description))) ?: $package->summary, 'highlight' => null, 'variant' => 'tour', 'trust' => true, 'quiz' => false,
     'crumbs' => [['Home', route('home')], ['Packages', route('packages.index')], [$package->title, null]]])
 
 <dl class="grid gap-6 bg-brand-navy-dark py-6 text-center text-white sm:grid-cols-3">
-    @foreach([['clock', 'Duration', ($package->nights + 1).' Days / '.$package->nights.' Nights Tour'], ['document', 'Price', $package->priceLabel()], ['pin', 'Tour style', $package->tourType->name]] as [$ic, $label, $value])
+    @foreach([['clock', 'Duration', ($package->nights + 1).' Days / '.$package->nights.' Nights Tour'],
+        ['document', 'Price', $package->price_from ? '$'.number_format((float) $package->price_from) : $package->priceLabel()],
+        $package->booked_today ? ['users', 'People going', $package->booked_today.'+ Booked'] : ['pin', 'Tour style', $package->tourType->name]] as [$ic, $label, $value])
         <div class="{{ $loop->first ? '' : 'sm:border-l sm:border-white/20' }}">
             <x-icon :name="$ic" class="mx-auto h-8 w-8"/>
             <dt class="mt-2 font-bold uppercase">{{ $label }}</dt>
-            <dd class="mt-2 text-brand-gold">{{ $value }}@if($label === 'Price' && $package->hasSale()) <s class="ml-2 text-xs text-white/60">{{ $package->wasLabel() }}</s>@endif</dd>
+            <dd class="mt-2 text-brand-gold">{{ $value }}</dd>
         </div>
     @endforeach
 </dl>
@@ -27,9 +29,9 @@
 @php
     $days = collect($package->itinerary ?? []);
     $highlights = $package->highlightItems();
-    $overnights = $days->map(fn ($d, $i) => preg_match('/Overnight:\s*(.+)$/m', $d['body'] ?? '', $m) ? ['Day '.($i + 1), trim($m[1])] : null)->filter()->values();
     $map = $package->images->first(fn ($i) => str_starts_with((string) $i->alt, 'Route map')) ?? $package->images->skip(1)->first();
-    $tabs = array_filter(['details' => $days->isNotEmpty() ? 'Itinerary Details' : null, 'highlights' => $highlights ? 'Tour Highlights' : null, 'overnights' => $overnights->isNotEmpty() ? 'Overnights' : null,
+    // as on goitaliatrips.com the Overnights tab shows the Accommodations text
+    $tabs = array_filter(['details' => $days->isNotEmpty() ? 'Itinerary Details' : null, 'highlights' => $highlights ? 'Tour Highlights' : null, 'overnights' => filled($package->accommodations) ? 'Overnights' : null,
         'includes' => $package->inclusions || $package->exclusions ? 'Package Includes' : null, 'map' => $map ? 'Map' : null]);
 @endphp
 <section class="py-12 sm:py-16" aria-labelledby="itinerary-title" x-data="{ tab: '{{ array_key_first($tabs) }}' }">
@@ -46,15 +48,14 @@
             <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Itinerary Details</h3>
             <ol class="mt-6">
                 @foreach($days as $day)
-                    @php [$prefix, $name] = array_pad(explode(': ', $day['title'] ?? '', 2), 2, null); $body = trim(preg_replace('/Overnight:.*$/m', '', $day['body'] ?? '')); $night = preg_match('/Overnight:\s*(.+)$/m', $day['body'] ?? '', $m) ? trim($m[1]) : null; @endphp
+                    @php [$prefix, $name] = array_pad(explode(': ', $day['title'] ?? '', 2), 2, null); $paras = array_filter(array_map('trim', preg_split('/\R/', (string) ($day['body'] ?? '')))); @endphp
                     <li class="grid gap-4 pb-6 sm:grid-cols-[5rem_1fr] [content-visibility:auto] [contain-intrinsic-size:auto_26rem]">
                         <p class="text-sm sm:pt-5">Day {{ $loop->iteration }}</p>
                         <div class="grid gap-6 border-brand-navy-dark sm:border-l-2 sm:pl-8 {{ ! empty($day['image']) ? 'lg:grid-cols-[24rem_1fr]' : '' }}">
                             @if(! empty($day['image']))<x-picture :path="$day['image']" sizes="(min-width: 1024px) 24rem, 100vw" class="aspect-[8/5] w-full self-start object-cover"/>@endif
                             <div>
                                 <h4 class="!font-sans text-lg font-normal uppercase">{{ $name ?? $prefix }}</h4>
-                                <p class="mt-3 max-w-xl text-sm">{{ $body }}</p>
-                                @if($night)<p class="mt-3 text-sm">Overnight: {{ $night }}</p>@endif
+                                @foreach($paras as $para)<p class="mt-3 max-w-xl text-sm">{{ $para }}</p>@endforeach
                             </div>
                         </div>
                     </li>
@@ -64,24 +65,35 @@
 
         <div x-show="tab === 'highlights'" x-cloak class="mt-10">
             <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Tour Highlights</h3>
-            <ul class="mt-6 grid gap-6 md:grid-cols-2">
+            {{-- one accordion per day, the first open, as on the source --}}
+            <div class="mt-6 space-y-2" x-data="{ open: 0 }">
                 @foreach($highlights as $h)
-                    <li class="flex gap-4">
-                        @if($h['image'])<x-picture :path="$h['image']" sizes="8rem" class="h-24 w-32 shrink-0 object-cover"/>@endif
-                        <div><h4 class="!font-sans font-bold text-brand-navy">{{ $h['title'] }}</h4>@if($h['text'])<p class="mt-1 text-sm">{{ $h['text'] }}</p>@endif</div>
-                    </li>
+                    @php $lines = array_filter(array_map('trim', preg_split('/\R/', (string) $h['text']))); @endphp
+                    <div class="border border-black/10 bg-white">
+                        <h4><button type="button" class="flex w-full items-center justify-between gap-4 px-4 py-3 text-left !font-sans font-bold text-brand-navy" :aria-expanded="open === {{ $loop->index }}" @click="open = open === {{ $loop->index }} ? null : {{ $loop->index }}">
+                            {{ $h['title'] }}<x-icon name="chevron-down" class="h-5 w-5 shrink-0 transition" ::class="open === {{ $loop->index }} && 'rotate-180'"/></button></h4>
+                        <div x-show="open === {{ $loop->index }}" @if(! $loop->first) x-cloak @endif class="flex gap-4 px-4 pb-4">
+                            @if($h['image'])<x-picture :path="$h['image']" sizes="8rem" class="h-24 w-32 shrink-0 object-cover"/>@endif
+                            @if(count($lines) > 1)<ul class="list-disc space-y-1 pl-5 text-sm">@foreach($lines as $l)<li>{{ $l }}</li>@endforeach</ul>@elseif($lines)<p class="text-sm">{{ reset($lines) }}</p>@endif
+                        </div>
+                    </div>
                 @endforeach
-            </ul>
+            </div>
         </div>
 
         <div x-show="tab === 'overnights'" x-cloak class="mt-10">
-            <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Overnights</h3>
-            <ul class="mt-6 divide-y divide-black/10">@foreach($overnights as [$d, $place])<li class="flex gap-6 py-3 text-sm"><span class="w-16 font-bold">{{ $d }}</span><span>{{ $place }}</span></li>@endforeach</ul>
+            <h3 class="!font-sans !text-2xl !font-normal text-brand-navy">Accommodations</h3>
+            <div class="prose-ggt mt-6 text-sm">{!! $package->accommodations !!}</div>
         </div>
 
         <div x-show="tab === 'includes'" x-cloak class="mt-10 grid gap-8 md:grid-cols-2">
             @foreach([['Package Includes', $package->inclusions, 'check'], ['Not included', $package->exclusions, 'x']] as [$label, $items, $ic])
-                @if($items)<div><h3 class="!font-sans !text-2xl !font-normal text-brand-navy">{{ $label }}</h3><ul class="mt-4 space-y-2 text-sm">@foreach($items as $i)<li class="flex gap-2"><x-icon :name="$ic" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"/>{{ $i }}</li>@endforeach</ul></div>@endif
+                @if($items)<div><h3 class="!font-sans !text-2xl !font-normal text-brand-navy">{{ $label }}</h3>
+                    <ul class="mt-4 space-y-2 text-sm">@foreach($items as $i)
+                        {{-- a line starting with ## is a sub-heading, e.g. "## Experiences & Activities" --}}
+                        @if(str_starts_with($i, '## '))<li class="pt-4 font-bold text-brand-navy">{{ substr($i, 3) }}</li>
+                        @else<li class="flex gap-2"><x-icon :name="$ic" class="mt-0.5 h-4 w-4 shrink-0 text-brand-red"/>{{ $i }}</li>@endif
+                    @endforeach</ul></div>@endif
             @endforeach
         </div>
 

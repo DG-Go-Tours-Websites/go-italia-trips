@@ -16,17 +16,18 @@
             <p class="max-w-md text-sm">Have questions about one of our packages or need assistance with bookings? Our team of travel experts is here to help you every step of the way.</p>
             <h3 class="!font-sans !text-xl !font-bold uppercase text-brand-navy">Get in Touch with Us</h3>
             <ul class="space-y-5">
-                <li class="flex gap-4"><x-icon name="pin" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Head office</p><p class="text-ink-soft">{{ $addressShown }}</p></div></li>
-                <li class="flex gap-4"><x-icon name="mail" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Customer support email</p>@if(!empty($site['email']))<a class="text-ink-soft underline" href="mailto:{{ $site['email'] }}">{{ $site['email'] }}</a>@else<p class="text-ink-soft">{{ $emailShown }}</p>@endif</div></li>
-                <li class="flex gap-4"><x-icon name="phone" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Phone</p>@if($tel)<a class="text-ink-soft underline" href="tel:{{ $tel }}">{{ $phoneShown }}</a>@else<p class="text-ink-soft">{{ $phoneShown }}</p>@endif</div></li>
-                <li class="flex gap-4"><x-icon name="clock" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Operating hours</p>
+                <li class="flex gap-4"><x-icon name="pin" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Head Office</p><p class="text-ink-soft">{{ $addressShown }}</p></div></li>
+                <li class="flex gap-4"><x-icon name="mail" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Customer Support Email:</p>@if(!empty($site['email']))<a class="text-ink-soft underline" href="mailto:{{ $site['email'] }}">{{ $site['email'] }}</a>@else<p class="text-ink-soft">{{ $emailShown }}</p>@endif</div></li>
+                <li class="flex gap-4"><x-icon name="phone" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Phone:</p>@if($tel)<a class="text-ink-soft underline" href="tel:{{ $tel }}">{{ $phoneShown }}</a>@else<p class="text-ink-soft">{{ $phoneShown }}</p>@endif</div></li>
+                <li class="flex gap-4"><x-icon name="clock" class="mt-1 h-6 w-6 shrink-0 text-brand-red-dark"/><div><p class="font-bold text-brand-navy">Operating Hours:</p>
                     <ul class="text-ink-soft">
-                        <li>Monday to Friday: 9:00 AM to 7:00 PM</li>
-                        <li>Saturday: 10:00 AM to 4:00 PM</li>
-                        <li>Sunday: Closed (available via email). Times are NZT.</li>
+                        <li><b class="font-semibold">Monday – Friday:</b> 9:00 AM – 7:00 PM (NZT)</li>
+                        <li><b class="font-semibold">Saturday:</b> 10:00 AM – 4:00 PM</li>
+                        <li><b class="font-semibold">Sunday:</b> Closed (Available via email)</li>
                     </ul></div></li>
             </ul>
             @if(!empty($site['facebook_url']) || !empty($site['instagram_url']))
+                <h3 class="!font-sans !text-xl !font-bold uppercase text-brand-navy">Connect with Us</h3>
                 <div class="flex gap-3 text-sm font-bold">
                     @if(!empty($site['facebook_url']))<a class="underline" href="{{ $site['facebook_url'] }}" rel="noopener" target="_blank">Facebook</a>@endif
                     @if(!empty($site['instagram_url']))<a class="underline" href="{{ $site['instagram_url'] }}" rel="noopener" target="_blank">Instagram</a>@endif

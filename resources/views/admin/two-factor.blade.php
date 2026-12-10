@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>Enter your code | {{ $site['brand_name'] }}</title>
-    @vite(['resources/css/app.css'])
+    @vite(['resources/css/admin.css'])
 </head>
 <body class="min-h-screen bg-brand-navy grid place-items-center p-4">
     <main class="w-full max-w-sm bg-white rounded-2xl shadow-card p-7 border-t-8 border-brand-gold">

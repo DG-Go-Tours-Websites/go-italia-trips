@@ -14,6 +14,7 @@ class DatabaseSeeder extends Seeder
             PagesSeeder::class,
             QuizSeeder::class,
             ItalySeeder::class,
+            ItalySourceSyncSeeder::class,
         ]);
     }
 

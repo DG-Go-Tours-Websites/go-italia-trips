@@ -220,7 +220,7 @@ Alpine.data('heroQuiz', (steps) => ({
 
 /* ------------------------------------------------------------------
  | Mobile carousels: any [data-carousel] row gets prev/next arrows and
- | dots under it so people can tell it swipes. data-carousel="md" = the
+ | dots under it so people can tell it swipes. data-carousel="sm|md|lg" = the
  | breakpoint where the row stops being a carousel; data-carousel-light
  | for dark backgrounds.
  * ------------------------------------------------------------------ */
@@ -230,7 +230,7 @@ function initCarousels() {
         if (items.length < 2) return;
         const bp = track.dataset.carousel || 'md';
         const light = track.hasAttribute('data-carousel-light');
-        const hide = bp === 'all' ? '' : bp === 'sm' ? 'sm:hidden' : 'md:hidden';
+        const hide = bp === 'all' ? '' : bp === 'sm' ? 'sm:hidden' : bp === 'lg' ? 'lg:hidden' : 'md:hidden';
         const arrow = (dir) => `<button type="button" data-dir="${dir}" aria-label="${dir < 0 ? 'Previous' : 'Next'}" class="grid size-10 place-items-center rounded-full border-2 transition ${light ? 'border-white text-white hover:bg-white hover:text-brand-navy' : 'border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white'}"><svg viewBox="0 0 24 24" class="size-4 ${dir < 0 ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`;
         const nav = document.createElement('div');
         nav.className = `mt-4 flex items-center justify-center gap-4 ${hide}`;
@@ -266,9 +266,12 @@ function initCarousels() {
             const left = to === count - 1 ? max : count === items.length ? items[to].offsetLeft - (track.clientWidth - items[to].offsetWidth) / 2 : to * step();
             track.scrollTo({ left: Math.max(0, Math.min(max, left)), behavior: 'smooth' });
         });
-        track.addEventListener('scroll', () => requestAnimationFrame(paint), { passive: true });
-        let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (positions() !== count) build(); else paint(); }, 150); });
-        build();
+        track.addEventListener('scroll', () => count && requestAnimationFrame(paint), { passive: true });
+        let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (count && positions() !== count) build(); else if (count) paint(); }, 150); });
+        // measure only when the row comes near the screen: measuring every row on load forced a full layout (mobile TBT)
+        if (!('IntersectionObserver' in window)) return build();
+        const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { io.disconnect(); build(); } }, { rootMargin: '400px 0px' });
+        io.observe(track);
     });
 }
 document.addEventListener('DOMContentLoaded', initCarousels);

@@ -1,8 +1,8 @@
 # Design system
 
-Hand-built with Tailwind CSS v4. **Every brand-specific value lives in one place: the `@theme` block in `resources/css/app.css`.** Re-skinning = editing that block (plus the logo and the seeded copy).
+Hand-built with Tailwind CSS v4. **Every brand-specific value lives in one place: the `@theme` block in `resources/css/base.css`.** Re-skinning = editing that block (plus the logo and the seeded copy).
 
-## Tokens (`resources/css/app.css`)
+## Tokens (`resources/css/base.css`)
 | Token | Value | Use |
 |---|---|---|
 | `--color-brand-navy` | `#003049` Deep Space Blue | text, header/footer, hero overlay, quiz headings |
@@ -36,7 +36,7 @@ Utilities are generated automatically: `bg-brand-red`, `text-brand-navy`, `borde
 | Modal | `partials/modal.blade.php`, opened with `$store.modal.show({form, packageId, title, subtitle, prefill})` |
 | Admin | `<x-admin.field>`, `<x-admin.rich>` (Trix), `<x-admin.image>` |
 
-## Heading scale (set once in `@layer base` of `app.css`; do not override per page)
+## Heading scale (set once in `@layer base` of `base.css`; do not override per page)
 | Level | Size (mobile / desktop) | Use |
 |---|---|---|
 | Home hero H1 | 36px / 72px, weight 500, last words gold italic + underline | only the home hero |

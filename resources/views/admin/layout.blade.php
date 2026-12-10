@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>@yield('title', 'Admin') | {{ $site['brand_name'] }} admin</title>
-    @vite(['resources/css/app.css', 'resources/js/admin.js'])
+    @vite(['resources/css/admin.css', 'resources/js/admin.js'])
 </head>
 <body class="bg-gray-100 min-h-screen text-brand-navy" x-data="{ nav: false }">
 @php

@@ -2,7 +2,7 @@
 @section('flush_footer', '1')
 
 @section('content')
-@include('partials.page-header', ['heroImage' => \App\Models\Media::byStem('it-about-1')?->path, 'quiz' => true, 'title' => 'Frequently asked questions', 'lead' => 'Quick answers about our tours, quotes and planning.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['FAQs', null]]])
+@include('partials.page-header', ['heroImage' => \App\Models\Media::byStem('it-about-1')?->path, 'quiz' => true, 'title' => 'Frequently Asked Questions', 'lead' => 'Helpful answers to your most common Italy travel questions, all in one place.', 'crumbs' => [['Home', route('home')], ['About Us', route('about')], ['FAQs', null]]])
 
 <section class="bg-brand-cream py-14 sm:py-20" aria-label="Frequently asked questions">
     <div class="container-x max-w-3xl">
@@ -22,19 +22,12 @@
             @endforeach
         @endif
 
-        <div class="mt-12 rounded-[var(--radius-card)] bg-brand-custard-light p-8 text-center">
-            <p class="font-display text-2xl text-brand-navy sm:text-3xl">Still have a question?</p>
-            <p class="mt-2 text-ink-soft">Ask us anything or request a free, no-obligation quote.</p>
-            <p class="mt-5 flex flex-wrap justify-center gap-3">
-                <x-button @click="$store.modal.show()">Ask us a question</x-button>
-                <x-button :href="route('contact')" variant="outline">Contact us</x-button>
-            </p>
-        </div>
     </div>
 </section>
 @include('partials.sections.banner')
 @include('partials.it.reviews')
 @include('partials.it.payments')
 @include('partials.sections.partners')
+@include('partials.it.guide')
 @include('partials.it.cta')
 @endsection

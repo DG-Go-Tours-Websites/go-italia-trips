@@ -30,6 +30,9 @@ class SitemapController extends Controller
         }
         $urls[] = ['loc' => route('destinations.index'), 'mod' => null, 'pri' => '0.7'];
         $urls[] = ['loc' => route('travel-styles.index'), 'mod' => null, 'pri' => '0.7'];
+        foreach (\App\Http\Controllers\LandingController::SLUGS as $slug) {
+            $urls[] = ['loc' => route('landing.show', $slug), 'mod' => null, 'pri' => '0.6'];
+        }
         foreach (\App\Models\TravelStyle::active()->get() as $s) {
             $urls[] = ['loc' => route('travel-styles.show', $s->slug), 'mod' => $s->updated_at, 'pri' => '0.7'];
         }

@@ -83,4 +83,4 @@ Use the PHP binary path hPanel shows for your PHP version. Enquiry emails and GH
 - GHL: add the token/location to `.env`, `php artisan config:cache`, `php artisan ghl:setup`, `php artisan ghl:test`.
 
 ## Current Hostinger deployment
-Update with `GIT_SSH_PASSWORD=... bash scripts/deploy.sh`: builds assets and uploads the committed files over SSH, then runs composer, migrate and optimize (it does not push to GitHub). Server details live in the git-ignored `.deploy.env`. The server selects PHP 8.4 by a line in its own `public/.htaccess`, which is never overwritten. `.env` exists only on the server.
+Update with `bash scripts/deploy.sh` (logs in with the SSH key `~/.ssh/hostinger_ed25519`, public half added in hPanel > Advanced > SSH Access > SSH keys; `GIT_SSH_KEY` picks another key file, `GIT_SSH_PASSWORD=...` uses a password instead): builds assets and uploads the committed files over SSH, then runs composer, migrate and optimize (it does not push to GitHub). Server details live in the git-ignored `.deploy.env`. The server selects PHP 8.4 by a line in its own `public/.htaccess`, which is never overwritten. `.env` exists only on the server.
